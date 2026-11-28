@@ -633,4 +633,100 @@ export const tips: Tip[] = [
     ],
     checked: '2026-11-27',
   },
+  {
+    no: 16,
+    title: '중요한 답은 "새 대화"에서 똑같이 한 번 더 물어보세요',
+    hook: '두 답이 서로 다른 곳이 원문에서 가장 먼저 확인할 곳입니다',
+    fullTitle: 'AI 답이 미덥지 않을 때, 같은 질문을 두 번 해서 확인할 곳을 찾는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '답이 하나뿐이면 어디가 틀렸는지 보이지 않습니다',
+        paragraphs: [
+          '긴 사업 공고문을 붙여 넣고 "신청 마감일과 제출 서류를 알려 줘"라고 물으면, AI는 자신 있는 말투로 깔끔하게 답합니다. 그런데 답이 하나뿐이면 어느 줄이 맞고 어느 줄이 틀렸는지 겉모습만으로는 가려내기 어렵습니다. 처음부터 끝까지 다시 대조하자니 AI에게 맡긴 보람이 줄어듭니다.',
+        ],
+      },
+      {
+        heading: '해법: 같은 질문을 두 번 하고 답을 나란히 놓으세요',
+        paragraphs: [
+          'Anthropic(Claude를 만든 회사)의 공식 환각 줄이기 안내서는 같은 질문을 여러 번 실행해 답을 비교하는 방법을 소개합니다. 안내서는 답끼리 서로 어긋나는 부분이 있으면 AI가 사실이 아닌 내용을 지어냈다는 신호일 수 있다고 설명합니다. 병원 업무에 옮기면 이렇게 할 수 있습니다. 첫 번째 답을 받은 뒤 새 대화를 열어, 같은 자료와 같은 질문을 글자 하나 바꾸지 않고 다시 넣습니다. 새 대화를 여는 것은 앞의 답이 두 번째 답에 영향을 주지 않게 하려는 응용입니다.',
+          '두 답을 비교하기 쉽도록, 질문할 때 답의 칸을 미리 정해 두면 좋습니다. 아래 문장에서 괄호만 바꿔 두 번 모두 똑같이 쓰세요.',
+        ],
+        copy: '아래 자료만 보고 (신청 마감일, 신청 대상, 제출 서류, 문의처)를 각각 한 줄로 적어 주세요. 자료에 없는 항목은 "자료에서 확인되지 않음"이라고 써 주세요.',
+      },
+      {
+        heading: '한 가지만 더',
+        paragraphs: [
+          '답이 길어 눈으로 비교하기 어렵다면, 두 답을 붙여 넣고 다른 곳만 찾아 달라고 할 수 있습니다. 이때 어느 쪽이 맞는지는 고르지 말라고 적어 주세요. 이것도 안내서의 방법을 응용한 예시입니다. 맞고 틀림은 AI가 아니라 원문을 보고 사람이 정해야 하기 때문입니다.',
+        ],
+        copy: '아래는 같은 질문에 대한 답 두 개입니다. 서로 다른 부분만 항목별로 짝지어 보여 주세요. 어느 쪽이 맞는지는 판단하지 마세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '두 답이 똑같다고 해서 맞다는 뜻은 아닙니다. 같은 곳을 두 번 다 틀릴 수도 있습니다. 안내서도 이런 방법들이 잘못된 답을 완전히 없애 주지는 못하므로 중요한 정보는 반드시 확인하라고 적고 있습니다. 답이 갈린 곳을 먼저 보되, 마감일·금액·제출 서류는 답이 같더라도 원문에서 직접 찾아보세요.',
+          '위 설명은 개발자용 문서의 내용이라 서비스에 따라 결과가 다를 수 있습니다. 또 Claude 도움말은 이전 대화의 맥락을 기억해 새 대화로 가져오는 기능을 안내합니다. 이런 기능이 켜져 있으면 새 대화라도 완전히 처음부터 시작하는 것은 아닐 수 있습니다. 환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, 환각 줄이기 안내서 \'여러 답 비교하기(Best-of-N verification)\'(공식 문서)', url: 'https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations' },
+      { label: 'Anthropic 고객지원, Claude의 대화 검색과 기억 기능 안내', url: 'https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context' },
+    ],
+    checked: '2026-11-29',
+    webtoon: [
+      {
+        caption: '긴 사업 공고문을 확인하던 날',
+        lines: [{ who: 'staff', text: '공고문 붙였어. 신청 마감일과 제출 서류 알려 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'longdoc' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 깔끔하게 정리했어요. 자신 있습니다!' },
+          { who: 'staff', text: '그런데 어느 줄이 맞고 어느 줄이 틀린 거지?' },
+        ],
+        scene: { staff: 'think', bot: 'proud', prop: 'prose' },
+      },
+      {
+        caption: '답이 하나뿐이면 겉모습만으로는 가려내기 어렵습니다. 처음부터 끝까지 다시 대조하자니 맡긴 보람이 줄어듭니다.',
+        lines: [{ who: 'staff', text: '어디부터 확인해야 할지 모르겠네…' }],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'magnify' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 공식 안내서는 같은 질문을 여러 번 실행해 답을 비교하는 방법을 소개합니다. 답끼리 어긋나면 지어낸 내용이라는 신호일 수 있습니다.',
+        lines: [{ who: 'staff', text: '새 대화를 열어 똑같이 한 번 더! 새 대화는 안내서를 응용한 거야.' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'newchat' },
+      },
+      {
+        caption: '비교하기 쉽게 답의 칸을 미리 정해 두세요. 괄호만 바꿔 두 번 모두 똑같이 씁니다.',
+        lines: [{ who: 'staff', text: '자료도 질문도 글자 하나 바꾸지 않고!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '두 답을 나란히 놓으면 이런 차이가 보일 수 있습니다(꾸며 낸 예시)',
+        lines: [
+          { who: 'bot', text: '제출 서류가 첫 번째 답은 세 가지, 두 번째 답은 네 가지예요.' },
+          { who: 'staff', text: '여기부터 원문에서 찾아봐야겠다!' },
+        ],
+        scene: { staff: 'surprised', bot: 'honest', prop: 'mismatch' },
+      },
+      {
+        caption: '한 가지만 더. 답이 길면 다른 곳만 찾아 달라고 하세요. 이것도 안내서를 응용한 예시입니다. 맞고 틀림은 원문을 보고 사람이 정합니다.',
+        lines: [{ who: 'staff', text: '어느 쪽이 맞는지는 고르지 말아 줘.' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 2,
+      },
+      {
+        caption: '꼭 알아 둘 점: 두 답이 똑같아도 맞다는 뜻은 아닙니다. 같은 곳을 두 번 다 틀릴 수도 있습니다.',
+        lines: [{ who: 'staff', text: '마감일·금액·제출 서류는 답이 같아도 원문에서 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
