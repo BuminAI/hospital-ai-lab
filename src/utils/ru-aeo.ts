@@ -5,30 +5,41 @@
 // ② 본문에 실제로 등장하는 규정 이름을 Legislation 노드(mentions)로 연결한다.
 //    본문에 없는 규정은 절대 넣지 않는다(화면에 보이는 것만 마크업).
 
-const HEAD = /^##\s+(?:Ключевые выводы|Главное|Коротко|Кратко|Итог|Итоги|Основные выводы|Вывод|Выводы)[^\r\n]*\r?\n/m;
+const HEAD = /^##\s+(?:Ключевые выводы|Главное|Коротко|Кратко|Итог|Итоги|Основные выводы|Вывод|Выводы)[^\r\n]*\r?\n/gm;
 
-/** 「## Главное」 등 아래 불릿을 평문으로 뽑는다. 없으면 빈 배열. */
+/** 「## Главное」 등 아래의 요약을 평문으로 뽑는다. 없으면 빈 배열.
+ *  「## Итог сентября: …」처럼 같은 낱말로 시작하는 본문 소제목이 먼저 걸릴 수 있어, 불릿이 있는 곳을 차례로 찾는다.
+ *  불릿이 없으면, 소제목이 낱말 하나뿐인 경우에 한해 그 아래 한 문단(420자 이하)을 그대로 올린다. */
 export function extractSummary(markdown: string | undefined): string[] {
   if (!markdown) return [];
-  const head = markdown.match(HEAD);
-  if (!head || head.index === undefined) return [];
-  let rest = markdown.slice(head.index + head[0].length);
-  const stop = rest.search(/^(?:##\s|<br|\*\*Источник|\*Источник|---)/m);
-  if (stop >= 0) rest = rest.slice(0, stop);
-  const out: string[] = [];
-  for (const line of rest.split('\n')) {
-    const b = line.match(/^\s*[-*]\s+(.*\S)\s*$/);
-    if (!b) continue;
-    out.push(
-      b[1]
-        .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
-        .replace(/\*\*([^*]+)\*\*/g, '$1')
-        .replace(/\*([^*]+)\*/g, '$1')
-        .replace(/`([^`]+)`/g, '$1')
-        .trim()
-    );
+  const plain = (t: string) =>
+    t
+      .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+      .replace(/\*\*([^*]+)\*\*/g, '$1')
+      .replace(/\*([^*]+)\*/g, '$1')
+      .replace(/`([^`]+)`/g, '$1')
+      .trim();
+  let fallback: string[] = [];
+  for (const head of markdown.matchAll(HEAD)) {
+    let rest = markdown.slice(head.index! + head[0].length);
+    const stop = rest.search(/^(?:##\s|<br|\*\*Источник|\*Источник|---)/m);
+    if (stop >= 0) rest = rest.slice(0, stop);
+    const out: string[] = [];
+    for (const line of rest.split('\n')) {
+      const b = line.match(/^\s*[-*]\s+(.*\S)\s*$/);
+      if (b) out.push(plain(b[1]));
+    }
+    if (out.length) return out.slice(0, 6);
+    if (/^##\s+\S+\s*$/.test(head[0].trim())) {
+      const para = rest
+        .split(/\r?\n\s*\r?\n/)
+        .map((t) => t.trim())
+        .find((t) => t && !/^(?:[-*]\s|\*|<|\||>|#)/.test(t));
+      const text = para ? plain(para.replace(/\s+/g, ' ')) : '';
+      if (text && [...text].length <= 420) fallback = [text];
+    }
   }
-  return out.slice(0, 6);
+  return fallback;
 }
 
 type Law = { name: string; id: string; url: string; test: RegExp };

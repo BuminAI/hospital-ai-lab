@@ -13,6 +13,8 @@
 
 ## 한국어판 (원본, https://hospital-ai-lab.com/)
 
+- 한국어 전체본: [llms-full.txt](https://hospital-ai-lab.com/llms-full.txt) (FAQ·용어·체크리스트·실무 팁 본문·글 요약)
+
 - [병원 AI 마케팅 점검](https://hospital-ai-lab.com/blog/2026-11-26-hospital-ai-marketing-checklist/): 생성형 AI로 병원 홍보물을 만들기 전에 확인할 의료광고 금지·사전심의·환자정보 동의·광고 문자·AI 표시 (병원 AI, 의료 AI, AI 마케팅)
 - [홈](https://hospital-ai-lab.com/): 사이트 소개, 최근 AI 뉴스, 사이트에 대한 문답
 - [의료 AI 용어사전](https://hospital-ai-lab.com/glossary/): 제안서·심사 자료에 나오는 용어를 병원 실무 기준으로 풀이. 항목마다 출처 링크
@@ -50,7 +52,7 @@
 - [制度カレンダー](https://hospital-ai-lab.com/ja/calendar/): 補助金の締切・年度の節目・検討会や公募の案内を近い順に
 - [実務ガイド](https://hospital-ai-lab.com/ja/practice/): マイナ保険証の窓口対応、サイバーセキュリティ自己点検(令和8年度チェックリスト)、院内AI利用ルールの雛形
 - [患者さん向け](https://hospital-ai-lab.com/ja/patients/): AIに健康相談をする前に知っておきたいこと、病院でAIが使われるとき、マイナ保険証と医療情報ネット(一般情報・公的資料に基づく)
-- 일본어 전용 안내문: [llms.txt (日本語)](https://hospital-ai-lab.com/ja/llms.txt)
+- 일본어 전용 안내문: [llms.txt (日本語)](https://hospital-ai-lab.com/ja/llms.txt) · [llms-full.txt](https://hospital-ai-lab.com/ja/llms-full.txt)
 - [更新情報](https://hospital-ai-lab.com/ja/updates/): 최근 45일간 일본어판에 추가된 뉴스·보조금·동영상·글(날짜는 실제 발행일·모집 시작일·추가일)
 - 인용 안내(일본어판): 각 해설 페이지 하단에 「出典と確認日」가 있고, 출처 링크는 매일 자동 확인해 푸터에 확인일을 표시합니다. 인용할 때는 페이지 URL과 확인일을 함께 적어 주세요. 「めど」「目指す」는 원문이 목표로 쓴 표현이라 확정이 아닙니다.
 - [AIプログラム審査室](https://hospital-ai-lab.com/ja/ai-judge/): 自作のAI業務プログラムのソースコードを14項目で自動点検し、100点満点とS〜C等級を示す無料ツール。採点規則はすべて公開、同じコードなら同じ点数 GitHubリポジトリ・Gist・ウェブページのリンク先コードもアップロードファイルと合わせて審査します。
@@ -141,7 +143,7 @@
 - [Berita AI](https://hospital-ai-lab.com/id/news/): PERSI·ANTARA·CNN Indonesia·CNBC Indonesia·Katadata·Liputan6 등에서 자동 수집 (의료 AI 전용)
 - [Sorotan AI](https://hospital-ai-lab.com/id/ai-digest/): CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6의 AI 기사 — 의료에 한정하지 않은 일반 동향. 하루 여러 번 갱신
 - [Pelatihan & Acara](https://hospital-ai-lab.com/id/events/): PERSI·Kemenkes·PORMIKI
-- 인도네시아어 전용 안내문: [llms.txt (Bahasa Indonesia)](https://hospital-ai-lab.com/id/llms.txt)
+- 인도네시아어 전용 안내문: [llms.txt (Bahasa Indonesia)](https://hospital-ai-lab.com/id/llms.txt) · [llms-full.txt](https://hospital-ai-lab.com/id/llms-full.txt)
 - 실무 가이드(`/id/dx-roadmap/`·`/id/rme-checklist/`·`/id/cyber-checklist/`)·환자 코너(`/id/patients/`)·규정 캘린더(`/id/calendar/`, JDIH Kemenkes 신규 규정 자동 수집)·갱신 정보(`/id/updates/`). 근거 규정 4건(UU 17/2023·PP 28/2024·Permenkes 24/2022·Kepmenkes 951/2026)의 JDIH 효력 상태를 매일 대조한다.
 - [Ruang Penilaian Program AI](https://hospital-ai-lab.com/id/ai-judge/): alat gratis yang memeriksa 14 butir pada kode sumber program kerja buatan AI dan memberi nilai dari 100 serta tingkat S–C. Aturan penilaian terbuka, kode sama nilai sama Kode dari tautan GitHub, Gist, dan halaman web ikut dinilai bersama berkas yang diunggah.
 
@@ -150,7 +152,7 @@
 대만 제도 기준으로 따로 집필. 의료기기관리법의 의료기기 해당성, 개인자료보호법 제6조,
 전자병력 제작 및 관리 방법이 요구하는 기전을 다룹니다.
 
-- 대만어(정체자) 전용 안내문: [llms.txt (繁體中文)](https://hospital-ai-lab.com/tw/llms.txt)
+- 대만어(정체자) 전용 안내문: [llms.txt (繁體中文)](https://hospital-ai-lab.com/tw/llms.txt) · [llms-full.txt](https://hospital-ai-lab.com/tw/llms-full.txt)
 - 근거 법령 11건(개인자료보호법·전자병력 방법·의료기기관리법·의료법·자통안전관리법·인공지능기본법 등)은 매일 전국법규자료고의 수정일과 대조하며, 달라지면 푸터에 「재확인 중」을 표시합니다.
 
 - [홈](https://hospital-ai-lab.com/tw/) · [醫療 AI 詞彙](https://hospital-ai-lab.com/tw/glossary/) · [常見問題](https://hospital-ai-lab.com/tw/faq/) · [檢核表](https://hospital-ai-lab.com/tw/checklist/)

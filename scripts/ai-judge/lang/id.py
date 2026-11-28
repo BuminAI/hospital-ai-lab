@@ -13,9 +13,7 @@ META = dict(
 H = {'title': 'Ruang Penilaian Program AI',
  'title_full': 'Ruang Penilaian Program AI · Lab AI Rumah Sakit',
  'site_name': 'Lab AI Rumah Sakit',
- 'desc': 'Alat gratis: unggah kode sumber program kerja berbasis AI buatan Anda; 14 butir keamanan, keandalan, kemudahan penggunaan, '
-         'pemeliharaan, dan portabilitas diperiksa otomatis dengan skor dari 100 dan tingkat S, A, B, atau C. PDF dan dokumen tidak '
-         'dinilai.',
+ 'desc': 'Alat gratis yang memeriksa 14 butir pada kode sumber program kerja buatan AI dan memberi nilai dari 100 serta tingkat S–C. PDF tidak dinilai.',
  'crumb_home': 'Beranda',
  'crumb_page': 'Penilaian Program AI',
  'nav_label': 'Situs',

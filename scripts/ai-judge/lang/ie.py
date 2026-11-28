@@ -11,9 +11,9 @@ META = dict(
 
 
 H = {'title': 'AI Program Review Room',
- 'title_full': 'AI Program Review Room · Hospital AI Lab',
+ 'title_full': 'AI Program Review Room (Ireland) · Hospital AI Lab',
  'site_name': 'Hospital AI Lab',
- 'desc': 'A free tool that checks the source code of an AI-built work program on 14 points and gives a score out of 100 and a grade from S to C. No PDFs.',
+ 'desc': 'Ireland edition: A free tool that checks the source code of an AI-built work program on 14 points and gives a score out of 100 and a grade from S to C. No PDFs.',
  'crumb_home': 'Home',
  'crumb_page': 'AI Program Review',
  'nav_label': 'Site',

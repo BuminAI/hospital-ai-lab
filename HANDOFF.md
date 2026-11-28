@@ -1110,3 +1110,10 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 - **정리 규칙**: 법제처 API 주소에 섞인 신청자 식별값(OC)을 지우고 공개 주소(`law.go.kr/LSW/admRulInfoP.do?admRulSeq=…`)로 바꿈(6건). 시트 안의 상대 경로(`./….pdf#page=32`)는 이 사이트에서 열리지 않아 비우고, 화면에서는 고시 페이지(선별급여 지정 및 실시 등에 관한 기준 / 평가유예 신의료기술 고시의 법제처 주소)로 연결한다. 개인 대시보드와 같은 방식.
 - **갱신**: `update-benefit.yml`(주 1회)이 GitHub Secret **`BENEFIT_GAS_URL`**(앱스스크립트 웹 앱 주소)이 있을 때만 `fetch-benefit.mjs`로 파일을 갱신·커밋·배포한다. **Secret이 없으면 아무 일도 하지 않으므로 지금은 스냅샷이 그대로다**(주소는 공개 저장소에 적지 않는다). 시트를 고치면 Secret을 등록하거나 스냅샷을 다시 만들어야 반영된다.
 - **페이지**: 빌드 때 표를 구워 정적으로 배포하고(JS 없이도 전체 표), 구분·적용상태·검색·열 머리 정렬은 브라우저에서 한다. '종료·중지·전환' 판정은 대시보드와 같은 규칙(이름·코드의 급여중지·비급여전환 표시, 마감일이 오늘 이전)이며 **빌드 시점 기준**이다.
+
+## 5-22. 2026-11-29 전 언어판 SEO/AEO/GEO 재점검
+
+- dist 749쪽 점검: canonical·hreflang 상호참조·h1·og·사이트맵·내부 링크·FAQ 표시 일치(625건)는 이상 없음.
+- 고친 것: ko·ja·tw `llms-full.txt` 신설(`src/pages/**/llms-full.txt.ts`), robots.txt에 Applebot·meta-webindexer·meta-externalfetcher·MistralAI-Index·MistralAI-User·DuckAssistBot 명시(각 사 공식 문서 확인), 영어권 판의 중복 제목·설명에 나라 표기, AI 심사실의 긴 설명(ru·id)·RSS 링크, ru 요약 상자가 같은 낱말로 시작하는 본문 소제목에 걸려 빠지던 것(`ru-aeo.ts`).
+- 남은 것: `/fr/ai-judge/` 화면이 영어(lang은 fr-FR) — 번역 여부는 오너 결정. 요약 소제목이 없는 글 5편(ko 1·ru 4)은 답변 상자 없음.
+- Genspark·Higgsfield는 공식 크롤러 안내를 찾지 못해 별도 설정 없음(`*` 허용으로 접근 가능).

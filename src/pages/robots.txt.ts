@@ -56,7 +56,13 @@ const CRAWLERS: { group: string; agents: string[] }[] = [
       'Google-Extended', // Gemini 학습·근거 활용 (허용 = 학습 데이터 제공에 동의)
       'Applebot-Extended', // Apple Intelligence 학습
       'Amazonbot',
+      'Applebot', // Apple 검색(Siri·Spotlight·Safari) — 2026-11-29 Apple 공식 문서 확인
       'meta-externalagent', // Meta AI
+      'meta-webindexer', // Meta AI 답변의 인용·링크용 색인 (2026-11-29 Meta 공식 문서 확인)
+      'meta-externalfetcher', // 사용자 요청에 따른 Meta의 실시간 조회
+      'MistralAI-Index', // Mistral 검색 색인 (2026-11-29 Mistral 공식 문서 확인, 학습에는 쓰지 않는다고 밝힘)
+      'MistralAI-User', // 사용자 질문에 답할 때 실시간 조회
+      'DuckAssistBot', // DuckDuckGo의 AI 답변용 실시간 조회 (2026-11-29 DuckDuckGo 도움말 확인)
       'CCBot', // Common Crawl — 여러 LLM의 학습 데이터 파이프라인이 이걸 경유한다
       'Bytespider', // 바이트댄스(틱톡) AI
       'cohere-ai', // Cohere

@@ -6,6 +6,6 @@ import { privacyNotice } from '../../data/privacy-notice';
 const notice = privacyNotice.en;
 ---
 
-<AeLayout title={notice.title} description={notice.description} crumb={notice.title} standalone>
+<AeLayout title={notice.title} description={`UAE edition: ${notice.description}`} crumb={notice.title} standalone>
   <PrivacyNoticeBody notice={notice} />
 </AeLayout>

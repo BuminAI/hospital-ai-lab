@@ -6,6 +6,6 @@ import { privacyNotice } from '../../data/privacy-notice';
 const notice = privacyNotice.en;
 ---
 
-<InLayout title={notice.title} description={notice.description} crumb={notice.title} standalone>
+<InLayout title={notice.title} description={`India edition: ${notice.description}`} crumb={notice.title} standalone>
   <PrivacyNoticeBody notice={notice} />
 </InLayout>
