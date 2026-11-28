@@ -180,4 +180,32 @@ UXP['sg'] = copy.deepcopy(UXP['en'])
 UXP['ph'] = copy.deepcopy(UXP['en'])
 UXP['ae'] = copy.deepcopy(UXP['en'])
 UXP['ie'] = copy.deepcopy(UXP['en'])
-UXP['fr'] = copy.deepcopy(UXP['en'])
+
+# Édition française (2026-11-29)
+UXP['fr'] = dict(
+ page=dict(
+  hero_sub="Déposez un programme que vous avez créé. Nous le lisons posément sous quatorze angles : sécurité, fiabilité, facilité d’emploi, maintenabilité et portabilité.",
+  trust_line="Aucun appel à une IA · même code, même note · analyse dans ce navigateur",
+  upload_title="Déposer un programme",
+  opt_info="Ajouter le nom du programme et l’auteur (facultatif)",
+  try_sample="Essayer d’abord avec un exemple",
+  sample_hint="L’exemple sert à s’entraîner. Il n’est pas transmis à l’exploitant ni conservé dans votre historique.",
+  how_title="Comment nous lisons votre programme",
+  how1_t="Dépôt", how1_d="Déposez des fichiers de programme (HTML, JS, Python, etc.) ou un ZIP. Les documents et images ne sont pas examinés.",
+  how2_t="Lecture", how2_d="Nous lisons le code et, quand c’est possible, nous l’exécutons dans une fenêtre isolée. Toute l’analyse reste dans ce navigateur.",
+  how3_t="Notation", how3_d="14 points de contrôle, 100 points, à partir des seuls faits relevés dans le code. Un même code obtient toujours la même note.",
+  how4_t="Conseils", how4_d="Avec la note, vous voyez ce qui est réussi, quoi faire ensuite et les lignes à l’origine de chaque point. Corrigez, redéposez et voyez la note évoluer.",
+  rules_link="Voir toutes les règles de notation",
+  tab_sum="Synthèse", tab_rep="Rapport d’analyse", tab_rules="Barème",
+  card_btn="Enregistrer la fiche de résultat",
+  hist_title="Mon historique d’examens",
+  hist_sub="Enregistré uniquement dans ce navigateur. Corrigez et redéposez pour voir comment la note évolue.",
+  hist_clear="Effacer l’historique"),
+ ui=dict(
+  back_hello="Heureux de vous revoir. Votre dernier contrôle date du {d}, avec {s} points.",
+  hist_confirm="Effacer tout l’historique des examens ? Cette action est irréversible.",
+  sample_banner="Voici le résultat du programme d’exemple. Il sert à s’entraîner : il n’a été ni transmis à l’exploitant ni enregistré dans votre historique.",
+  card_done="Fiche de résultat enregistrée.",
+  card_sample="Essai avec l’exemple",
+  hist_none="Sans nom")
+)

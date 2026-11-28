@@ -1115,5 +1115,5 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 
 - dist 749쪽 점검: canonical·hreflang 상호참조·h1·og·사이트맵·내부 링크·FAQ 표시 일치(625건)는 이상 없음.
 - 고친 것: ko·ja·tw `llms-full.txt` 신설(`src/pages/**/llms-full.txt.ts`), robots.txt에 Applebot·meta-webindexer·meta-externalfetcher·MistralAI-Index·MistralAI-User·DuckAssistBot 명시(각 사 공식 문서 확인), 영어권 판의 중복 제목·설명에 나라 표기, AI 심사실의 긴 설명(ru·id)·RSS 링크, ru 요약 상자가 같은 낱말로 시작하는 본문 소제목에 걸려 빠지던 것(`ru-aeo.ts`).
-- 남은 것: `/fr/ai-judge/` 화면이 영어(lang은 fr-FR) — 번역 여부는 오너 결정. 요약 소제목이 없는 글 5편(ko 1·ru 4)은 답변 상자 없음.
+- 같은 날 추가: `/fr/ai-judge/` 화면을 프랑스어로 번역(`lang/fr.py`와 ux*.py의 fr 블록, 상단 라벨은 build.py), 요약이 없던 글 5편(ko 1·ru 4)에 요약 추가.
 - Genspark·Higgsfield는 공식 크롤러 안내를 찾지 못해 별도 설정 없음(`*` 허용으로 접근 가능).

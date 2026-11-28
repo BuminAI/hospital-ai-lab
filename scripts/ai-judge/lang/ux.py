@@ -326,4 +326,55 @@ UX['sg'] = copy.deepcopy(UX['en'])
 UX['ph'] = copy.deepcopy(UX['en'])
 UX['ae'] = copy.deepcopy(UX['en'])
 UX['ie'] = copy.deepcopy(UX['en'])
-UX['fr'] = copy.deepcopy(UX['en'])
+
+# Édition française (2026-11-29)
+UX['fr'] = dict(
+ ux=dict(
+  welcome="Faire contrôler un programme avant de le partager, c’est exactement la prudence dont les hôpitaux ont besoin.",
+  sum=dict(
+   S="Un programme très bien conçu. Sécurité, exécution et facilité d’emploi sont au rendez-vous, et vos collègues peuvent s’y fier.",
+   A="Un programme bien conçu. Il fonctionne sans gros problème, et les quelques retouches ci-dessous permettraient à davantage de collègues de l’utiliser en confiance.",
+   B="Les bases d’un programme utilisable sont là. Quelques-unes des prochaines étapes ci-dessous feraient une différence visible.",
+   C="Il reste beaucoup à peaufiner, mais tous les programmes commencent ainsi. Chaque point à corriger est détaillé ci-dessous, un par un.",
+   H="Le niveau est mis en attente parce que le code semble contenir un mot de passe, une clé ou des données personnelles. C’est fréquent et vite corrigé, et le repérer maintenant protège les patients et vous-même."),
+  hold_note="Rien de ce que vous avez déposé n’a été envoyé. Supprimez la valeur et redéposez : le niveau s’affiche aussitôt.",
+  prog="Points manquants pour atteindre le niveau {g} : {n}.",
+  prog_top="C’est le niveau le plus élevé.",
+  good_title="Vos points forts",
+  good_item="{n} : tous les points",
+  good_none="Ce premier contrôle est un point de départ. Vous savez maintenant précisément quoi améliorer.",
+  next_title="Vos prochaines étapes",
+  next_hint="Classées pour commencer par les gains les plus importants et les plus faciles.",
+  next_none="Plus rien à corriger dans ce que nous mesurons. Bravo.",
+  gain="+{n} pts",
+  where="Où : {w}",
+  more="Afficher les {n} autres étapes",
+  r1_note="Les fichiers Python et assimilés ne peuvent pas être exécutés dans le navigateur : ce point compte pour 5. Cela ne signale pas une erreur.",
+  delta_up="Soit {n} points de plus que lors de votre dernier contrôle dans ce navigateur. Vos corrections ont porté leurs fruits.",
+  delta_down="Soit {n} points de moins que lors de votre dernier contrôle dans ce navigateur. Le tableau ci-dessous montre ce qui a changé.",
+  delta_same="Même note que lors de votre dernier contrôle dans ce navigateur.",
+  trust_title="Comment lire cette note",
+  trust=["La note est calculée uniquement à partir des faits relevés dans le code déposé, avec le fichier et la ligne pour chaque point.",
+         "Un même code obtient toujours la même note et le même identifiant de résultat. Elle ne dépend pas de l’humeur d’un examinateur.",
+         "Le nom du programme, l’auteur, le service et les notices n’entrent jamais dans la note.",
+         "L’outil ne peut pas juger si le programme est médicalement correct ou juridiquement conforme. Une personne doit encore le vérifier avant tout usage à l’hôpital.",
+         "Si vous pensez que le code a été mal lu, redéposez le fichier corrigé ou signalez-le avec le lien ci-dessous."],
+  trust_link="Signaler une erreur de lecture",
+  rt_next="Prochaines étapes",
+  areas="Note par domaine"),
+ help=dict(
+  S1=dict(why="Une clé ou un mot de passe écrit dans le code peut être copié par quiconque voit le fichier, et peut ouvrir des systèmes contenant des données de patients.", fix="Supprimez-le du code, changez la clé auprès du service qui l’a fournie et lisez-la depuis un fichier de réglages ou un champ de saisie."),
+  S2=dict(why="Des numéros d’identification et de téléphone dans le code exposent des personnes réelles dès que le fichier est partagé.", fix="Remplacez-les par des valeurs fictives."),
+  S3=dict(why="Certaines constructions permettent à un texte saisi par un utilisateur de s’exécuter comme une commande.", fix="Employez la solution plus sûre à chaque emplacement indiqué (par exemple textContent au lieu de innerHTML)."),
+  S4=dict(why="Un code qui communique avec des adresses externes peut faire sortir des données de l’hôpital sans que personne ne le remarque.", fix="Vérifiez que chaque adresse est prévue et n’envoyez jamais de données de patients à un service que votre établissement n’a pas autorisé."),
+  R1=dict(why="Un programme qui s’arrête sur une erreur devant un collègue perd vite sa confiance.", fix="Ouvrez le programme, actionnez chaque bouton une fois et corrigez la première erreur rencontrée."),
+  R2=dict(why="Sans gestion des erreurs, une seule mauvaise saisie peut arrêter tout le programme.", fix="Protégez les étapes qui peuvent échouer (lecture d’un fichier, d’une date, d’un nombre) pour qu’un message clair s’affiche."),
+  R3=dict(why="Les utilisateurs saisissent des choses inattendues : champs vides, lettres dans un champ numérique.", fix="Vérifiez chaque saisie avant de l’utiliser et indiquez à l’utilisateur ce qu’il faut corriger."),
+  R4=dict(why="Les notes TODO signalent un travail inachevé sur lequel un collègue peut buter.", fix="Terminez ou supprimez chaque note, et reportez les tâches réelles dans une liste à part."),
+  U1=dict(why="Un programme où l’on ne voit pas où cliquer n’est pas utilisé.", fix="Donnez-lui un écran simple avec des champs libellés et un bouton bien visible."),
+  U2=dict(why="Des libellés et des conseils permettent à une nouvelle personne de l’utiliser sans vous solliciter.", fix="Ajoutez un libellé et un court conseil à chaque champ de saisie."),
+  U3=dict(why="Des messages clairs disent à l’utilisateur ce qui s’est passé et quoi faire ensuite.", fix="Affichez une phrase simple en cas de réussite et pour chaque erreur."),
+  M1=dict(why="Les commentaires permettent à la personne suivante, ou à vous dans six mois, de comprendre le code.", fix="Ajoutez au-dessus de chaque bloc un commentaire d’une ligne indiquant son rôle."),
+  M2=dict(why="De petites fonctions bien nommées se corrigent et se réutilisent mieux qu’un long bloc.", fix="Découpez le code en fonctions qui font chacune une seule chose."),
+  P1=dict(why="Un chemin propre à votre ordinateur ou l’identifiant d’une feuille privée empêche le programme de fonctionner chez les autres.", fix="Placez ces valeurs dans une zone de réglages en tête du code, ou demandez-les à la saisie."))
+)

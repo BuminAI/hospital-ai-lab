@@ -216,4 +216,37 @@ UXL['sg'] = copy.deepcopy(UXL['en'])
 UXL['ph'] = copy.deepcopy(UXL['en'])
 UXL['ae'] = copy.deepcopy(UXL['en'])
 UXL['ie'] = copy.deepcopy(UXL['en'])
-UXL['fr'] = copy.deepcopy(UXL['en'])
+
+# Édition française (2026-11-29)
+UXL['fr'] = dict(
+ feat=["Contrôle 14 points (sécurité, fiabilité, facilité d’emploi, maintenabilité, portabilité) et donne une note sur 100 et un niveau de S à C", "Toutes les règles de notation sont publiques ; un même code obtient toujours la même note", "Examine le code lu depuis des dépôts GitHub, des Gists et des pages web avec les fichiers déposés", "Explique, selon la cause, comment débloquer un lien illisible", "Fonctionne dans le navigateur (rien n’est envoyé à un serveur avant consentement) ; gratuit"],
+ page=dict(
+  link_title="Examiner aussi des sources liées (facultatif)",
+  link_hint="Si votre programme est lié à un dépôt GitHub, à une application web Google Apps Script ou à un service semblable, collez les adresses. Elles sont examinées avec les fichiers déposés, comme un seul programme.",
+  link_ph="https://github.com/…  ou  https://script.google.com/macros/s/…/exec",
+  link_add="Ajouter le lien",
+  links_rule="Le code lu depuis les sources liées (GitHub, Gist, pages web, applications web Apps Script) est examiné avec les fichiers déposés. Un lien illisible n’ajoute rien à la note et, le périmètre de l’examen étant alors partiel, le niveau S n’est pas attribué. Le rapport d’analyse explique comment le débloquer."),
+ ui=dict(
+  l_reading="Lecture…", l_ok="Lu · {n} fichiers", l_page_ok="Lu · 1 page", l_blocked="Bloqué", l_info="Connexion seulement", l_rm="Retirer",
+  l_bad="Saisissez une adresse valide commençant par https://.", l_dup="Ce lien est déjà ajouté.", l_max="Vous pouvez ajouter jusqu’à {n} liens.",
+  k_gh="Dépôt GitHub", k_gist="GitHub Gist", k_gsapp="Application web Apps Script", k_gsedit="Éditeur Apps Script", k_web="Page web",
+  g_hint="Comment débloquer ce lien", g_after="Après correction, retirez ce lien et ajoutez-le de nouveau.",
+  det_title="Liens trouvés dans votre code", det_add="Examiner aussi",
+  l_trunc="Les fichiers sont nombreux : seuls les {n} premiers ont été lus.",
+  g_links="Périmètre d’examen réuni", links_sum="{a} fichiers déposés · {b} liens ({c} lus)",
+  cov_yes="examiné grâce à un lien", cov_no="connexion externe non examinée par un lien",
+  f_links_partial="{n} sources liées n’ont pas pu être lues : le périmètre de l’examen est partiel. Ce qui n’a pas pu être lu n’entre pas dans la note. L’onglet Rapport d’analyse explique comment débloquer.",
+  f_cap_link="Une source liée n’a pas pu être lue : le niveau a été plafonné à A au lieu de S.",
+  rt_links="Liens : {c} lus sur {b}"),
+ guide=dict(
+  gh_notfound=dict(t="Le dépôt GitHub est introuvable ou privé", s=["Vérifiez l’orthographe du propriétaire et du nom du dépôt dans l’adresse.", "S’il est privé, rendez-le public dans GitHub : Settings → General → Danger Zone en bas de page → Change visibility → Make public. Vérifiez d’abord que le code peut être publié sans risque, et ne le publiez pas s’il contient des mots de passe ou des clés.", "Si vous ne pouvez pas le rendre public, utilisez Code → Download ZIP et déposez ce fichier ci-dessus."]),
+  gh_rate=dict(t="GitHub limite temporairement les requêtes", s=["GitHub limite le nombre de requêtes acceptées par heure sans connexion. La limite est atteinte.", "Retirez ce lien et ajoutez-le de nouveau dans une heure environ.", "Si c’est urgent, téléchargez le dépôt en ZIP et déposez-le."]),
+  gh_nocode=dict(t="Aucun fichier de code lisible n’a été trouvé", s=["Vérifiez que le dépôt contient des fichiers de code (HTML, JS, Python, Apps Script, etc.).", "Si le code est dans un sous-dossier, collez l’adresse de ce dossier (…/tree/branche/dossier).", "Si les fichiers sont trop volumineux ou trop nombreux, déposez plutôt un ZIP."]),
+  gs_editor=dict(t="Un lien vers l’éditeur Apps Script ne peut pas être lu", s=["Google ne permet à personne de lire le code source Apps Script par un lien. Pour l’examiner, il faut fournir le code sous forme de fichiers.", "Dans l’éditeur, copiez chaque fichier (.gs, .html) dans un fichier du même nom et déposez-les ci-dessus.", "Si vous utilisez clasp, vous pouvez déposer en ZIP le dossier obtenu avec clasp clone."]),
+  gs_login=dict(t="L’application web renvoie une page de connexion", s=["Dans l’éditeur, cliquez sur Déployer (en haut à droite) → Gérer les déploiements → le bouton crayon (modifier).", "Réglez « Qui a accès » sur « Tout le monde » puis déployez. Avec un compte professionnel ou scolaire, un administrateur a peut-être bloqué le partage externe.", "Si vous ne pouvez pas la rendre publique, enregistrez le code source (.gs) en fichiers et déposez-les."]),
+  gs_cors=dict(t="La connexion fonctionne, mais Google bloque la lecture du contenu", s=["Avec cette adresse d’application web, nous pouvons seulement confirmer la connexion, pas lire le code. Ce n’est pas une erreur, mais une protection de Google.", "Vérifiez aussi dans Gérer les déploiements que l’application web est ouverte à « Tout le monde ».", "Pour un examen précis, enregistrez le code source (.gs, .html) en fichiers et déposez-les ci-dessus."]),
+  gs_unreach=dict(t="Impossible de se connecter à l’application web", s=["Vérifiez que l’adresse a la forme …/macros/s/…/exec. Une adresse en /dev ne s’ouvre que pour les personnes ayant le droit de modification.", "Vérifiez si un bloqueur de publicités ou le réseau de sécurité de votre établissement bloque script.google.com.", "Si l’échec persiste, enregistrez le code source en fichiers et déposez-les."]),
+  web_cors=dict(t="Ce site bloque la lecture depuis l’extérieur", s=["Le site est réglé pour que d’autres sites ne puissent pas lire son contenu (CORS). Ce n’est pas une panne du site.", "Déposez le code source en ZIP, ou placez-le dans un dépôt GitHub public et collez cette adresse.", "Si vous gérez ce site, l’en-tête de réponse Access-Control-Allow-Origin: * le rend lisible."]),
+  web_status=dict(t="La page ne répond pas normalement", s=["Ouvrez l’adresse dans un nouvel onglet pour vérifier qu’elle est correcte.", "Une page qui demande une connexion ne peut pas être lue. Collez une adresse publique.", "Le serveur est peut-être momentanément indisponible : réessayez un peu plus tard."]),
+  net_fail=dict(t="Connexion impossible", s=["Vérifiez l’orthographe et que l’adresse commence par https://.", "Vérifiez votre connexion internet, votre bloqueur de publicités et le réseau de sécurité de votre établissement.", "Si l’échec persiste, déposez le code source en ZIP."]))
+)
