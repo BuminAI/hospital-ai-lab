@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-11-29T00:37:19.836Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-11-29T08:45:39.951Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "외국인 고객 유치부터 발주까지 '약국 AI 활용법'",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550197",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T13:59:01.000Z"
+    },
+    {
+      "title": "일하는 AI 시대 \"업무 지시에도 기술은 필요해\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550190",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T13:01:15.000Z"
+    },
+    {
+      "title": "[영상] AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550182",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T12:22:54.000Z"
+    },
+    {
+      "title": "AI 시대 약사, 과도한 AI 의존 경계해야",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550175",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T11:57:25.000Z",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "title": "약국에 들어온 AI… '2026 대한민국 약사 학술제' 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=422880",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-11-29T11:50:20.000Z"
+    },
+    {
+      "title": "AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550167",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T11:22:59.000Z",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "title": "AI 시대 약국 경쟁력 \"단순 업무 효율화 넘어라\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550169",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T11:10:16.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "UAE, 국방 AI 주권 확보 나섰다…디펜스AI 출범",
+      "link": "https://zdnet.co.kr/view/?no=20261129100831",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-11-29T05:38:36.000Z"
+    },
+    {
+      "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
+      "link": "https://zdnet.co.kr/view/?no=20261128215748",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-11-29T03:30:17.000Z"
+    },
+    {
+      "title": "서울대병원, 심전도·맥파로 심박출량 추정하는 AI 의료기기 식약처 제조인증",
+      "link": "https://zdnet.co.kr/view/?no=20261129103007",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-11-29T03:25:06.000Z"
+    },
     {
       "title": "심평원 발굴 스타트업 2팀, 대통령상·총리상 수상",
       "link": "http://www.khanews.com/news/articleView.html?idxno=253373",
@@ -24,7 +90,7 @@
       "source": "병원신문",
       "pubDate": "2026-11-28T20:08:05.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "AI 학습 돕는 건강 콘텐츠 인정받은 심평원",
@@ -5311,12 +5377,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171497",
       "source": "메디칼타임즈",
       "pubDate": "2026-10-29T20:30:00.000Z"
-    },
-    {
-      "title": "로킷헬스, 유럽 CE MDR 연골 적응증 추가 신청",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171481",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-10-29T00:44:00.000Z"
     }
   ]
 }
