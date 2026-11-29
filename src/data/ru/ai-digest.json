@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-11-28T15:28:59.438Z",
+  "updatedAt": "2026-11-29T03:02:05.724Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
     {
-      "title": "После хайпа ИИ-агенты оставят рутину коду",
+      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
+      "link": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-28T19:58:46.000Z"
+    },
+    {
+      "title": "После хайпа ИИ‑агенты оставят рутину коду",
       "link": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-28T14:33:53.000Z"
     },
     {
-      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и “зоопарк” агентов",
+      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и «зоопарк» агентов",
       "link": "https://habr.com/ru/articles/1113562/?utm_campaign=1113562&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-28T14:16:58.000Z"
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/articles/1107278/?utm_campaign=1107278&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-12T19:08:08.000Z"
-    },
-    {
-      "title": "Skills + Code Mode MCP: как я научил ИИ‑агента пользоваться сотнями инструментов и не раздувать контекст",
-      "link": "https://habr.com/ru/articles/1107276/?utm_campaign=1107276&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-12T18:55:06.000Z"
     }
   ]
 }

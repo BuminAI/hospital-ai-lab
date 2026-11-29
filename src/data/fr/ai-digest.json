@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:31:41.918Z",
+  "updatedAt": "2026-11-29T03:04:27.443Z",
   "source": "ZDNet France·Le Monde·DSIH·La Croix·Numerama·Les Échos·Ouest-France·franceinfo·Libération·Le Figaro·France 24·Challenges·CNIL·Europe 1·Sud Ouest·Le Parisien·Silicon.fr·20 Minutes·La Tribune·Public Sénat·Maddyness",
   "items": [
     {
@@ -225,12 +225,6 @@
       "pubDate": "2026-11-19T15:56:48.000Z"
     },
     {
-      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-19T14:43:08.000Z"
-    },
-    {
       "title": "Une cyberattaque assistée par l’IA a ciblé la Commission européenne en octobre",
       "link": "https://www.lemonde.fr/pixels/article/2026/11/19/une-cyberattaque-assistee-par-l-ia-a-cible-la-commission-europeenne-en-octobre_6813314_4408996.html",
       "source": "Le Monde",
@@ -270,6 +264,12 @@
       "title": "Cette étude qui montre combien l'IA bouleverse déjà le marché de l'emploi pour les cols blancs",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMms0dE00eFdkX1JINmN6ell5N3d6MW4xVGc5SzdEQmVNUHBPbWlTQ0ZQS0N2S1VpeUFCdWRhQ2dUdFhzYjZjNU43bVV5Q1pGTnAwRE9tZFpvVDdNMDUzSlVZbFdmQlFMUzB4ZUNHdi12NmRuSHFuZTBXS01WOU92a2htRGtrWlI1cGJtUXpfRmg5MTRVSG92bWhaMUpKQ3llVk9OOU40TjlpTXd3X0lBUW96Z1hpMXlZMW9WSzNOQlVlTk9HZkxnSjJwSUlESHdVcmF0UEo4aHRlTm5HRGZQRXdZLWpaQVU?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -351,6 +351,18 @@
       "pubDate": "2026-11-17T08:11:26.000Z"
     },
     {
+      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "IA: dans les métiers les plus exposés, une importante baisse des offres d'emploi",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHF2VWYtOUZ6bTdQQTNaUVlJRV9RY0lKMnJXbFVXWXlub0xldXJkR0U2RXVLbXVVRU9TcHlmTkJjREF0N0FtLXpxU3NFN3YyQjI3Vks2eDBCeWVTT3pnVHc0V1ptTEprU1JzaWdZb05lVEowdlpxMFBoSkRjVnNEM0c4Q0ZtRG1wb0pBaTZRNjhxdDNLaHViX0dpTWhSS09kZGVNOHR4akJKQmVyVnFGTERBTk5OeklrUWRfdHZMQWI5em14QzlOMQ?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
@@ -372,12 +384,6 @@
       "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
       "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
-      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -403,12 +409,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNakdlWkFvWElNZUw4SzMtX2RaLXVSTnN4V2F1eEI3aGR6clVmMHhkaG42Y3dmdHZYSFNMRDlmT2JkcS1Rb0tfUmlfSkpvTEd0WEFmcE1ONmRiVWh1cG9pbUI4Q19rY2F0UWNvNXE5Wl8zODNfdXpja3NrbExRYVZXQ2VOSUdTalZPMFZIcjlQRWJ6N0NmY19fV3pfR2hIQzh5X2VkcXZMZ2xJa2l6T2FjaGNvVHJ3dzRVazBaV3QxRGVwMGNFVHp3OUFKN2NxcTlJWmZJUllHdG0xbmpfZXFTaTdRUFdHU3FoVExIWHlPYktTX0lBWmo3TEV6R3NISTRHV1F5U0k1c0k3SUJGU1ZVQXFRaTBqQQ?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "IA: dans les métiers les plus exposés, une importante baisse des offres d'emploi",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHF2VWYtOUZ6bTdQQTNaUVlJRV9RY0lKMnJXbFVXWXlub0xldXJkR0U2RXVLbXVVRU9TcHlmTkJjREF0N0FtLXpxU3NFN3YyQjI3Vks2eDBCeWVTT3pnVHc0V1ptTEprU1JzaWdZb05lVEowdlpxMFBoSkRjVnNEM0c4Q0ZtRG1wb0pBaTZRNjhxdDNLaHViX0dpTWhSS09kZGVNOHR4akJKQmVyVnFGTERBTk5OeklrUWRfdHZMQWI5em14QzlOMQ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-11-17T07:15:01.000Z"
     },
     {
       "title": "L’utilisation de l’IA a fait disparaître 100 000 offres d’emploi en 2026, et cela ne concerne pas forcément que les débutants, selon une étude",
@@ -681,15 +681,15 @@
       "pubDate": "2026-10-21T07:00:00.000Z"
     },
     {
-      "title": "Comment trouver du travail à l’ère de l’IA ? Notre palmarès des métiers refuges face aux algorithmes",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXE1RnowdmNmbnFXalZ2SUlBaVJMZTBRaTZFNHJPLWhDSkVzck1yRVNKdmgyQm5wZVF0RXZQVmMxcnEtelpBbXIxb1NnRXBWY2NTbHBPYk9sVHIteEoyS25fQ05WMWZXWWxtUGNLX3lQU3BlQ2ctekdXVWVsZ1Z0SUg1MzlzbEliT1RjaFpUQjdiTm1WRkpJOTE0Y092R3d0S2tNRkI5NWhfYUh1QkhFYlZHejJtM2RlN2pyQnlBMG5DQWU0RmdmTHVzTVdES1E2YUpEd0lTdUtkcDNlM1RUOTh6TFRLQQ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-10-20T07:00:00.000Z"
-    },
-    {
       "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWTBSeDQ2YnB2YlZDRXNIVGstRDctN0JCRXV2Ymd2Y3hlQmpZUHR0bm1Bc2tCb2xtVWZGWGpKVW9Obk5JUHpYWERWVXhlX0NyX1I1MGhZem9SRnVvakE?oc=5",
       "source": "CNIL",
+      "pubDate": "2026-10-20T07:00:00.000Z"
+    },
+    {
+      "title": "Comment trouver du travail à l’ère de l’IA ? Notre palmarès des métiers refuges face aux algorithmes",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXE1RnowdmNmbnFXalZ2SUlBaVJMZTBRaTZFNHJPLWhDSkVzck1yRVNKdmgyQm5wZVF0RXZQVmMxcnEtelpBbXIxb1NnRXBWY2NTbHBPYk9sVHIteEoyS25fQ05WMWZXWWxtUGNLX3lQU3BlQ2ctekdXVWVsZ1Z0SUg1MzlzbEliT1RjaFpUQjdiTm1WRkpJOTE0Y092R3d0S2tNRkI5NWhfYUh1QkhFYlZHejJtM2RlN2pyQnlBMG5DQWU0RmdmTHVzTVdES1E2YUpEd0lTdUtkcDNlM1RUOTh6TFRLQQ?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-10-20T07:00:00.000Z"
     },
     {
