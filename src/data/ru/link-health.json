@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-11-28T01:44:14.469Z",
+  "checkedAt": "2026-11-29T00:07:03.817Z",
   "total": 125,
-  "ok": 96,
-  "unknown": 29,
+  "ok": 99,
+  "unknown": 26,
   "unknownList": [
     {
       "url": "https://www.vademec.ru/news/2026/08/18/moskovskaya-oblast-zakupit-superkompyutery-dlya-uskoreniya-raboty-meditsinskikh-ii/",
@@ -19,14 +19,6 @@
     {
       "url": "https://minzdrav.gov.ru/poleznye-resursy/natsionalnye-proekty-rossii-prodolzhitelnaya-i-aktivnaya-zhizn-novye-tehnologii-sberezheniya-zdorovya",
       "status": 0
-    },
-    {
-      "url": "https://www.mos.ru/news/item/110822073/",
-      "status": 403
-    },
-    {
-      "url": "https://www.mos.ru/news/item/175489073/",
-      "status": 403
     },
     {
       "url": "https://minzdrav.gov.ru/documents/9646-metodicheskie-rekomendatsii-po-kategorirovaniyu-ob-ektov-kriticheskoy-informatsionnoy-infrastruktury-sfery-zdravoohraneniya",
@@ -53,10 +45,6 @@
       "status": 0
     },
     {
-      "url": "https://www.mos.ru/mayor/themes/16042050/",
-      "status": 403
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/10/15/uchenye-predlozhili-fiksirovat-raskhozhdeniya-mezhdu-vrachom-i-ii-dlya-povysheniya-prozrachnosti-i-o/",
       "status": 0
     },
@@ -81,11 +69,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
+      "url": "https://www.pomph.ru/jour/article/view/244",
       "status": 0
     },
     {
-      "url": "https://www.pomph.ru/jour/article/view/244",
+      "url": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
       "status": 0
     },
     {
@@ -105,11 +93,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
+      "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
       "status": 0
     },
     {
-      "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
+      "url": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
       "status": 0
     },
     {
