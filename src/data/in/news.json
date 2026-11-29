@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-11-29T03:13:24.361Z",
-  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · The Indian Express",
+  "updatedAt": "2026-11-29T12:29:56.331Z",
+  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · Analytics India Magazine",
   "items": [
+    {
+      "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+      "link": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+      "source": "Analytics India Magazine",
+      "pubDate": "2026-11-29T05:30:00.000Z"
+    },
     {
       "title": "AI-driven nutrition must combine cultural relevance with scientific validation: Experts",
       "link": "https://health.economictimes.indiatimes.com/news/industry/ai-driven-nutrition-must-combine-cultural-relevance-with-scientific-validation-experts/136224023",
@@ -254,12 +260,6 @@
       "link": "https://www.expresshealthcare.in/news/seven-medical-associations-join-unbloc-to-discuss-ai-adoption-in-clinical-practice/455751/",
       "source": "Express Healthcare",
       "pubDate": "2026-11-03T12:12:03.000Z"
-    },
-    {
-      "title": "When ChatGPT’s medical advice led to tragedy",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/when-chatgpts-medical-advice-led-to-tragedy-10941764/",
-      "source": "The Indian Express",
-      "pubDate": "2026-10-29T08:23:12.000Z"
     }
   ]
 }
