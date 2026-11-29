@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-29T03:04:27.443Z",
-  "source": "ZDNet France·Le Monde·DSIH·La Croix·Numerama·Les Échos·Ouest-France·franceinfo·Libération·Le Figaro·France 24·Challenges·CNIL·Europe 1·Sud Ouest·Le Parisien·Silicon.fr·20 Minutes·La Tribune·Public Sénat·Maddyness",
+  "updatedAt": "2026-11-29T15:33:51.127Z",
+  "source": "franceinfo·ZDNet France·Le Monde·DSIH·La Croix·Numerama·Les Échos·Ouest-France·Libération·Le Figaro·France 24·Challenges·CNIL·Europe 1·Sud Ouest·Le Parisien·20 Minutes·Silicon.fr·La Tribune·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Pr&#xE9;sidentielle 2027&#xA0;: \"Des enqu&#xEA;tes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+      "link": "https://www.franceinfo.fr/elections/direct-election-presidentielle-marine-le-pen-attendue-dimanche-matin-a-la-foire-des-herolles-dans-la-vienne_8305497.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-11-29T13:45:49.000Z"
+    },
+    {
+      "title": "\"Nvidia sans Jensen Huang, c'est comme les Bulls sans Michael Jordan\"&#xA0;: comment une crise de gouvernance dans le secteur de l'IA a fait trembler les march&#xE9;s",
+      "link": "https://www.franceinfo.fr/internet/nvidia/recit-nvidia-sans-jensen-huang-c-est-comme-les-bulls-sans-michael-jordan-comment-une-crise-de-gouvernance-dans-le-secteur-de-l-ia-a-fait-trembler-les-marches_8302998.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-11-29T06:00:15.000Z"
+    },
     {
       "title": "J'ai testé Claude Sheets sur trois tâches, et ça m'a permis de gagner des heures de travail, en seulement 10 minutes",
       "link": "https://www.zdnet.fr/pratique/jai-teste-claude-sheets-sur-trois-taches-et-ca-ma-permis-de-gagner-des-heures-de-travail-en-seulement-10-minutes-508834.htm#xtor=RSS-1",
@@ -165,12 +177,6 @@
       "pubDate": "2026-11-20T18:00:18.000Z"
     },
     {
-      "title": "IA et éducation : une résolution mondiale pour la protection des données",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CekcwbW90a0FaazBxTzM3bVF4WHZNMUluVkJKekgzak05dmFDaTRORWZBRFlNeVhJRUlwd0RxX1NXY2d6R3U1SkpaSTRBY0x4?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-11-20T15:41:42.000Z"
-    },
-    {
       "title": "« Il est urgent de définir les jalons d’une médecine collaborative où l’alliance entre l’IA et le soignant ne se construit pas au détriment de ce dernier »",
       "link": "https://www.lemonde.fr/sciences/article/2026/11/20/il-est-urgent-de-definir-les-jalons-d-une-medecine-collaborative-ou-l-alliance-entre-l-ia-et-le-soignant-ne-se-construit-pas-au-detriment-de-ce-dernier_6813619_1650684.html",
       "source": "Le Monde",
@@ -187,6 +193,12 @@
       "link": "https://www.lemonde.fr/economie/article/2026/11/20/ia-et-droit-d-auteur-la-proposition-de-loi-visant-a-proteger-la-creation-reste-enlisee-a-l-assemblee_6813614_3234.html",
       "source": "Le Monde",
       "pubDate": "2026-11-20T09:30:00.000Z"
+    },
+    {
+      "title": "IA et éducation : une résolution mondiale pour la protection des données",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CekcwbW90a0FaazBxTzM3bVF4WHZNMUluVkJKekgzak05dmFDaTRORWZBRFlNeVhJRUlwd0RxX1NXY2d6R3U1SkpaSTRBY0x4?oc=5",
+      "source": "CNIL",
+      "pubDate": "2026-11-20T08:00:00.000Z"
     },
     {
       "title": "Numéro d’urgence, 200 millions dans l’IA… Face à l’amplification des attaques, le gouvernement dévoile ses mesures d’urgence sur la cybersécurité",
@@ -309,16 +321,16 @@
       "pubDate": "2026-11-18T15:34:48.000Z"
     },
     {
-      "title": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mVEIxWDlsZ1V5Y1d5bnNXY2ljN21RUUJzT2FmNF9HQmVxbFNBd3VKblNzZXo2bXhfRlJiZzNmVXlsODNRSy1paWg2b2JMV01TODM3YUY0Nl9FX1d2OHBSZmdqTXB0V25kTVcwODlkS2RHVmc?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-11-18T13:16:41.000Z"
-    },
-    {
       "title": "Ignite 2026 : Microsoft veut faire de Copilot le « système d’exploitation du travail », où humains et agents IA collaborent",
       "link": "https://www.zdnet.fr/actualites/ignite-2026-microsoft-veut-faire-de-copilot-le-systeme-dexploitation-du-travail-ou-humains-et-agents-ia-collaborent-508078.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-11-18T08:11:11.000Z"
+    },
+    {
+      "title": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mVEIxWDlsZ1V5Y1d5bnNXY2ljN21RUUJzT2FmNF9HQmVxbFNBd3VKblNzZXo2bXhfRlJiZzNmVXlsODNRSy1paWg2b2JMV01TODM3YUY0Nl9FX1d2OHBSZmdqTXB0V25kTVcwODlkS2RHVmc?oc=5",
+      "source": "CNIL",
+      "pubDate": "2026-11-18T08:00:00.000Z"
     },
     {
       "title": "« L’IA donne des superpouvoirs aux cyber attaquants et on doit s’y adapter », prévient le commandant de la cyberdéfense",
@@ -363,6 +375,18 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
@@ -372,24 +396,6 @@
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Orange Ventures lève 250 millions € pour l’IA et la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVZWaXJxbHQwLWdsbWVqM0ZGTEJtVmMxMU9YeXhibENfZTFCeXZGa2pSMUw1WGNrMExLdVZLYXVlcWlLNW1pMEhKQjJDSFRVdU1XMWhuTG5JUVh2enFKVjdKWGFkRFgwR3J0VE55Tm5KckI2aEpRUXBaVWhDbXBwYm9Ba2czMXBGampOMW1OTnl1OEdiSlc0SktTLUNuVlJ0WTF2WkRmWm9HZXJj0gGyAUFVX3lxTE95NXZQZ1dCZWFNMWkySTc0QTNZU25aUVlrQ0tGUmhiOG04WkVVWG9PSEQ4Ym9JY0p0N3N1YzRQQldUMV96a1kwcTZnVVA3TjNya05sb01BTWxCeHltYzAwcl9CQl95Ymo1WFI1bjdkemFuT1Y3aTFZQk5tNTJ2RlQ4bGpRYXdLeFA3TlJGdE9nYk1IQ25ZWXhaNFVOSzhTWGhxQWtqQjBySVRCMjk3eVd1WVE?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
-      "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -411,6 +417,18 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "Orange Ventures lève 250 millions € pour l’IA et la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVZWaXJxbHQwLWdsbWVqM0ZGTEJtVmMxMU9YeXhibENfZTFCeXZGa2pSMUw1WGNrMExLdVZLYXVlcWlLNW1pMEhKQjJDSFRVdU1XMWhuTG5JUVh2enFKVjdKWGFkRFgwR3J0VE55Tm5KckI2aEpRUXBaVWhDbXBwYm9Ba2czMXBGampOMW1OTnl1OEdiSlc0SktTLUNuVlJ0WTF2WkRmWm9HZXJj0gGyAUFVX3lxTE95NXZQZ1dCZWFNMWkySTc0QTNZU25aUVlrQ0tGUmhiOG04WkVVWG9PSEQ4Ym9JY0p0N3N1YzRQQldUMV96a1kwcTZnVVA3TjNya05sb01BTWxCeHltYzAwcl9CQl95Ymo1WFI1bjdkemFuT1Y3aTFZQk5tNTJ2RlQ4bGpRYXdLeFA3TlJGdE9nYk1IQ25ZWXhaNFVOSzhTWGhxQWtqQjBySVRCMjk3eVd1WVE?oc=5",
+      "source": "Silicon.fr",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "L’utilisation de l’IA a fait disparaître 100 000 offres d’emploi en 2026, et cela ne concerne pas forcément que les débutants, selon une étude",
       "link": "https://www.lemonde.fr/economie/article/2026/11/17/l-essor-de-l-ia-ralentit-les-recrutements-des-metiers-les-plus-automatisables-au-dela-des-postes-juniors_6812918_3234.html",
       "source": "Le Monde",
@@ -421,12 +439,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbW5fdFJ6N0NQRGI2TTV1b0gzUWljdGw5TkZvRkJnQk5saHF3cHIwZDhFRHlKcjVXcDhCeXBqd1NHR0RyWjFRak1pd1VXZUVISFhUZmlmZ1hOX3gtdVRCcTY2bmtGZEE2Z1JKTk5jYWV0dDVkaWFSVzIyMWxVSWVpSVRXb3hfSVI1ajRtZENVVGNWN3REYU1QaG1ZbWNfZlhyenVodTMxaG1NVUM5YnEwMjVhOU9UOThXdXN1QlF2YmJTVkxqR2JqWkJmbWhKU2k3ZXhMTFRUMTBzSVl2OEVJbS1nNThZLU5FcVo5Qkk1a2tjNFBhYVh1ODRVRWxkWi1YbnRLb0dWcTdFQjBpYzdYN1RvUHl6VldDU09FR0ZfOTdtc01BYTRqMFJVZE54QzFUbFpOZWlfZXlaMk1oT0ZFVnN3?oc=5",
       "source": "Ouest-France",
       "pubDate": "2026-11-17T05:30:32.000Z"
-    },
-    {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T05:00:21.000Z"
     },
     {
       "title": "5 façons dont l'IA va transformer la manière dont vous protégez votre entreprise en 2027",
@@ -651,15 +663,15 @@
       "pubDate": "2026-10-26T07:00:00.000Z"
     },
     {
-      "title": "Les entreprises ne savent pas quelle IA elles utilisent",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KY0N6MzVlczljb01TSlFVc25EbVBZWHVMNGt1U09PNkU5YlVRb0FmUVVNLVNlUFhENFJ2cXllQkhIMlFudFJ5UDFxa18?oc=5",
-      "source": "Maddyness",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
       "title": "5 000 emplois remplacés par l’IA ? Barclays taille dans ses effectifs au nom des « gains d’efficacité » permis par l’intelligence artificielle",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTEM4ZVVDdEEwczFQMHhxNkNkWl9YSW9vQUFIelRxeUc1V2xWc2ExOHpuVlA1Q181NnhVaGt3V3JWd1dCQXhwb19iRWk0UnRSNkZJM2FKMjdJSVZUZkYwVnJjdWw4a3dUZ3ZjdEg2aVlBT081M0liODMwVkNiSEdHS2VJMGVuRlpTMW9BLUJfNGVydmV0SHFhUXhpWmtuRW9XVG9NYm81UzduazVqa1FFdjI3VHB0V1hISldBSnpwS1hRTmxiOWpsTzRBMzhhMlZ3ZDR2Y01jc3BLVXRfRklYS2NJd1ozb3pDMDE2MHRwZzRKRnVFWHFLY0xvV3duenBKQm9EVFBQalV1ZnFNS3JTYXAxR3lHa3J0VzhYMDF0OWt2Z00?oc=5",
       "source": "Challenges",
+      "pubDate": "2026-10-22T07:00:00.000Z"
+    },
+    {
+      "title": "Les entreprises ne savent pas quelle IA elles utilisent",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KY0N6MzVlczljb01TSlFVc25EbVBZWHVMNGt1U09PNkU5YlVRb0FmUVVNLVNlUFhENFJ2cXllQkhIMlFudFJ5UDFxa18?oc=5",
+      "source": "Maddyness",
       "pubDate": "2026-10-22T07:00:00.000Z"
     },
     {
@@ -681,15 +693,15 @@
       "pubDate": "2026-10-21T07:00:00.000Z"
     },
     {
-      "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWTBSeDQ2YnB2YlZDRXNIVGstRDctN0JCRXV2Ymd2Y3hlQmpZUHR0bm1Bc2tCb2xtVWZGWGpKVW9Obk5JUHpYWERWVXhlX0NyX1I1MGhZem9SRnVvakE?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-10-20T07:00:00.000Z"
-    },
-    {
       "title": "Comment trouver du travail à l’ère de l’IA ? Notre palmarès des métiers refuges face aux algorithmes",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXE1RnowdmNmbnFXalZ2SUlBaVJMZTBRaTZFNHJPLWhDSkVzck1yRVNKdmgyQm5wZVF0RXZQVmMxcnEtelpBbXIxb1NnRXBWY2NTbHBPYk9sVHIteEoyS25fQ05WMWZXWWxtUGNLX3lQU3BlQ2ctekdXVWVsZ1Z0SUg1MzlzbEliT1RjaFpUQjdiTm1WRkpJOTE0Y092R3d0S2tNRkI5NWhfYUh1QkhFYlZHejJtM2RlN2pyQnlBMG5DQWU0RmdmTHVzTVdES1E2YUpEd0lTdUtkcDNlM1RUOTh6TFRLQQ?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-10-20T07:00:00.000Z"
+    },
+    {
+      "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWTBSeDQ2YnB2YlZDRXNIVGstRDctN0JCRXV2Ymd2Y3hlQmpZUHR0bm1Bc2tCb2xtVWZGWGpKVW9Obk5JUHpYWERWVXhlX0NyX1I1MGhZem9SRnVvakE?oc=5",
+      "source": "CNIL",
       "pubDate": "2026-10-20T07:00:00.000Z"
     },
     {

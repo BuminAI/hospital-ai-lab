@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-11-29T03:02:05.724Z",
+  "updatedAt": "2026-11-29T15:31:00.079Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Phasm: зачем я написал свою нативную IDE вокруг терминала и AI-агентов",
+      "link": "https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T15:19:37.000Z"
+    },
+    {
+      "title": "Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей",
+      "link": "https://habr.com/ru/articles/1104300/?utm_campaign=1104300&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T14:11:49.000Z"
+    },
+    {
+      "title": "Speech Analytics: как обновлять ИИ‑модели и не ломать оценку качества звонков",
+      "link": "https://habr.com/ru/articles/1113622/?utm_campaign=1113622&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T09:15:46.000Z"
+    },
+    {
+      "title": "[Перевод] Как быть амбициознее в работе с ИИ: руководство от команды Claude и зачем к MCP-данным прикладывать инструкции",
+      "link": "https://habr.com/ru/articles/1113666/?utm_campaign=1113666&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T08:07:41.000Z"
+    },
+    {
+      "title": "Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов",
+      "link": "https://3dnews.ru/1151934/claude-obvinili-v-sabotage-iiissledovaniy-anthropic-peregnula-s-zashchitoy-ot-konkurentov",
+      "source": "3DNews",
+      "pubDate": "2026-11-29T07:52:00.000Z"
+    },
     {
       "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
       "link": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
@@ -1771,36 +1801,6 @@
       "link": "https://3dnews.ru/1151241/oni-mogut-pogubit-vseh-nas-v-ssha-cherez-sud-potrebovali-zapretit-openai-google-i-drugim-obuchat-peredovie-iimodeli",
       "source": "3DNews",
       "pubDate": "2026-11-12T21:33:00.000Z"
-    },
-    {
-      "title": "Microsoft показала, как превратить ИИ-агента в троян, изменив всего семь нейронов",
-      "link": "https://3dnews.ru/1151240/microsoft-pokazala-kak-prevratit-iiagenta-v-troyan-izmeniv-vsego-sem-neyronov",
-      "source": "3DNews",
-      "pubDate": "2026-11-12T21:23:00.000Z"
-    },
-    {
-      "title": "Google представила Gemini 4 Hydrogen — модель работает в 2,5 раза быстрее предшественницы и уже доступна всем",
-      "link": "https://3dnews.ru/1151236/google-predstavila-gemini-4-hydrogen-model-rabotaet-v-25-raza-bistree-predshestvennitsi-i-uge-dostupna-vsem",
-      "source": "3DNews",
-      "pubDate": "2026-11-12T20:01:00.000Z"
-    },
-    {
-      "title": "Профили критических сбоев ИИ-агентов с функцией вызова с реальным эффектом: DeepSeek V4 Pro и Gemini 3.8 Flash",
-      "link": "https://habr.com/ru/articles/1107288/?utm_campaign=1107288&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-12T19:54:25.000Z"
-    },
-    {
-      "title": "Увольнения, засилье ИИ и умершие надежды: исследование показало удручающее состояние игровой индустрии в 2026 году",
-      "link": "https://3dnews.ru/1151234/uvolneniya-zasile-ii-i-umershie-nadegdi-issledovanie-pokazalo-udruchayushchee-sostoyanie-igrovoy-industrii-v-2026-godu",
-      "source": "3DNews",
-      "pubDate": "2026-11-12T19:23:00.000Z"
-    },
-    {
-      "title": "Как работать с кодинг агентами (Claude Code, Codex, Gemini CLI, Antigravity CLI) через Telegram",
-      "link": "https://habr.com/ru/articles/1107278/?utm_campaign=1107278&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-12T19:08:08.000Z"
     }
   ]
 }
