@@ -1,12 +1,52 @@
 {
-  "updatedAt": "2026-11-29T08:45:39.951Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-11-29T17:49:43.433Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "반품 확인부터 유사약 검색까지…약사가 만든 AI 활용사례",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550250",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T20:49:28.000Z"
+    },
+    {
+      "title": "심평원, 건강정보 영상 AI 학습용 개방 등 공로로 공공저작물 최우수상 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243010",
+      "source": "라포르시안",
+      "pubDate": "2026-11-29T19:20:00.000Z",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "title": "고려대 안암병원, ‘KUM AI+Digital Bio Med Summit 2026’ 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253404",
+      "source": "병원신문",
+      "pubDate": "2026-11-29T16:45:00.000Z"
+    },
+    {
+      "title": "같은 심부전 치료제, 누구에게 더 효과적일까?… AI로 예측",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253401",
+      "source": "병원신문",
+      "pubDate": "2026-11-29T16:39:00.000Z"
+    },
+    {
+      "title": "AI 활용 부문 대상 이광재 약사 \"기술보다 중요한 건 '시도'\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550222",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T16:30:00.000Z"
+    },
+    {
+      "title": "\"조제 넘어 환자 곁으로\"…AI 시대 약사, 임상적 판단과 책임이 경쟁력",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550235",
+      "source": "약사공론",
+      "pubDate": "2026-11-29T16:03:07.000Z"
+    },
     {
       "title": "외국인 고객 유치부터 발주까지 '약국 AI 활용법'",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550197",
       "source": "약사공론",
-      "pubDate": "2026-11-29T13:59:01.000Z"
+      "pubDate": "2026-11-29T13:59:01.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "일하는 AI 시대 \"업무 지시에도 기술은 필요해\"",
@@ -40,7 +80,7 @@
       "source": "약사공론",
       "pubDate": "2026-11-29T11:22:59.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "AI 시대 약국 경쟁력 \"단순 업무 효율화 넘어라\"",
