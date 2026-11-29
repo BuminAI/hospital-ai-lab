@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-11-28T20:38:23.018Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 自由時報 · 醫療新聞網 · 經濟日報",
+  "updatedAt": "2026-11-29T02:41:45.462Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 經濟日報",
   "items": [
+    {
+      "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
+      "link": "https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/",
+      "source": "科技新報",
+      "pubDate": "2026-11-29T02:30:22.000Z"
+    },
     {
       "title": "外媒盯上台灣 AI 伺服器大量流向東南亞 科技業籲強化法遵",
       "link": "https://money.udn.com/money/story/5612/9908437",
@@ -673,12 +679,6 @@
       "link": "https://www.cna.com.tw/news/aipl/202610290374.aspx",
       "source": "中央社",
       "pubDate": "2026-10-29T04:00:00.000Z"
-    },
-    {
-      "title": "Google 與 NASA 聯手打造深空 AI 機器人，化身太空專屬醫療與後勤助手",
-      "link": "https://technews.tw/2026/10/29/google-is-building-a-robot-medic-for-nasa/",
-      "source": "科技新報",
-      "pubDate": "2026-10-29T02:40:54.000Z"
     }
   ]
 }
