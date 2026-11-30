@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-30T02:58:49.913Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Le Figaro · 20 Minutes · Libération · Ouest-France · Sud Ouest · Hospimedia · Le Parisien · Egora · Les Échos · Numerama · France 24",
+  "updatedAt": "2026-11-30T14:31:58.971Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · franceinfo · 20 Minutes · Libération · Les Échos · Sud Ouest · Hospimedia · Le Parisien · Egora",
   "items": [
+    {
+      "title": "ENQUÊTE. Des mélanomes pris pour des grains de beauté bénins : les failles du dépistage cutané en pharmacie",
+      "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html#xtor=RSS-3-%5Bsante%5D",
+      "source": "franceinfo",
+      "pubDate": "2026-11-30T11:40:10.000Z"
+    },
+    {
+      "title": "MedGPT bientôt dans le giron d'Equasens",
+      "link": "https://dsih.fr/articles/6483/medgpt-bientot-dans-le-giron-dequasens",
+      "source": "DSIH",
+      "pubDate": "2026-11-30T00:00:00.000Z"
+    },
     {
       "title": "Santé et IA : Alan et Cegedim Santé accélèrent grâce à l'agentique",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVpHb0wxVFJMZjYtcFVuaXNUc2R6MDBWWS03bkZRclRuM1NnSkRoTVY3SFk2NzdHYXVNSF9yN2dDMnJGZV8tdEF6TWotTHpnM1lsOFhzblNOWkR6SWFRZzE1LTl2Z0c3QW9uWmVoZl9xdkRFSGFTbTI5eHh0c0JnU1FwYlN2R1Y3X0J6Zkk3US1pQ1hfRjhLWUhTd2NSWW52VHpXUE5NRXhOc1Nhbmhn?oc=5",
@@ -421,12 +433,6 @@
       "link": "https://dsih.fr/articles/6447/think-club-titanlink-les-ehpad-construisent-avec-axigate-link-les-usages-numeriques-de-demain",
       "source": "DSIH",
       "pubDate": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "title": "Le manager de demain devra maîtriser l'IA opérationnelle",
-      "link": "http://www.infirmiers.com/services/cadre-de-sante/le-manager-de-demain-devra-maitriser-lia-operationnelle",
-      "source": "Infirmiers.com",
-      "pubDate": "2026-10-30T13:46:52.000Z"
     }
   ]
 }
