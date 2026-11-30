@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-11-29T15:31:00.079Z",
+  "updatedAt": "2026-11-30T03:25:38.702Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ",
+      "link": "https://3dnews.ru/1151948/anthropic-otritsaet-chto-claude-sabotiruet-chugie-issledovaniya-v-sfere-ii",
+      "source": "3DNews",
+      "pubDate": "2026-11-29T22:49:00.000Z"
+    },
+    {
+      "title": "Онлайн‑митап по разработке интерфейсов с помощью ИИ 10 декабря",
+      "link": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T19:06:08.000Z"
+    },
+    {
+      "title": "Мой метод работы с ИИ. Почему хайповый агент хорош не во всём, где теряется замысел",
+      "link": "https://habr.com/ru/articles/1113778/?utm_campaign=1113778&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-29T16:09:27.000Z"
+    },
     {
       "title": "Phasm: зачем я написал свою нативную IDE вокруг терминала и AI-агентов",
       "link": "https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-13_rossijskie_kompanii_pereplachivayut",
       "source": "CNews",
       "pubDate": "2026-11-13T04:18:00.000Z"
-    },
-    {
-      "title": "ITFB Group и BSS объединили распознавание документов и корпоративную базу знаний с ИИ-помощником",
-      "link": "https://www.cnews.ru/news/line/2026-11-13_itfb_group_i_bss_obedinili_raspoznavanie",
-      "source": "CNews",
-      "pubDate": "2026-11-13T04:08:00.000Z"
-    },
-    {
-      "title": "Путь к локальному LLM — модель которую я наконец-то реально использую каждый день",
-      "link": "https://habr.com/ru/articles/1107310/?utm_campaign=1107310&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-12T21:36:21.000Z"
-    },
-    {
-      "title": "«Они могут погубить всех нас»: в США через суд потребовали запретить OpenAI, Google и другим обучать передовые ИИ-модели",
-      "link": "https://3dnews.ru/1151241/oni-mogut-pogubit-vseh-nas-v-ssha-cherez-sud-potrebovali-zapretit-openai-google-i-drugim-obuchat-peredovie-iimodeli",
-      "source": "3DNews",
-      "pubDate": "2026-11-12T21:33:00.000Z"
     }
   ]
 }
