@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-11-30T01:37:51.016Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · The New York Times · Healthcare Business Today · BBC News · Federal Register · JAMA Network",
+  "updatedAt": "2026-11-30T12:16:12.252Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · WIRED · NEJM AI · Radiology Business · BBC News · The New York Times · JAMA Network · Federal Register",
   "items": [
+    {
+      "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+      "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "source": "WIRED",
+      "pubDate": "2026-11-30T07:00:00.000Z"
+    },
+    {
+      "title": "AI model predicts disease risk using only a patient’s body shape",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-model-predicts-disease-risk-using-only-patients-body-shape",
+      "source": "Radiology Business",
+      "pubDate": "2026-11-30T06:03:57.000Z"
+    },
+    {
+      "title": "Radiologist launches AI company focused on measuring BAC using routine mammograms",
+      "link": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms",
+      "source": "Radiology Business",
+      "pubDate": "2026-11-30T04:18:15.000Z"
+    },
     {
       "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
       "link": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
@@ -1009,12 +1033,6 @@
       "link": "https://hitconsultant.net/2026/11/02/hippocratic-ai-unveils-polaris-6-ultra-bedside-intuition-healthcare-model/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-02T15:00:00.000Z"
-    },
-    {
-      "title": "STAT+: FDA, CMS scramble to avoid regulatory logjam as more states look to test AI in clinical settings",
-      "link": "https://www.statnews.com/2026/10/30/fda-cms-health-ai-regulation-state-sandboxes-run-into-federal-rules/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-10-30T08:30:00.000Z"
     }
   ]
 }
