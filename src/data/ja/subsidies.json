@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T18:21:44.439Z",
+  "updatedAt": "2026-11-30T07:57:40.133Z",
   "items": [
     {
       "id": "a0WJ200000CDKBZMA5",
@@ -72,6 +72,18 @@
       "area": "東京都",
       "startDate": "2026-10-16T05:00:00.000Z",
       "endDate": "2027-02-15T14:59:00.000Z"
+    },
+    {
+      "id": "a0WJ200000CDdemMAD",
+      "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdemMAD",
+      "usePurpose": "資金繰りを改善したい",
+      "catchPhrase": "",
+      "maxLimit": 0,
+      "rate": "",
+      "area": "東京都",
+      "startDate": "2026-11-29T23:00:00.000Z",
+      "endDate": "2027-02-26T14:59:00.000Z"
     },
     {
       "id": "a0WJ200000CDap3MAD",
@@ -155,6 +167,18 @@
       "rate": "",
       "area": "東京都",
       "startDate": "2026-07-01T01:00:00.000Z",
+      "endDate": "2027-03-31T14:59:00.000Z"
+    },
+    {
+      "id": "a0WfQ00000458U5UAI",
+      "title": "令和８年度介護支援専門員再就業等支援事業の実施に伴う介護と仕事の両立支援制度整備奨励金",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ00000458U5UAI",
+      "usePurpose": "雇用・職場環境を改善したい",
+      "catchPhrase": "中小企業の介護離職を防ぐ取組を、東京都が支援します",
+      "maxLimit": 1000000,
+      "rate": "",
+      "area": "東京都",
+      "startDate": "2026-10-28T06:35:00.000Z",
       "endDate": "2027-03-31T14:59:00.000Z"
     },
     {
