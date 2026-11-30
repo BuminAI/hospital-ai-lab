@@ -1,7 +1,145 @@
 {
-  "updatedAt": "2026-11-29T17:49:43.433Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-11-30T00:12:55.599Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "삼성, 'RSNA 2026'서 AI 영상진단 기술 공개",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=422900",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-11-30T09:04:35.000Z"
+    },
+    {
+      "title": "이화의료원, 제11차 이화메디테크포럼 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415898",
+      "source": "메디칼업저버",
+      "pubDate": "2026-11-30T08:24:53.000Z",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "title": "[헬스인·싸] AI 시대 의료 전문가 평가 기준은 ‘판단과 책임’",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=242997",
+      "source": "라포르시안",
+      "pubDate": "2026-11-30T07:30:00.000Z"
+    },
+    {
+      "title": "의료 AI, 병원 시스템과 연결된다…RSNA서 실전 진료 시연",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=422894",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-11-30T07:18:01.000Z"
+    },
+    {
+      "title": "의료 AI 경쟁 달라졌다…'잘 찾는 기술' 넘어 '병원 효율'로",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=422892",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-11-30T07:04:02.000Z"
+    },
+    {
+      "title": "광주기독병원 이승욱 병원장 연임",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017606",
+      "source": "의학신문",
+      "pubDate": "2026-11-30T06:54:35.000Z",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "title": "고상백 진흥원장, 보건산업 도약 해법은 '인재·기술·자본'",
+      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044999",
+      "source": "청년의사",
+      "pubDate": "2026-11-30T06:12:52.000Z"
+    },
+    {
+      "title": "보건산업 수출 300억 달러 눈앞… 보산진, '인재·자본'에 방점",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81200",
+      "source": "히트뉴스",
+      "pubDate": "2026-11-30T06:03:00.000Z",
+      "popular": true,
+      "rank": 3
+    },
+    {
+      "title": "의협, 26개 전산시스템 통합 ‘개인 AI 연동ㆍ데이터 중개’ 추진",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259593",
+      "source": "의약뉴스",
+      "pubDate": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "title": "최경숙 차기 병원약사회장, AI로 확보한 시간은 환자 곁으로",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=422889",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "title": "‘일하는 AI’에 ‘임상 전문성’ 더해 미래 약사 직능 해법 찾았다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550256",
+      "source": "약사공론",
+      "pubDate": "2026-11-30T05:55:00.000Z"
+    },
+    {
+      "title": "인하대병원, 국가 R&D·개방형실험실 기반 연구혁신 사업화 가속",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017587",
+      "source": "의학신문",
+      "pubDate": "2026-11-30T05:50:00.000Z"
+    },
+    {
+      "title": "‘장비’서 ‘AI·진단·웨어러블’로…K-의료기기, MEDICA 2026 판도 바꿨다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017575",
+      "source": "의학신문",
+      "pubDate": "2026-11-30T05:50:00.000Z"
+    },
+    {
+      "title": "최경숙 병원약사회장 당선인 \"할 일이 많아 가슴 뛴다\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550200",
+      "source": "약사공론",
+      "pubDate": "2026-11-30T05:50:00.000Z"
+    },
+    {
+      "title": "[영상] AX 시대, 의료의 미래와 기회를 조망하다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550198",
+      "source": "약사공론",
+      "pubDate": "2026-11-30T05:50:00.000Z"
+    },
+    {
+      "title": "“AI가 의사보다 잘 맞힌다”는 기사, 어디까지 믿을까",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017572",
+      "source": "의학신문",
+      "pubDate": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "title": "엔젤로보틱스 로봇 플랫폼 출시…피지컬 AI 확장",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172216",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-11-29T23:53:34.000Z"
+    },
+    {
+      "title": "루닛 유방암 AI 근거 확대…RSNA 추천 연구 선정",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172215",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-11-29T23:52:09.000Z"
+    },
+    {
+      "title": "삼성, 북미영상의학회서 고정밀 AI 기반 영상진단 솔루션 선보여",
+      "link": "https://www.yna.co.kr/view/AKR20261130025400003",
+      "source": "연합뉴스",
+      "pubDate": "2026-11-29T23:51:28.000Z"
+    },
+    {
+      "title": "삼성 영상진단 AI 전면에…현장형 초음파 첫 공개",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172214",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-11-29T23:50:40.000Z"
+    },
+    {
+      "title": "\"RSNA 출격\"…루닛, 'AI 활용' 2편 추천연구 선정",
+      "link": "https://www.newsis.com/view/NISX20261130_0003888033",
+      "source": "뉴시스",
+      "pubDate": "2026-11-29T23:44:43.000Z"
+    },
+    {
+      "title": "독거노인에 “식사하셨죠?” 은둔청년엔 “기분어때요?”…돌봄 AI 뜬다",
+      "link": "https://www.mk.co.kr/news/economy/12221243",
+      "source": "매일경제",
+      "pubDate": "2026-11-29T20:56:52.000Z"
+    },
     {
       "title": "반품 확인부터 유사약 검색까지…약사가 만든 AI 활용사례",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550250",
@@ -9,18 +147,26 @@
       "pubDate": "2026-11-29T20:49:28.000Z"
     },
     {
+      "title": "수십 분에서 몇 초로…AI가 바꾼 대학병원 진료실 풍경",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172210",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-11-29T20:20:00.000Z"
+    },
+    {
       "title": "심평원, 건강정보 영상 AI 학습용 개방 등 공로로 공공저작물 최우수상 수상",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243010",
       "source": "라포르시안",
       "pubDate": "2026-11-29T19:20:00.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "고려대 안암병원, ‘KUM AI+Digital Bio Med Summit 2026’ 개최",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253404",
       "source": "병원신문",
-      "pubDate": "2026-11-29T16:45:00.000Z"
+      "pubDate": "2026-11-29T16:45:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "같은 심부전 치료제, 누구에게 더 효과적일까?… AI로 예측",
@@ -5399,24 +5545,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171514",
       "source": "메디칼타임즈",
       "pubDate": "2026-10-30T00:19:01.000Z"
-    },
-    {
-      "title": "루닛, ESG 경영 성과 인정…산업부 장관 표창",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171507",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-10-29T23:49:25.000Z"
-    },
-    {
-      "title": "건보공단, 공공기관 AI 혁신 챌린지 최우수상 수상",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=251948",
-      "source": "병원신문",
-      "pubDate": "2026-10-29T20:31:00.000Z"
-    },
-    {
-      "title": "커지는 의료 AI 시장…IT 기업들도 잇따라 도전장",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171497",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-10-29T20:30:00.000Z"
     }
   ]
 }
