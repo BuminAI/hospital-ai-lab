@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-11-30T03:28:04.474Z",
-  "source": "franceinfo·ZDNet France·Le Monde·DSIH·La Croix·Numerama·Les Échos·Ouest-France·Libération·Le Figaro·France 24·Challenges·CNIL·Europe 1·Sud Ouest·Le Parisien·20 Minutes·Silicon.fr·La Tribune·Public Sénat·Maddyness",
+  "updatedAt": "2026-11-30T19:10:19.736Z",
+  "source": "Numerama·ZDNet France·DSIH·franceinfo·Le Monde·La Croix·Les Échos·Ouest-France·Libération·Le Figaro·France 24·Challenges·CNIL·Europe 1·Sud Ouest·Le Parisien·20 Minutes·Silicon.fr·La Tribune·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« Ils essaieront de saboter le travail à chaque étape » : des développeurs accusent Claude de torpiller leurs projets d IA",
+      "link": "https://www.numerama.com/cyberguerre/2387891-ils-essaieront-de-saboter-le-travail-a-chaque-etape-des-developpeurs-accusent-claude-de-torpiller-leurs-projets-dia.html",
+      "source": "Numerama",
+      "pubDate": "2026-11-30T15:15:56.000Z"
+    },
+    {
+      "title": "L'IA provoque un « choc du futur » pour les entreprises : 5 façons de s'y adapter dès aujourd'hui",
+      "link": "https://www.zdnet.fr/pratique/lia-provoque-un-choc-du-futur-pour-les-entreprises-5-facons-de-sy-adapter-des-aujourdhui-508935.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-11-30T08:11:17.000Z"
+    },
+    {
+      "title": "La Poste s’entend avec 4 syndicats sur l’IA au travail",
+      "link": "https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-11-30T05:11:29.000Z"
+    },
+    {
+      "title": "L’IA dans la Santé : et si vous transformiez l’essai ?",
+      "link": "https://dsih.fr/articles/6484/lia-dans-la-sante-et-si-vous-transformiez-lessai",
+      "source": "DSIH",
+      "pubDate": "2026-11-30T00:00:00.000Z"
+    },
     {
       "title": "Pr&#xE9;sidentielle 2027&#xA0;: \"Des enqu&#xEA;tes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
       "link": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html#xtor=RSS-3-[lestitres]",
@@ -393,15 +417,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
+      "source": "Ouest-France",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -727,6 +751,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjMzSjllZVhEZ014aC12YWp2d3daaTVXMmVYMkEzTFhpUjJ1NElSZmVmb0xOako5c05ENm5CNGhwaUR1VjEtRXBZdXFJaVlrZklRSTJaeGtyZ3BWdkY1cWVTMnBZNThRbmZNby1SM2RLaExtWXB5T2l1QlZ4WmEyWU9VQUVuaEp3bS1lQ1FJNmhCNVJCVXlMODhaejBXUE1JQ2F2ZHY3SFdkSXpiNWl2aDh4a0ZoVmFsZXd6S2pLQlRNbDI5MWtJTUktQ1E?oc=5",
       "source": "franceinfo",
       "pubDate": "2026-10-09T07:00:00.000Z"
+    },
+    {
+      "title": "Les mythes de l’IA et de la tech – Debunk #5 : « L'IA en entreprise, c'est l'IA générative »",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ReV9PbTE0NVlUbmtHRWdSSk45Q1BLYzdVVFNLVGpmdnhYWGdoRHNmYTR0eDV6YjNJZ0hMdUh0Nl9qUHF0amxHM1N0Q2I?oc=5",
+      "source": "Maddyness",
+      "pubDate": "2026-10-08T07:00:00.000Z"
     },
     {
       "title": "Près de 30% d’embauche en moins dans les métiers les plus exposés : cette étude confirme que l’intelligence artificielle a fait basculer l’emploi des jeunes",
