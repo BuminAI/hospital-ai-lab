@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-30T00:50:57.595Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 厚生労働省 · 日経クロステック",
+  "updatedAt": "2026-11-30T14:31:22.594Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の開催情報と資料を掲載しました",
+      "link": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+      "source": "デジタル庁",
+      "pubDate": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "title": "行政文書ファイルの紛失及び個人情報の漏えいのおそれについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77699.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-11-30T00:00:00.000Z"
+    },
     {
       "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
       "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
@@ -316,19 +328,6 @@
       "link": "https://www.cbnews.jp/news/entry/20261102144944",
       "source": "CBnews",
       "pubDate": "2026-11-02T08:00:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「先行実施事業の実施状況」「自治体・自治体システムベンダー向けの情報」「医療機関・薬局システムベンダー向けの情報」の資料を更新しました",
-      "link": "https://www.digital.go.jp/policies/health/public-medical-hub",
-      "source": "デジタル庁",
-      "pubDate": "2026-10-30T06:00:00.000Z"
-    },
-    {
-      "title": "オンライン診療の不正ログイン、対策強化を要請-多要素認証などの徹底求める 厚労省",
-      "link": "https://www.cbnews.jp/news/entry/20261030132022",
-      "source": "CBnews",
-      "pubDate": "2026-10-30T04:30:00.000Z",
       "tier": "B"
     }
   ]
