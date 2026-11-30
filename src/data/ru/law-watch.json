@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T23:52:57.119Z",
+  "checkedAt": "2026-11-30T00:37:13.444Z",
   "readOk": 5,
   "total": 5,
   "laws": [
@@ -11,7 +11,7 @@
       "current": "2026-07-26",
       "pending": true,
       "changed": false,
-      "lastRead": "2026-11-28T23:52:49.042Z",
+      "lastRead": "2026-11-30T00:37:00.267Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "current": "2026-08-04",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-11-28T23:52:50.652Z",
+      "lastRead": "2026-11-30T00:37:03.231Z",
       "error": null
     },
     {
@@ -33,7 +33,7 @@
       "current": "2026-08-04",
       "pending": true,
       "changed": true,
-      "lastRead": "2026-11-28T23:52:53.046Z",
+      "lastRead": "2026-11-30T00:37:06.868Z",
       "error": null
     },
     {
@@ -44,7 +44,7 @@
       "current": "2025-04-07",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-11-28T23:52:54.465Z",
+      "lastRead": "2026-11-30T00:37:09.378Z",
       "error": null
     },
     {
@@ -53,9 +53,9 @@
       "baseline": "2026-05-08",
       "baselinePending": true,
       "current": "2026-05-08",
-      "pending": true,
+      "pending": false,
       "changed": false,
-      "lastRead": "2026-11-28T23:52:55.918Z",
+      "lastRead": "2026-11-30T00:37:12.244Z",
       "error": null
     }
   ]
