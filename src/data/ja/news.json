@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-11-29T00:03:50.086Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-11-30T00:50:57.595Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 厚生労働省 · 日経クロステック",
   "items": [
+    {
+      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
+      "source": "ITmedia",
+      "pubDate": "2026-11-29T21:30:00.000Z"
+    },
+    {
+      "title": "川崎重工のフィジカルAIロボ戦略 2軸で分析、ファナック・トヨタとの違い",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00011/00378/",
+      "source": "日経クロステック",
+      "pubDate": "2026-11-29T20:00:00.000Z"
+    },
     {
       "title": "医療AI活用の範囲明確化 年内に検討着手-政府・規制改革推進会議",
       "link": "https://www.cbnews.jp/news/entry/20261127161357",
@@ -318,24 +330,6 @@
       "source": "CBnews",
       "pubDate": "2026-10-30T04:30:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（２次募集）の交付額の内示について",
-      "link": "https://www.mhlw.go.jp/stf/newpage_76961.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-10-30T00:00:00.000Z"
-    },
-    {
-      "title": "ガバメントAI 源内 利用状況アンケート調査（第1回）の結果を公表しました",
-      "link": "https://www.digital.go.jp/policies/genai/f9ed1b1c-b22f-4466-8e50-c1c9adf9f8eb",
-      "source": "デジタル庁",
-      "pubDate": "2026-10-29T23:51:04.000Z"
-    },
-    {
-      "title": "ガバメントAI 源内で「国会答弁作成支援AIアプリ」のプロトタイプ版を提供開始します",
-      "link": "https://www.digital.go.jp/policies/genai/b736d2d7-b03b-43f0-9932-eba7da7f8142",
-      "source": "デジタル庁",
-      "pubDate": "2026-10-29T23:48:18.000Z"
     }
   ]
 }
