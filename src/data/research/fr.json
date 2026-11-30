@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "France",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 2526,
-    "drug": 784,
-    "disease": 5723,
-    "trials": 595
+    "surgery": 2544,
+    "drug": 786,
+    "disease": 5768,
+    "trials": 583
   },
   "sections": {
     "surgery": [
@@ -65,6 +65,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42956788",
+        "title": "Long-term evaluation of the effectiveness and safety of autologous haematopoietic stem-cell transplantation for systemic sclerosis (NISSC1-LTE): a cohort study",
+        "source": "Lancet Rheumatol",
+        "date": "2026-10-29",
+        "authors": "Henes J, Oliveira MC, Labopin M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42956788/",
+        "doi": "10.1016/S2665-9913(26)00227-4"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42950133",
         "title": "Incidence and Risk Factors of Hepatic Artery Thrombosis and Stenosis After Pediatric Liver Transplantation: Results From the HEPATIC Registry",
         "source": "Transplantation",
@@ -72,6 +82,16 @@
         "authors": "Li W, Hartog H, Minetto J et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42950133/",
         "doi": "10.1097/TP.0000000000005920"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43106990",
+        "title": "Stemless anatomic total shoulder arthroplasty: a comparison between European and US literature",
+        "source": "J Shoulder Elb Arthroplast",
+        "date": "2026-10-27",
+        "authors": "Adio AA, Gonzalez-Morgado D, Parmar T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106990/",
+        "doi": "10.1016/j.jsea.2026.100114"
       },
       {
         "kind": "paper",
@@ -112,29 +132,49 @@
         "authors": "Yau D, Diaz-Moreno U, Cervi E et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43016986/",
         "doi": "10.1210/jendso/bvag243"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42914615",
-        "title": "Maternal and neonatal outcomes in pregnancies with cystic fibrosis after lung transplantation or during elexacaftor/tezacaftor/ivacaftor (ETI) therapy: a single-center descriptive cohort",
-        "source": "Eur J Obstet Gynecol Reprod Biol",
-        "date": "2026-10-19",
-        "authors": "Le Bars S, Tissot A, Danner-Boucher I et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42914615/",
-        "doi": "10.1016/j.ejogrb.2026.115506"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42999535",
-        "title": "Preliminary experience with controlled hypothermic storage of donor heart in combined heart transplantation",
-        "source": "JHLT Open",
-        "date": "2026-10-14",
-        "authors": "Argaw ST, Lora Ronco L, Frering A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42999535/",
-        "doi": "10.1016/j.jhlto.2026.100707"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43097045",
+        "title": "A phase 1 study of LY3214996 (temuterkib), an ERK1/2 inhibitor, administered alone or in combination with other agents for advanced and/or metastatic cancer",
+        "source": "Cancer Chemother Pharmacol",
+        "date": "2026-11-26",
+        "authors": "Pant S, Johnson M, Patel MR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43097045/",
+        "doi": "10.1007/s00280-026-04982-x"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42561120",
+        "title": "Talquetamab in patients with relapsed/refractory multiple myeloma: 3-year follow-up of the phase 1/2 MonumenTAL-1 study",
+        "source": "Blood",
+        "date": "2026-11-26",
+        "authors": "Rasche L, Schinke C, Touzeau C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42561120/",
+        "doi": "10.1182/blood.2025031994"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43076475",
+        "title": "A Phase 2 Study of Imlifidase in the Treatment of Guillain-Barré Syndrome",
+        "source": "NEJM Evid",
+        "date": "2026-11-24",
+        "authors": "Attarian S, Magy L, Echaniz-Laguna A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43076475/",
+        "doi": "10.1056/EVIDoa2600154"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42911562",
+        "title": "Rituximab vs Azathioprine for Eosinophilic Granulomatosis With Polyangiitis Maintenance Therapy: A Randomized Clinical Trial",
+        "source": "JAMA",
+        "date": "2026-11-24",
+        "authors": "Puéchal X, Pugnet G, Thoreau B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42911562/",
+        "doi": "10.1001/jama.2026.15278"
+      },
       {
         "kind": "paper",
         "id": "PMID 40259794",
@@ -147,43 +187,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42622258",
-        "title": "Fixed-duration epcoritamab plus R-CHOP for newly diagnosed LBCL with an IPI score of 3 to 5: results from the EPCORE NHL-2 trial",
-        "source": "Blood",
-        "date": "2026-11-19",
-        "authors": "Falchi L, Offner F, de Vos S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42622258/",
-        "doi": "10.1182/blood.2026033839"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42611779",
-        "title": "Eltrombopag plus cyclosporine for moderate aplastic anemia: a placebo-controlled, double-blind phase 3 trial",
-        "source": "Blood",
-        "date": "2026-11-19",
-        "authors": "Höchsmann B, Schafhausen P, Beier F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42611779/",
-        "doi": "10.1182/blood.2025032682"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43024019",
-        "title": "Association of sex and age on outcomes of maintenance treatment in pati​ents with advanced esophagogastric adenocarcinoma: an exploratory analysis of the randomized AIO-YMO-0111-MATEO trial",
-        "source": "J Cancer Res Clin Oncol",
-        "date": "2026-11-13",
-        "authors": "Stocker G, Stelmach R, Lorenzen S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43024019/",
-        "doi": "10.1007/s00432-026-06662-y"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42933460",
-        "title": "Sacituzumab tirumotecan versus treatment of physician's choice in previously treated endometrial cancer (TroFuse-005/ENGOT-en23/GOG-3095): a randomised, open-label, phase 3 trial",
-        "source": "Lancet",
-        "date": "2026-10-26",
-        "authors": "Lorusso D, Martin-Babau J, Backes F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933460/",
-        "doi": "10.1016/S0140-6736(26)02099-4"
+        "id": "PMID 42976409",
+        "title": "Personalized biomarker-based treatment strategy in patients with recurrent/metastatic squamous cell carcinoma of the head and neck: Results of the biomarker-driven cohorts of the EORTC-HNCG-1559 trial (UPSTREAM)",
+        "source": "Eur J Cancer",
+        "date": "2026-10-30",
+        "authors": "Galot R, Le Tourneau C, Licitra L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976409/",
+        "doi": "10.1016/j.ejca.2026.117791"
       },
       {
         "kind": "paper",
@@ -207,26 +217,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42832931",
-        "title": "A phase III randomized study: Immunogenicity and safety of a quadrivalent meningococcal conjugate vaccine in healthy adults, adolescents, and children in India and healthy adolescents and children in South Africa",
-        "source": "Vaccine",
-        "date": "2026-10-05",
-        "authors": "Bavdekar A, Chansinghakul D, Dhati RM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42832931/",
-        "doi": "10.1016/j.vaccine.2026.129186"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42892235",
-        "title": "Analysis of quality-adjusted time without symptoms or toxicity (Q-TWiST) in patients with metastatic hormone-sensitive prostate cancer from the ARASENS trial",
-        "source": "Eur J Cancer",
-        "date": "2026-10-02",
-        "authors": "Maiorano BA, Smith MR, Hussain M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42892235/",
-        "doi": "10.1016/j.ejca.2026.117764"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42822480",
         "title": "Efficacy and safety of low-dose IL-2 in people with newly diagnosed type 1 diabetes (DIABIL-2): a double-blind, multicentre, randomised, placebo-controlled, phase 2b trial",
         "source": "Lancet Diabetes Endocrinol",
@@ -237,13 +227,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42849324",
-        "title": "Exploration of tumor genomics associated with prolonged benefit from or resistance to talazoparib monotherapy in patients with metastatic castration-resistant prostate cancer",
-        "source": "Eur J Cancer",
-        "date": "2026-09-29",
-        "authors": "Castro E, Douglas Laird A, Mehra N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42849324/",
-        "doi": "10.1016/j.ejca.2026.117079"
+        "id": "PMID 42966339",
+        "title": "Cognitive resilience and improvements in health-related quality of life over 4 years in people with relapsing multiple sclerosis treated with cladribine tablets: Results from the CLARIFY-MS Extension study",
+        "source": "Mult Scler Relat Disord",
+        "date": "2026-09-20",
+        "authors": "Lechner-Scott J, Langdon D, Brochet B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42966339/",
+        "doi": "10.1016/j.msard.2026.107929"
       },
       {
         "kind": "paper",
@@ -254,18 +244,28 @@
         "authors": "Galot R, Castel-Ajgal Z, Kotecki N et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42734705/",
         "doi": "10.1007/s10637-026-01636-w"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42720752",
+        "title": "Preserving beta cell function in children and adolescents with newly diagnosed stage 3 type 1 diabetes: per-protocol population analysis from the PROTECT randomised trial",
+        "source": "Diabetologia",
+        "date": "2026-09-10",
+        "authors": "Herold KC, Dayan CM, Chatenoud L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42720752/",
+        "doi": "10.1007/s00125-026-06849-5"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43021012",
-        "title": "Adjunctive Panthenol-Enriched Balm during Oral Isotretinoin: Hydration and Barrier Outcomes",
-        "source": "Dermatol Ther (Heidelb)",
-        "date": "2026-11-13",
-        "authors": "Yang X, Ruan D, Li R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43021012/",
-        "doi": "10.1007/s13555-026-01935-3"
+        "id": "PMID 43079908",
+        "title": "The E. coli CNF1 toxin induces fetal reprogramming of intestinal stem cells and a serrated colorectal cancer transcriptional signature in organoids",
+        "source": "Gut Microbes",
+        "date": "2026-11-24",
+        "authors": "Letourneur D, Bergsten E, Raynaud N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43079908/",
+        "doi": "10.1080/19490976.2026.2762578"
       },
       {
         "kind": "paper",
@@ -279,13 +279,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43036817",
-        "title": "Implementation of the Toronto guidelines for childhood cancer staging: experience from 65 population-based cancer registries participating in the BENCHISTA project",
-        "source": "ESMO Real World Data Digit Oncol",
-        "date": "2026-11-09",
-        "authors": "Lopez-Cortes A, Burns D, Botta L et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43036817/",
-        "doi": "10.1016/j.esmorw.2026.101185"
+        "id": "PMID 43008921",
+        "title": "Lymphoid malignancies and agricultural exposures: Assessing subtype-specific risks in the AGRICAN prospective cohort",
+        "source": "Environ Res",
+        "date": "2026-11-10",
+        "authors": "S T, A B, Ac G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43008921/",
+        "doi": "10.1016/j.envres.2026.126123"
       },
       {
         "kind": "paper",
@@ -299,6 +299,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42988067",
+        "title": "Long-term safety and efficacy of arrhythmia monitoring with an implantable cardiac monitor",
+        "source": "Int J Cardiol",
+        "date": "2026-11-05",
+        "authors": "Martens E, Eschalier R, Cabanas P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42988067/",
+        "doi": "10.1016/j.ijcard.2026.135041"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43019682",
         "title": "Spontaneous versus immune checkpoint inhibitor-induced neuroimmunological disorders: a comparative study with focus on disease epidemiology",
         "source": "J Neurol Sci",
@@ -306,16 +316,6 @@
         "authors": "Dentoni M, Fabris M, Florean I et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43019682/",
         "doi": "10.1016/j.jns.2026.126240"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43017178",
-        "title": "Corrigendum to 'Maternal RSVpreF Immunisation Against Infant RSV Hospitalisation: nationwide population-based effectiveness and durability study' [The Lancet Regional Health - Europe Volume 67 (2026) 101756]",
-        "source": "Lancet Reg Health Eur",
-        "date": "2026-11-05",
-        "authors": "Jabagi MJ, Bertrand M, Gabet A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43017178/",
-        "doi": "10.1016/j.lanepe.2026.101930"
       },
       {
         "kind": "paper",
@@ -349,16 +349,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43020000",
-        "title": "Real-world use of pembrolizumab in early-stage triple-negative breast cancer: Data from the French Early Access Program",
-        "source": "Breast",
-        "date": "2026-10-27",
-        "authors": "de Nonneville A, Frenel JS, Loirat D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43020000/",
-        "doi": "10.1016/j.breast.2026.104948"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42997473",
         "title": "Temporal trends in radiation-induced optic neuropathy: a meta-analysis",
         "source": "Clin Transl Radiat Oncol",
@@ -376,9 +366,96 @@
         "authors": "Ielasi A, Moscarella E, Verček G et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42838146/",
         "doi": "10.1016/j.ijcard.2026.134967"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42790372",
+        "title": "Substances of very high concern in end-of-life articles: A review of occurrence and analytical approaches",
+        "source": "Waste Manag",
+        "date": "2026-09-25",
+        "authors": "Marchán-Moreno C, Morin C, Deng Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42790372/",
+        "doi": "10.1016/j.wasman.2026.115869"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07871214",
+        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
+        "source": "Bristol-Myers Squibb",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
+        "intervention": "Pumitamig, Carboplatin",
+        "url": "https://clinicaltrials.gov/study/NCT07871214"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07941609",
+        "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd-based Combinations in Participants With TROP2 NMR+ NSCLC",
+        "source": "AstraZeneca",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Non-small Cell Lung Cancer (NSCLC)",
+        "intervention": "Dato-DXd, Durvalumab",
+        "url": "https://clinicaltrials.gov/study/NCT07941609"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07821008",
+        "title": "TicAgreLor Versus Placebo to Prevent Cerebral ISCHemia in anEuRysmal Low Grade SAH A Double Blinded Randomised Controlled Study",
+        "source": "University Hospital, Toulouse",
+        "date": "2026-11-24",
+        "phase": "Phase 3",
+        "conditions": "Subarachnoid Hemorrhage, Aneurysmal, Brain Ischemia, Endovascular Procedure",
+        "intervention": "Experimental group: ticagrelor, Control group: placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07821008"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07752043",
+        "title": "Standard of Care Comparative Arm of Phase 1/2 Gene Therapy Trial DREPAMIR\" in Severe Sickle Cell Disease Patients",
+        "source": "Assistance Publique - Hôpitaux de Paris",
+        "date": "2026-11-19",
+        "phase": "N/A",
+        "conditions": "Sickle Cell Disease (SCD), Vaso-occlusive Events",
+        "intervention": "standard of care",
+        "url": "https://clinicaltrials.gov/study/NCT07752043"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07076641",
+        "title": "Efficacy and Safety of Intravenous Lidocaine Versus Placebo in Patients Receiving Morphine-rachi Analgesia",
+        "source": "GCS Ramsay Santé pour l'Enseignement et la Recherche",
+        "date": "2026-11-18",
+        "phase": "Phase 3",
+        "conditions": "Digestive System Disease, Surgery",
+        "intervention": "rachi morphine anesthesia, laparotomy",
+        "url": "https://clinicaltrials.gov/study/NCT07076641"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07340619",
+        "title": "Clinical Trial Evaluating the Biological Activity of a New Drug Identified as Prifetrastat (PF-07248144), Combined With Fulvestrant for the Treatment of Patients With Hormone Receptor Positive (HR+) and HER2 Negative (HER2-) Breast Cancer Extended to Other Organs.",
+        "source": "UNICANCER",
+        "date": "2026-11-16",
+        "phase": "Phase 2",
+        "conditions": "Metastatic (Stage IV) Melanoma",
+        "intervention": "prifetrastat monotherapy for 15 days then combination with fulvestrant, prifetrastat in combination with fulvestrant",
+        "url": "https://clinicaltrials.gov/study/NCT07340619"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07935135",
+        "title": "Study of CMP-002 in Participants With SYNGAP1-Related Disorder",
+        "source": "CAMP4 Therapeutics Corporation",
+        "date": "2026-11-16",
+        "phase": "Phase 1 / Phase 2",
+        "conditions": "Nervous System Disease",
+        "intervention": "CMP-002, Sham-prick",
+        "url": "https://clinicaltrials.gov/study/NCT07935135"
+      },
       {
         "kind": "trial",
         "id": "NCT07542990",
@@ -425,91 +502,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07953608",
-        "title": "A Trial to Compare the Pharmacokinetics of VNA-318 When Given as a Tablet or as a Liquid Suspension in Healthy Participants",
-        "source": "VANDRIA",
-        "date": "2026-11-05",
-        "phase": "Phase 1",
-        "conditions": "Healthy Participants",
-        "intervention": "75 mg VNA-318 tablet, 75 mg VNA-318 suspension",
-        "url": "https://clinicaltrials.gov/study/NCT07953608"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07850453",
-        "title": "Vortosiran for VTE Prevention",
-        "source": "Ribocure Pharmaceuticals AB",
-        "date": "2026-11-04",
+        "id": "NCT07193394",
+        "title": "Tucatinib and Trastuzumab in HER3-mutant and HER2-not Amplified Metastatic Breast Cancer",
+        "source": "Institut Curie",
+        "date": "2026-11-09",
         "phase": "Phase 2",
-        "conditions": "Venous Thromboembolism (VTE), Cancer, Pulmonary Embolism (Diagnosis)",
-        "intervention": "Vortosiran, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07850453"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07707895",
-        "title": "DAREON®-36: A Study to Test Obrixtamig in Combination With ZL-1310 in People With Advanced Small Cell Lung Cancer or Other Neuroendocrine Cancers",
-        "source": "Boehringer Ingelheim",
-        "date": "2026-11-03",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Small Cell Lung Cancer, Large Cell Neuroendocrine Lung Carcinoma, Extrapulmonary Neuroendocrine Carcinoma of Small Cell Histology",
-        "intervention": "Obrixtamig, ZL-1310",
-        "url": "https://clinicaltrials.gov/study/NCT07707895"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07804082",
-        "title": "A Double-Blind, Placebo-Controlled Study of Nebulized Bacteriophages in Patients With Ventilator-Associated Pneumonia Due to Pseudomonas Aeruginosa",
-        "source": "Assistance Publique - Hôpitaux de Paris",
-        "date": "2026-11-03",
-        "phase": "Phase 3",
-        "conditions": "Ventilator Associated Bacterial Pneumonia, Pseudomonas Aeruginosa Infection",
-        "intervention": "Bacteriophages GMP, saline solution (placebo)",
-        "url": "https://clinicaltrials.gov/study/NCT07804082"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07629583",
-        "title": "To Evaluate the Effects of Cevostamab in Participants With Systemic Lupus Erythematosus With or Without Active Lupus Nephritis",
-        "source": "Genentech, Inc.",
-        "date": "2026-11-02",
-        "phase": "Phase 1",
-        "conditions": "Lupus Erythematosus, Systemic",
-        "intervention": "Cevostamab, Tocilizumab",
-        "url": "https://clinicaltrials.gov/study/NCT07629583"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07844720",
-        "title": "Study on Thiamine Supplementation to REduce braiN Injury Associated With Chronic Alcohol Use in Outpatients With Alcohol Use Disorder",
-        "source": "Institut National de la Santé Et de la Recherche Médicale, France",
-        "date": "2026-11-02",
-        "phase": "Phase 2",
-        "conditions": "Alcohol Use Disorder",
-        "intervention": "Thiamine",
-        "url": "https://clinicaltrials.gov/study/NCT07844720"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07743671",
-        "title": "A Trial to Assess the Efficacy and Safety of Engasertib in Participants With Moderate to Severe Hereditary Hemorrhagic Telangiectasia (HHT)",
-        "source": "Vaderis Therapeutics AG",
-        "date": "2026-11-02",
-        "phase": "Phase 3",
-        "conditions": "Hereditary Hemorrhagic Telangiectasia",
-        "intervention": "Engasertib, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07743671"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07759492",
-        "title": "Personnalized Immunotherapy in Patients With Stage III Non-small Cell Lung Cancer",
-        "source": "Intergroupe Francophone de Cancerologie Thoracique",
-        "date": "2026-11-01",
-        "phase": "Phase 2",
-        "conditions": "Non-small Cell Lung Cancer Stage III Unresectable",
-        "intervention": "CAPP-Seq technique, Durvalumab",
-        "url": "https://clinicaltrials.gov/study/NCT07759492"
+        "conditions": "Metastatic Breast Cancer ( HER2 Negative), Unresectable Breast Cancer",
+        "intervention": "Tucatinib (ONT-380), Trastuzumab (Herceptin)",
+        "url": "https://clinicaltrials.gov/study/NCT07193394"
       }
     ]
   }

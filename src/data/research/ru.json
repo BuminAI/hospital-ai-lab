@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Russia",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 395,
+    "surgery": 398,
     "drug": 95,
-    "disease": 852,
-    "trials": 8
+    "disease": 856,
+    "trials": 9
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43106407",
+        "title": "Single port versus conventional multiport robotic adrenalectomy: a systematic review and meta-analysis of perioperative outcomes",
+        "source": "J Robot Surg",
+        "date": "2026-11-28",
+        "authors": "Sadek MNR, Mohammed MR, Khazali MH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106407/",
+        "doi": "10.1007/s11701-026-04234-3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43077690",
+        "title": "Mismatched unrelated with PTCy versus matched unrelated donors with antithymocyte globulin in AML",
+        "source": "Blood Adv",
+        "date": "2026-11-24",
+        "authors": "Battipaglia G, Ferhat AT, Galimard JE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43077690/",
+        "doi": "10.1182/bloodadvances.2026021022"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43076941",
+        "title": "Sonodynamic therapy for malignant brain tumors: a systematic review​ of preclinical and early clinical evidence",
+        "source": "J Neurooncol",
+        "date": "2026-11-24",
+        "authors": "Shahabinejad E, Pourfridoni M, Shakoeizadeh A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43076941/",
+        "doi": "10.1007/s11060-026-05848-1"
+      },
       {
         "kind": "paper",
         "id": "PMID 43057549",
@@ -25,6 +55,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43088944",
+        "title": "Endoscopic OCT with Attenuation Mapping for In Vivo Assessment of \"Thin Endometrium\" State: A Descriptive Case Series",
+        "source": "Diagnostics (Basel)",
+        "date": "2026-11-18",
+        "authors": "Gubarkova EV, Potapov AL, Sovetsky AA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43088944/",
+        "doi": "10.3390/diagnostics16223863"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43039234",
         "title": "A multicenter study of allogeneic HSCT in Nijmegen breakage syndrome with conditioning regimen based on reduced doses of treosulfan",
         "source": "Transplant Cell Ther",
@@ -32,6 +72,16 @@
         "authors": "Laberko A, Skorobogatova E, Slesarchuk O et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43039234/",
         "doi": "10.1016/j.jtct.2026.11.030"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43081291",
+        "title": "Posterior Mediastinal Müllerian Cyst (Hattori's Cyst): A Case Report and Review of Pathogenesis and Diagnostic Features",
+        "source": "Pathophysiology",
+        "date": "2026-11-13",
+        "authors": "Berikkhanov Z, Bekchintaeva S, Akulov Z et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43081291/",
+        "doi": "10.3390/pathophysiology33040086"
       },
       {
         "kind": "paper",
@@ -46,7 +96,7 @@
       {
         "kind": "paper",
         "id": "PMID 42994553",
-        "title": "Accuracy of Robotic Computer-Assisted Implant Surgery in Fully Edentulous Patients: A Systematic Review and Meta-Analysis",
+        "title": "Accuracy of robotic computer-assisted implant surgery in fully edentulous patients: a systematic review and meta-analysis",
         "source": "J Dent",
         "date": "2026-11-06",
         "authors": "Zhu Y, Unkovskiy A, Chen J et al.",
@@ -65,6 +115,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43091391",
+        "title": "Small Intestine Transplantation: A Comprehensive Analysis of the Morphological and Physiological Alterations in Graft Motility Following Transplantation",
+        "source": "Med Sci (Basel)",
+        "date": "2026-11-05",
+        "authors": "Zharikov Y, Osadchiy A, Tsuleiskiri B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43091391/",
+        "doi": "10.3390/medsci14070752"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42899632",
         "title": "Biocompatible fluorescein-based temperature sensor for applications in endoscopic surgery",
         "source": "Methods Appl Fluoresc",
@@ -72,66 +132,6 @@
         "authors": "Hasan A, Budylin GS, Davydov DA et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42899632/",
         "doi": "10.1088/2050-6120/aeb69e"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42936896",
-        "title": "Predicting LARS with POLARS: Results of a multicentre study",
-        "source": "Colorectal Dis",
-        "date": "2026-11-01",
-        "authors": "Klimovskij M, Fortunato R, Florance C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42936896/",
-        "doi": "10.1111/codi.70659"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42999582",
-        "title": "Regional and national variation in donor and recipient characteristics, transplant practice, and outcomes after liver transplantation (the IMPROVEMENT collaborative): a multicentre cohort study",
-        "source": "Lancet Reg Health Eur",
-        "date": "2026-10-29",
-        "authors": "Avolio AW, Pascale MM, Lai Q et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42999582/",
-        "doi": "10.1016/j.lanepe.2026.101889"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43027834",
-        "title": "Quantitative Bioluminescent Imaging of AHR Activity Using a Thermostable Variant of the Fungal Luciferase nnLuz",
-        "source": "Int J Mol Sci",
-        "date": "2026-10-27",
-        "authors": "Gleneadie HJ, Veland N, Markina NM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43027834/",
-        "doi": "10.3390/ijms27219586"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43027300",
-        "title": "Combined B2M Knockout and Alginate Encapsulation Reduces Immune Rejection of iPSC-Derived Pancreatic Progenitors",
-        "source": "Cells",
-        "date": "2026-10-26",
-        "authors": "Ermakova PS, Barinova AA, Bogomolova AY et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43027300/",
-        "doi": "10.3390/cells15211942"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42934285",
-        "title": "Lung transplantation after allogeneic hematopoietic stem cell transplantation: a study from the Transplant Complications Working Party of the EBMT",
-        "source": "Bone Marrow Transplant",
-        "date": "2026-10-26",
-        "authors": "Montoro J, Bos S, Peczynski C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42934285/",
-        "doi": "10.1038/s41409-026-03079-6"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42927573",
-        "title": "Molecular Mechanisms of Immunomodulation by Neural Stem Cells in Spinal Cord Injury: From Macrophage Polarization to Therapeutic Plasticity",
-        "source": "Mol Biol Rep",
-        "date": "2026-10-25",
-        "authors": "Gholami AA, Babaloo H, Rahmatov K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42927573/",
-        "doi": "10.1007/s11033-026-13070-5"
       }
     ],
     "drug": [
@@ -259,6 +259,36 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 43102519",
+        "title": "Short term outcomes of bladder stone treatment alone or with concomitant prostate surgery in the BLAST registry",
+        "source": "World J Urol",
+        "date": "2026-11-27",
+        "authors": "Giulioni C, Gauhar V, Yuen SKK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43102519/",
+        "doi": "10.1007/s00345-026-06933-w"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43072621",
+        "title": "High Prevalence of Retinal Ischemic Perivascular Lesions in Central Serous Chorioretinopathy Patients",
+        "source": "Am J Ophthalmol",
+        "date": "2026-11-23",
+        "authors": "Maltsev DS, Kulikov AN, Kalinicheva YA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43072621/",
+        "doi": "10.1016/j.ajo.2026.11.015"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43072473",
+        "title": "Alexander Lyubishchev and the issues of evolutionary theory. What should a modern theory of evolution look like?",
+        "source": "Biosystems",
+        "date": "2026-11-23",
+        "authors": "Melkikh AV, Sukhoverkhov AV",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43072473/",
+        "doi": "10.1016/j.biosystems.2026.106027"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43068966",
         "title": "Rewritable Chirality of Metasurfaces with Permittivity-Asymmetric Flatband Quasi-Bound States in the Continuum",
         "source": "Adv Sci (Weinh)",
@@ -276,6 +306,16 @@
         "authors": "Bankov A, Ignatenko O, Azzam G et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43052464/",
         "doi": "10.1007/s11259-026-11642-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43088935",
+        "title": "Association Between \"Macular Ischemic Retinal Lesions and Severity of Diabetic Retinopathy\"",
+        "source": "Diagnostics (Basel)",
+        "date": "2026-11-18",
+        "authors": "Maltsev DS, Kulikov AN, Burnasheva MA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43088935/",
+        "doi": "10.3390/diagnostics16223854"
       },
       {
         "kind": "paper",
@@ -309,63 +349,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43026457",
-        "title": "The fim-Cluster Genes and iutA as Interlinked Targets for the Prevention of Infections Caused by Multidrugresistant Uropathogenic E. coli",
-        "source": "Bull Exp Biol Med",
-        "date": "2026-11-14",
-        "authors": "Tutelyan AV, Vlasenko NV, Pisarev VM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43026457/",
-        "doi": "10.1007/s10517-026-06776-w"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43008757",
-        "title": "Incidence and predictors of suboptimal functional outcomes despite successful reperfusion in paediatric stroke: a cohort study from the Save ChildS Pro registry",
-        "source": "Lancet Child Adolesc Health",
-        "date": "2026-11-10",
-        "authors": "Dmytriw AA, Kiani I, Bhatia K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43008757/",
-        "doi": "10.1016/S2352-4642(26)00240-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43028251",
-        "title": "Restriction-Modification Systems in Lactic Acid Bacteria: Diversity, Mechanisms, Evolution, and Biotechnological Applications",
-        "source": "Int J Mol Sci",
-        "date": "2026-11-08",
-        "authors": "Bondarenko KD, Selimzianova AI, Berezina OV et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43028251/",
-        "doi": "10.3390/ijms272110007"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43000170",
-        "title": "Pregnancy and neonatal outcomes after prenatal exposure to dolutegravir: Data from a European cohort collaboration",
-        "source": "HIV Med",
-        "date": "2026-11-08",
-        "authors": "Sconza R, Fernandes G, Rasi V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43000170/",
-        "doi": "10.1111/hiv.70359"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43030795",
-        "title": "The Epidemiology of Syringomyelia and Associated Conditions: A Literature Review",
-        "source": "J Clin Med",
-        "date": "2026-11-06",
-        "authors": "Bogdanov EI, Heiss JD",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43030795/",
-        "doi": "10.3390/jcm15218653"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43028157",
-        "title": "Erythrocyte Membrane β-Adrenoreactivity as a Systemic Adrenergic Phenotype Associated with Ventricular Tachyarrhythmia in Heart Failure Patients Undergoing Cardiac Resynchronization Therapy",
-        "source": "Int J Mol Sci",
-        "date": "2026-11-05",
-        "authors": "Atabekov T, Muslimova E, Rebrova T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43028157/",
-        "doi": "10.3390/ijms27219912"
+        "id": "PMID 42950173",
+        "title": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non-Small Cell Lung Cancer",
+        "source": "J Clin Oncol",
+        "date": "2026-10-28",
+        "authors": "Jabbour SK, Sótér S, Eaton M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42950173/",
+        "doi": "10.1200/JCO-26-00404"
       },
       {
         "kind": "paper",
@@ -376,9 +366,30 @@
         "authors": "Shadyan G, Badalian SS, Grigoryan Z et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42740441/",
         "doi": "10.1097/GCO.0000000000001142"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42901429",
+        "title": "Temporal trends and outcomes of intravascular imaging in chronic total occlusion interventions: insights from the PROGRESS-CTO registry",
+        "source": "Int J Cardiol",
+        "date": "2026-10-20",
+        "authors": "Akyel A, Carvalho PEP, Vichos T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42901429/",
+        "doi": "10.1016/j.ijcard.2026.134997"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07960953",
+        "title": "Study of Chemoimmunotherapy for Pediatric Sarcomas (SPLITSARC)",
+        "source": "N.N. Blokhin National Medical Research Center of Oncology",
+        "date": "2026-11-01",
+        "phase": "Phase 1 / Phase 2",
+        "conditions": "Sarcoma, Ewing, Osteosarcoma Metastatic",
+        "intervention": "Dinutuximab Beta, Cabozantinib",
+        "url": "https://clinicaltrials.gov/study/NCT07960953"
+      },
       {
         "kind": "trial",
         "id": "NCT07742215",

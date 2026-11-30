@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Philippines",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
     "surgery": 76,
     "drug": 17,
-    "disease": 388,
-    "trials": 18
+    "disease": 383,
+    "trials": 17
   },
   "sections": {
     "surgery": [
@@ -125,13 +125,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42697451",
-        "title": "Preoperative Medial Proximal Tibial Angle of Less Than 84° Does Not Compromise Two-Year Clinical Outcomes After Unrestricted Kinematic Alignment Total Knee Arthroplasty: A Propensity Score-Matched Study",
-        "source": "J Arthroplasty",
+        "id": "PMID 43086774",
+        "title": "Presacral sinus after minimally invasive rectal resection: delayed complications following stoma closure in a case series",
+        "source": "BMC Surg",
         "date": "2026-09-04",
-        "authors": "Ng Y, Lim WSR, Lam LZL et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42697451/",
-        "doi": "10.1016/j.arth.2026.08.061"
+        "authors": "Ng GH, Park JH, Kalaw NR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43086774/",
+        "doi": "10.1186/s12893-026-04169-4"
       }
     ],
     "drug": [
@@ -259,13 +259,13 @@
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43038298",
-        "title": "Full-length β-tubulin sequencing of Trichuris trichiura in South Korea reveals novel variants with a conserved benzimidazole-binding pocket",
-        "source": "PLoS Negl Trop Dis",
-        "date": "2026-11-16",
-        "authors": "Delaluna JO, Lee T, Nam C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43038298/",
-        "doi": "10.1371/journal.pntd.0014839"
+        "id": "PMID 42410685",
+        "title": "Harnessing Wild Peanut Genetic Resources for Field Resistance to Tomato Spotted Wilt and Late Leaf Spot Diseases",
+        "source": "Plant Dis",
+        "date": "2026-11-26",
+        "authors": "Maharjan N, Culbreath AK, Gonzales MC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42410685/",
+        "doi": "10.1094/PDIS-02-26-0339-RE"
       },
       {
         "kind": "paper",
@@ -349,13 +349,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42974681",
-        "title": "Epidemiological Characteristics and Clinical Outcomes of Vaccine-associated Urticaria: A Retrospective Cross-sectional Analysis of the Vaccine Adverse Event Reporting System Database (1990-2025)",
-        "source": "Ann Afr Med",
-        "date": "2026-11-03",
-        "authors": "Chandrashekar C, Peachiappan PA, Jandwa H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42974681/",
-        "doi": "10.4103/aam.aam_939_26"
+        "id": "PMID 43038298",
+        "title": "Full-length β-tubulin sequencing of Trichuris trichiura in South Korea reveals novel variants with a conserved benzimidazole-binding pocket",
+        "source": "PLoS Negl Trop Dis",
+        "date": "2026-11-01",
+        "authors": "Delaluna JO, Lee T, Nam C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43038298/",
+        "doi": "10.1371/journal.pntd.0014839"
       },
       {
         "kind": "paper",
@@ -411,17 +411,6 @@
         "conditions": "Erythema Nodosum Leprosum",
         "intervention": "Dovramilast, Prednisolone",
         "url": "https://clinicaltrials.gov/study/NCT07172659"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07543458",
-        "title": "Therapeutics for Moderate and Severe Dengue",
-        "source": "Oxford University Clinical Research Unit, Vietnam",
-        "date": "2026-10-01",
-        "phase": "Phase 3",
-        "conditions": "Dengue, Severe Dengue, Mosquito-Borne Diseases",
-        "intervention": "Placebo, Dexamethasone",
-        "url": "https://clinicaltrials.gov/study/NCT07543458"
       },
       {
         "kind": "trial",
@@ -510,6 +499,17 @@
         "conditions": "Major Depressive Disorder, Mild Neurocognitive Disorder, HIV",
         "intervention": "Pramipexole ER, Escitalopram",
         "url": "https://clinicaltrials.gov/study/NCT06705478"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07515014",
+        "title": "A Study of E6742 in Participants With Systemic Lupus Erythematosus",
+        "source": "Eisai Co., Ltd.",
+        "date": "2026-03-31",
+        "phase": "Phase 2",
+        "conditions": "Systemic Lupus Erythematosus",
+        "intervention": "E6742, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07515014"
       }
     ]
   }

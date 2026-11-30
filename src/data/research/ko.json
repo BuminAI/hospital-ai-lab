@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Korea",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 1908,
-    "drug": 581,
-    "disease": 5678,
-    "trials": 477
+    "surgery": 1928,
+    "drug": 586,
+    "disease": 5714,
+    "trials": 471
   },
   "sections": {
     "surgery": [
@@ -22,6 +22,16 @@
         "authors": "Jang JH, Mitani K, Yoshizawa S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43053733/",
         "doi": "10.1080/20565623.2026.2740075"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43038718",
+        "title": "Engineered mitochondria enable brain-targeted delivery and therapeutic effect in Parkinson's disease",
+        "source": "Biomaterials",
+        "date": "2026-11-13",
+        "authors": "Yu SH, Choi Y, Kang YC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43038718/",
+        "doi": "10.1016/j.biomaterials.2026.124774"
       },
       {
         "kind": "paper",
@@ -42,6 +52,16 @@
         "authors": "Park K, Joo MK, Lee IH et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42886170/",
         "doi": "10.1080/19490976.2026.2748081"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42913322",
+        "title": "Impact of entry trajectory angle-to-skull on electrode placement accuracy in robot-assisted stereoelectroencephalography",
+        "source": "Epilepsy Res",
+        "date": "2026-10-14",
+        "authors": "Park C, Kim JH, Kim JH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42913322/",
+        "doi": "10.1016/j.eplepsyres.2026.107933"
       },
       {
         "kind": "paper",
@@ -112,29 +132,29 @@
         "authors": "Lee D, Sim WS, Park JH et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42780908/",
         "doi": "10.1016/j.bioactmat.2026.08.016"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43022826",
-        "title": "Distinct Hemoglobin Trajectories and Their Prognostic Implications in Chronic Kidney Disease: Findings From the KNOW-CKD Cohort",
-        "source": "Kidney Med",
-        "date": "2026-09-16",
-        "authors": "Cho S, Chung W, Hyun YY et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022826/",
-        "doi": "10.1016/j.xkme.2026.101532"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42781296",
-        "title": "A self-crosslinkable, adhesive intestine-derived extracellular matrix hydrogel enhances organoid retention and restores intestinal barrier integrity",
-        "source": "Bioact Mater",
-        "date": "2026-09-15",
-        "authors": "Kim YS, Han SY, An S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42781296/",
-        "doi": "10.1016/j.bioactmat.2026.09.006"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43099608",
+        "title": "Human mesenchymal stromal cells for Charcot-Marie-Tooth disease 1A treatment: a Phase 1 clinical trial",
+        "source": "Orphanet J Rare Dis",
+        "date": "2026-11-26",
+        "authors": "Kim H, Kim M, Kwon HM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43099608/",
+        "doi": "10.1186/s13023-026-04697-5"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43071943",
+        "title": "Feasibility and Preliminary Effects of a Web-Based Premature Birth Prevention Self-Management Education Program for Women of Childbearing Age: Pilot Randomized Controlled Trial With a Nested Qualitative Evaluation",
+        "source": "JMIR Form Res",
+        "date": "2026-11-23",
+        "authors": "Kim SH, Bae JY, Park S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43071943/",
+        "doi": "10.2196/110600"
+      },
       {
         "kind": "paper",
         "id": "PMID 42402339",
@@ -197,43 +217,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42658188",
-        "title": "A Phase I First-Time-in-Human, Open-label Study of Nelistotug Administered to Patients with Advanced Solid Tumors",
-        "source": "Clin Cancer Res",
-        "date": "2026-11-02",
-        "authors": "Siu LL, Hamid O, Schneider R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42658188/",
-        "doi": "10.1158/1078-0432.CCR-25-4374"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43042641",
-        "title": "Sustained response to atogepant in episodic and chronic migraine: Post-hoc analyses of ELEVATE and PROGRESS, and their open-label extension",
-        "source": "Cephalalgia",
-        "date": "2026-11-01",
-        "authors": "Cho SJ, Friedman DI, Chalermpalanupap N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43042641/",
-        "doi": "10.1177/03331024261499722"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43040603",
-        "title": "Quality of Life Outcomes From the Phase 3 Study of Atezolizumab + Bevacizumab and Chemotherapy (ATTLAS, KCSG-LU19-04) in EGFR/ALK-Mutated Non-Small-Cell Lung Cancer",
-        "source": "Cancer Med",
-        "date": "2026-11-01",
-        "authors": "Kang EJ, Park S, Kim TM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040603/",
-        "doi": "10.1002/cam4.72405"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42951875",
-        "title": "Phase 1 Study of Safety and PK With A Combination of Omeprazole and Trimetazidine for Fatty Acid Oxidation Inhibition in Patients With Advanced Solid Tumors",
-        "source": "Clin Transl Sci",
-        "date": "2026-11-01",
-        "authors": "Choi W, Chun JW, Sim SH et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42951875/",
-        "doi": "10.1111/cts.70752"
+        "id": "PMID 42933529",
+        "title": "Effectiveness of an inactivated quadrivalent influenza vaccine in children and pregnant women in rural Bangladesh: a Phase IV double-blind, cluster-randomized trial",
+        "source": "Int J Infect Dis",
+        "date": "2026-10-26",
+        "authors": "Zaman K, Haque W, Trieu MC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42933529/",
+        "doi": "10.1016/j.ijid.2026.109209"
       },
       {
         "kind": "paper",
@@ -254,78 +244,88 @@
         "authors": "Slomovitz BM, Zhu J, Yin R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42933458/",
         "doi": "10.1016/S0140-6736(26)02095-7"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42912700",
+        "title": "Ravulizumab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial",
+        "source": "N Engl J Med",
+        "date": "2026-10-23",
+        "authors": "Barratt J, Farag YMK, Rice K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42912700/",
+        "doi": "10.1056/NEJMoa2607544"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43068278",
-        "title": "Influenza vaccination coverage and associated factors, including asthma diagnosis, in Korea: analysis of the Korea national health and nutrition examination survey (2014-2021)",
+        "id": "PMID 43108662",
+        "title": "Student- and school-level factors associated with physician-scientist career intentions among Korean medical students: a cluster-robust path analysis",
+        "source": "Korean J Med Educ",
+        "date": "2026-11-30",
+        "authors": "Shin H, Park S, Lee ST et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108662/",
+        "doi": "10.3946/kjme.2026.241"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43105569",
+        "title": "Association between sugar-sweetened beverage consumption and self-reported mental health indicators in South Korean adolescents: A nationally representative study",
         "source": "Prev Med Rep",
-        "date": "2026-11-13",
-        "authors": "Park YM, Gu NY, Kim H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43068278/",
-        "doi": "10.1016/j.pmedr.2026.103724"
+        "date": "2026-11-15",
+        "authors": "Jeong SH, Lee HJ, Choi YJ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105569/",
+        "doi": "10.1016/j.pmedr.2026.103728"
       },
       {
         "kind": "paper",
-        "id": "PMID 43061249",
-        "title": "Enhanced oral care interventions for preventing postoperative pneumonia in patients with esophageal cancer: A scoping review",
-        "source": "Jpn Dent Sci Rev",
-        "date": "2026-11-12",
-        "authors": "Po E, Lee ES, Kim BI et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43061249/",
-        "doi": "10.1016/j.jdsr.2026.11.001"
+        "id": "PMID 43009068",
+        "title": "Smoking, recent physical activity and diagnosed cardiometabolic conditions in lifetime bipolar-spectrum disorder: A nationally representative comparison with lifetime major depressive episode without bipolar disorder",
+        "source": "J Affect Disord",
+        "date": "2026-11-10",
+        "authors": "Lee JH, McIntyre RS, Anderson KK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43009068/",
+        "doi": "10.1016/j.jad.2026.122727"
       },
       {
         "kind": "paper",
-        "id": "PMID 43061706",
-        "title": "Institutionalizing a One Health framework in school-based animal-assisted education: a six-year veterinary-supervised program in public elementary schools",
-        "source": "One Health",
-        "date": "2026-11-09",
-        "authors": "Sung SY, Kwak D",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43061706/",
-        "doi": "10.1016/j.onehlt.2026.101659"
+        "id": "PMID 42982350",
+        "title": "Depressive symptoms trajectories among adult women in South Korea: A latent class growth analysis using longitudinal panel data",
+        "source": "J Affect Disord",
+        "date": "2026-11-04",
+        "authors": "Yu S, Song IH",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982350/",
+        "doi": "10.1016/j.jad.2026.122694"
       },
       {
         "kind": "paper",
-        "id": "PMID 43022793",
-        "title": "Quantitative expressions of putative biomarkers for hypocalcemia in buffaloes during the transition period",
-        "source": "Vet Anim Sci",
-        "date": "2026-10-31",
-        "authors": "Kour S, Sharma N, Kour S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022793/",
-        "doi": "10.1016/j.vas.2026.100924"
+        "id": "PMID 43105177",
+        "title": "Sex disparities and catch-up opportunities in self-reported human papillomavirus vaccination at a Midwestern University in the United States",
+        "source": "Prev Med Rep",
+        "date": "2026-11-03",
+        "authors": "Lee M, Chen CB, Gerend MA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43105177/",
+        "doi": "10.1016/j.pmedr.2026.103696"
       },
       {
         "kind": "paper",
-        "id": "PMID 42963440",
-        "title": "JAK inhibitor retention and adverse event-related discontinuation in elderly patients with rheumatoid arthritis: a real-world cohort study",
-        "source": "Clin Rheumatol",
-        "date": "2026-10-31",
-        "authors": "Baek IW, Choi JH, Jung SM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42963440/",
-        "doi": "10.1007/s10067-026-08499-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43032627",
-        "title": "Cytoplasmic β-catenin intensity predicts overall survival in rectal cancer but not colon cancer",
-        "source": "Oncol Lett",
+        "id": "PMID 43075513",
+        "title": "Biofidelic finite element models for personalized assessment of hip fracture risk",
+        "source": "JBMR Plus",
         "date": "2026-10-30",
-        "authors": "Kang MH, Go SI, Kim DC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43032627/",
-        "doi": "10.3892/ol.2026.15933"
+        "authors": "Jha D, Cho SW, Fung A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43075513/",
+        "doi": "10.1093/jbmrpl/ziag178"
       },
       {
         "kind": "paper",
-        "id": "PMID 42944789",
-        "title": "Baseline neutrophil-to-HDL cholesterol ratio is associated with subsequent cerebrovascular accident in patients with microscopic polyangiitis or granulomatosis with polyangiitis",
-        "source": "Clin Rheumatol",
-        "date": "2026-10-27",
-        "authors": "Chung J, Lee LE, Ha JW et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42944789/",
-        "doi": "10.1007/s10067-026-08498-w"
+        "id": "PMID 43098606",
+        "title": "Prevalence and predictors associated with loneliness among Korean adolescents: Results from a nationally representative survey",
+        "source": "Arch Psychiatr Nurs",
+        "date": "2026-10-29",
+        "authors": "Chae H, Kim Y",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098606/",
+        "doi": "10.1016/j.apnu.2026.152258"
       },
       {
         "kind": "paper",
@@ -339,6 +339,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42843776",
+        "title": "Evaluation of full-veneer crowns fabricated with 3D printing resin material for definitive prostheses: A 1-year randomized controlled prospective study",
+        "source": "J Dent",
+        "date": "2026-10-07",
+        "authors": "Shin H, Oh KC, Kim JH",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42843776/",
+        "doi": "10.1016/j.jdent.2026.107097"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42874316",
         "title": "The association between advanced practice nurse visiting services and acute healthcare utilization in long-term care residents: A retrospective cohort study with propensity score matching",
         "source": "Int J Nurs Stud",
@@ -346,16 +356,6 @@
         "authors": "Park YS, Hong D, Shin JH et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42874316/",
         "doi": "10.1016/j.ijnurstu.2026.105709"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43022085",
-        "title": "Progression to Advanced Age-Related Macular Degeneration in Drusen-Driven and Pachychoroid-Driven Disease: The Korean Age-Related Maculopathy Study",
-        "source": "Ophthalmol Sci",
-        "date": "2026-10-05",
-        "authors": "Hwang S, Kang SW, Kim SJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022085/",
-        "doi": "10.1016/j.xops.2026.101430"
       },
       {
         "kind": "paper",
@@ -369,16 +369,49 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42935833",
-        "title": "Macroecological analysis of Coxiella burnetii occurrence in livestock in the Republic of Korea",
-        "source": "One Health",
-        "date": "2026-10-01",
-        "authors": "Uche-Eze O, Choi KS, Kang S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42935833/",
-        "doi": "10.1016/j.onehlt.2026.101601"
+        "id": "PMID 42801893",
+        "title": "CXR-LT 2026 challenge: Multi-center long-tailed and zero shot chest X-ray classification",
+        "source": "Med Image Anal",
+        "date": "2026-09-24",
+        "authors": "Dong H, Lin Y, Zhou P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42801893/",
+        "doi": "10.1016/j.media.2026.104340"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07871214",
+        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
+        "source": "Bristol-Myers Squibb",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
+        "intervention": "Pumitamig, Carboplatin",
+        "url": "https://clinicaltrials.gov/study/NCT07871214"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07941609",
+        "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd-based Combinations in Participants With TROP2 NMR+ NSCLC",
+        "source": "AstraZeneca",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Non-small Cell Lung Cancer (NSCLC)",
+        "intervention": "Dato-DXd, Durvalumab",
+        "url": "https://clinicaltrials.gov/study/NCT07941609"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07799779",
+        "title": "Early Intensive Lipid-Lowering With Inclisiran for Plaque Stabilization in Acute Coronary Syndrome",
+        "source": "Seoul National University Bundang Hospital",
+        "date": "2026-11-30",
+        "phase": "Phase 4",
+        "conditions": "Acute Coronary Syndromes (ACS)",
+        "intervention": "Inclisiran, Atorvastatin or Rosuvastatin",
+        "url": "https://clinicaltrials.gov/study/NCT07799779"
+      },
       {
         "kind": "trial",
         "id": "NCT07940933",
@@ -414,25 +447,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07931547",
-        "title": "A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes and Chronic Kidney Disease Treated With Once Daily Basal Insulin Alone or in Combination With Metformin, SGLT2i, or Both",
+        "id": "NCT07931599",
+        "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
         "source": "Novo Nordisk A/S",
         "date": "2026-11-10",
         "phase": "Phase 3",
-        "conditions": "Type 2 Diabetes, Chronic Kidney Disease",
-        "intervention": "Placebo, Zenagamtide",
-        "url": "https://clinicaltrials.gov/study/NCT07931547"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07871604",
-        "title": "Feasibility of Combination Therapy With Low-dose Statin and Ezetimibe in Patients With Minimal Subclinical Atherosclerosis",
-        "source": "Yonsei University",
-        "date": "2026-11-10",
-        "phase": "Phase 4",
-        "conditions": "Atherosclerosis Cardiovascular Disease",
-        "intervention": "Crezet 2.5/10mg, Litorvazet 5/10mg",
-        "url": "https://clinicaltrials.gov/study/NCT07871604"
+        "conditions": "Diabetes Mellitus, Type 2",
+        "intervention": "Zenagamtide, Semaglutide",
+        "url": "https://clinicaltrials.gov/study/NCT07931599"
       },
       {
         "kind": "trial",
@@ -447,14 +469,25 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07931599",
-        "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
+        "id": "NCT07871604",
+        "title": "Feasibility of Combination Therapy With Low-dose Statin and Ezetimibe in Patients With Minimal Subclinical Atherosclerosis",
+        "source": "Yonsei University",
+        "date": "2026-11-10",
+        "phase": "Phase 4",
+        "conditions": "Atherosclerosis Cardiovascular Disease",
+        "intervention": "Crezet 2.5/10mg, Litorvazet 5/10mg",
+        "url": "https://clinicaltrials.gov/study/NCT07871604"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07931547",
+        "title": "A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes and Chronic Kidney Disease Treated With Once Daily Basal Insulin Alone or in Combination With Metformin, SGLT2i, or Both",
         "source": "Novo Nordisk A/S",
         "date": "2026-11-10",
         "phase": "Phase 3",
-        "conditions": "Diabetes Mellitus, Type 2",
-        "intervention": "Zenagamtide, Semaglutide",
-        "url": "https://clinicaltrials.gov/study/NCT07931599"
+        "conditions": "Type 2 Diabetes, Chronic Kidney Disease",
+        "intervention": "Placebo, Zenagamtide",
+        "url": "https://clinicaltrials.gov/study/NCT07931547"
       },
       {
         "kind": "trial",
@@ -469,17 +502,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07640932",
-        "title": "Lurbinectedin Plus Paclitaxel Versus Paclitaxel in Patients With Previously Treated Small Cell Lung Cancer",
-        "source": "Yonsei University",
-        "date": "2026-11-01",
-        "phase": "Phase 2",
-        "conditions": "Carcinoma, Small Cell Lung",
-        "intervention": "Lurbinectedin, Paclitaxel",
-        "url": "https://clinicaltrials.gov/study/NCT07640932"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07764874",
         "title": "Unilateral and Staged Bilateral Pallidothalamic Tractotomy Using Exablate MRgFUS in Advanced Parkinson's Disease.",
         "source": "InSightec",
@@ -488,28 +510,6 @@
         "conditions": "Parkinson Disease",
         "intervention": "Unilateral Exablate MRgFUS Pallidothalamic Tractotomy, Staged Bilateral Exablate Pallidothalamic Tractotomy",
         "url": "https://clinicaltrials.gov/study/NCT07764874"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07901114",
-        "title": "A Bioequivalence and Safety Study of AJU-C719 and C719R in Healthy Adult Volunteers",
-        "source": "AJU Pharm Co., Ltd.",
-        "date": "2026-11-01",
-        "phase": "Phase 1",
-        "conditions": "Hypertension",
-        "intervention": "Test Drug, Reference Drug",
-        "url": "https://clinicaltrials.gov/study/NCT07901114"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07901088",
-        "title": "A Bioequivalence and Safety Study of AJU-B718 and B718R in Healthy Adult Volunteers Under Fasting Conditions",
-        "source": "AJU Pharm Co., Ltd.",
-        "date": "2026-11-01",
-        "phase": "Phase 1",
-        "conditions": "Peripheral Arterial Disease",
-        "intervention": "Test Drug, Reference Drug",
-        "url": "https://clinicaltrials.gov/study/NCT07901088"
       }
     ]
   }

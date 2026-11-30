@@ -1,37 +1,47 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "India",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 2727,
-    "drug": 482,
-    "disease": 7075,
+    "surgery": 2739,
+    "drug": 487,
+    "disease": 7134,
     "trials": 149
   },
   "sections": {
     "surgery": [
       {
         "kind": "paper",
-        "id": "PMID 43040846",
-        "title": "The human microbiome in non-communicable diseases: Mechanistic insights into dysbiosis, systemic inflammation, and precision therapeutics",
-        "source": "Virulence",
-        "date": "2026-11-16",
-        "authors": "Ganguly K, Vanekar MFR, Pal D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040846/",
-        "doi": "10.1080/21505594.2026.2749930"
+        "id": "PMID 43094274",
+        "title": "Microbiome-based therapeutic strategies for hepatocellular carcinoma via the gut-liver axis",
+        "source": "Gut Microbes",
+        "date": "2026-11-25",
+        "authors": "Dadwal T, Bhuker S, Wahid M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43094274/",
+        "doi": "10.1080/19490976.2026.2765063"
       },
       {
         "kind": "paper",
-        "id": "PMID 43017678",
-        "title": "Equipoise for Laminoplasty Versus Fusion for Cervical Spondylotic Myelopathy: Is a Randomized Trial Feasible?",
-        "source": "Neurosurg Pract",
-        "date": "2026-11-12",
-        "authors": "Ghogawala Z, Rizvi TZ, Liesching ME et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43017678/",
-        "doi": "10.1227/neuprac.0000000000000326"
+        "id": "PMID 43074527",
+        "title": "Intra-orbital Haemorrhage following strabismus surgery- a rare case of Factor XIII deficiency",
+        "source": "Strabismus",
+        "date": "2026-11-23",
+        "authors": "Joshi G, Gupta C, Kalra M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43074527/",
+        "doi": "10.1080/09273972.2026.2702353"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43020260",
+        "title": "Molecular biomarkers and biosensing innovations for the early diagnosis of ankylosing spondylitis: From molecular mechanisms to precision diagnostics",
+        "source": "Int J Biochem Cell Biol",
+        "date": "2026-11-13",
+        "authors": "Nautiyal D, Chauhan N, Jain U",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43020260/",
+        "doi": "10.1016/j.biocel.2026.107070"
       },
       {
         "kind": "paper",
@@ -45,16 +55,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43001519",
-        "title": "Early allograft dysfunction after liver transplant: approach to diagnosis and management",
-        "source": "Curr Opin Organ Transplant",
-        "date": "2026-11-05",
-        "authors": "Saigal S, Saxena H, Shukla S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43001519/",
-        "doi": "10.1097/MOT.0000000000001310"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42981817",
         "title": "Evaluation of cross-cohort generalizability of machine learning-derived blood transcriptomic biomarkers for Parkinson's disease",
         "source": "Biochem Biophys Res Commun",
@@ -62,26 +62,6 @@
         "authors": "Kumar S",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42981817/",
         "doi": "10.1016/j.bbrc.2026.154828"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42999582",
-        "title": "Regional and national variation in donor and recipient characteristics, transplant practice, and outcomes after liver transplantation (the IMPROVEMENT collaborative): a multicentre cohort study",
-        "source": "Lancet Reg Health Eur",
-        "date": "2026-10-29",
-        "authors": "Avolio AW, Pascale MM, Lai Q et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42999582/",
-        "doi": "10.1016/j.lanepe.2026.101889"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43022679",
-        "title": "Direct anterior versus conventional approaches for hemiarthroplasty in femoral neck fractures: A systematic review and meta-analysis of functional outcomes",
-        "source": "J Clin Orthop Trauma",
-        "date": "2026-10-28",
-        "authors": "Sarkar MH, Maheshwari S, Vardhan S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43022679/",
-        "doi": "10.1016/j.jcot.2026.103643"
       },
       {
         "kind": "paper",
@@ -95,13 +75,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43032448",
-        "title": "Adjunctive phage therapy for carbapenem-resistant Pseudomonas aeruginosa prosthetic knee joint infection in India: a case report",
-        "source": "IJID Reg",
-        "date": "2026-10-14",
-        "authors": "Sivaraj B, Kiran U, Gali H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43032448/",
-        "doi": "10.1016/j.ijregi.2026.101047"
+        "id": "PMID 42976573",
+        "title": "A review of deep learning applications on histopathologic and genomic data in focal segmental glomerulosclerosis",
+        "source": "Comput Biol Chem",
+        "date": "2026-10-24",
+        "authors": "Srikar D, Dhimole VK, Reddy SS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976573/",
+        "doi": "10.1016/j.compbiolchem.2026.109517"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43106795",
+        "title": "Artificial Intelligence in Liver Transplantation: The Next Frontier in Clinical Decision-making",
+        "source": "J Clin Exp Hepatol",
+        "date": "2026-10-23",
+        "authors": "Deshmukh A, Avalareddy A, Asthana S",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106795/",
+        "doi": "10.1016/j.jceh.2026.103691"
       },
       {
         "kind": "paper",
@@ -122,6 +112,16 @@
         "authors": "Chaudhary P, Bhattacharjee A, Varma M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42838136/",
         "doi": "10.1016/j.plantsci.2026.113491"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42826760",
+        "title": "Identification of a shared blood-brain transcriptomic signature in Parkinson's disease using bioinformatic and network pharmacology approaches",
+        "source": "Neuroscience",
+        "date": "2026-10-02",
+        "authors": "Mohammad H, Singh A, Bansal D",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42826760/",
+        "doi": "10.1016/j.neuroscience.2026.09.044"
       },
       {
         "kind": "paper",
@@ -147,26 +147,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42402339",
-        "title": "Protection Against Recurrent Typhoid Fever Conferred by a Prior Episode: Evidence From a Large Cohort Study in Dhaka, Bangladesh",
-        "source": "Clin Infect Dis",
-        "date": "2026-11-19",
-        "authors": "Khanam F, Lee JE, Ahmmed F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42402339/",
-        "doi": "10.1093/cid/ciag411"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43052408",
-        "title": "Functional echocardiography for management of shock in neonates- a randomized clinical trial",
-        "source": "Eur J Pediatr",
-        "date": "2026-11-18",
-        "authors": "Mir YA, Chawla D, Jain S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43052408/",
-        "doi": "10.1007/s00431-026-07634-7"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42992479",
         "title": "Therapeutic plasma exchange improves survival in alcohol-related acute-on-chronic liver failure: a randomized controlled trial",
         "source": "Eur J Gastroenterol Hepatol",
@@ -177,13 +157,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42832931",
-        "title": "A phase III randomized study: Immunogenicity and safety of a quadrivalent meningococcal conjugate vaccine in healthy adults, adolescents, and children in India and healthy adolescents and children in South Africa",
-        "source": "Vaccine",
-        "date": "2026-10-05",
-        "authors": "Bavdekar A, Chansinghakul D, Dhati RM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42832931/",
-        "doi": "10.1016/j.vaccine.2026.129186"
+        "id": "PMID 42875607",
+        "title": "Efficacy and safety of lisocabtagene maraleucel in adult Japanese patients with relapsed or refractory follicular lymphoma: 31-month follow-up of the phase 2 TRANSCEND FL study",
+        "source": "Int J Clin Oncol",
+        "date": "2026-10-14",
+        "authors": "Makita S, Goto H, Izutsu K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42875607/",
+        "doi": "10.1007/s10147-026-03199-5"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42950657",
+        "title": "A prospective, open-label randomized controlled trial: efficacy of prednisolone with vitamin B12 versus prednisolone in children with infantile epileptic spasms syndrome",
+        "source": "Seizure",
+        "date": "2026-10-10",
+        "authors": "Gowda VK, Balachandradhara D, Shivanna SK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42950657/",
+        "doi": "10.1016/j.seizure.2026.10.004"
       },
       {
         "kind": "paper",
@@ -254,38 +244,38 @@
         "authors": "Maity S, Kumar S, Daga MK",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42754486/",
         "doi": "10.1053/j.jvca.2026.08.139"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42593257",
+        "title": "Intravenous Zoledronic Acid for Bone Pain Relief in Cancer Patients with Bone Metastasis Receiving Low Dose Opioids and Nsaids: A Randomized Controlled Study",
+        "source": "J Pain Palliat Care Pharmacother",
+        "date": "2026-08-13",
+        "authors": "Choudhary A, Aziz Z, Badrala N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42593257/",
+        "doi": "10.1080/15360288.2026.2718825"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43059099",
-        "title": "Cross-protective immune responses to pneumococcal serotype 6A following vaccination with 6B-containing pneumococcal conjugate vaccines: A systematic review and meta-analysis",
-        "source": "Hum Vaccin Immunother",
-        "date": "2026-11-19",
-        "authors": "Shah N, Kukreja SS, Chitkara AJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43059099/",
-        "doi": "10.1080/21645515.2026.2762621"
+        "id": "PMID 43039150",
+        "title": "Silent brain infarction and clinical outcomes in rheumatic mitral stenosis: A prospective cohort study",
+        "source": "Int J Cardiol",
+        "date": "2026-11-16",
+        "authors": "Naik N, Mantoo MR, Roy A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43039150/",
+        "doi": "10.1016/j.ijcard.2026.135046"
       },
       {
         "kind": "paper",
-        "id": "PMID 43061056",
-        "title": "Prevalence and Risk Factors for Recurrence of Chronic Rhinosinusitis With Nasal Polyps After Endoscopic Sinus Surgery: A Systematic Review and Meta-Analysis",
-        "source": "Laryngoscope Investig Otolaryngol",
-        "date": "2026-11-18",
-        "authors": "Satapathy P, Arcot R, Kumar A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43061056/",
-        "doi": "10.1002/lio2.70634"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43061676",
-        "title": "Stress-induced alterations in neurodevelopment in iPSC-Derived i n vitro model systems",
-        "source": "Biochem Biophys Rep",
-        "date": "2026-11-13",
-        "authors": "Mukhopadhyay R, Sengupta A, Biswal S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43061676/",
-        "doi": "10.1016/j.bbrep.2026.102885"
+        "id": "PMID 43000019",
+        "title": "Microplastic ingestion and polymer characterisation in commercial fish from a tropical coastal lagoon, Pulicat Lake, India and potential ecological risks",
+        "source": "Mar Pollut Bull",
+        "date": "2026-11-08",
+        "authors": "Karuppasamy PK, Hemang I, Bhagyalakshmi S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43000019/",
+        "doi": "10.1016/j.marpolbul.2026.120554"
       },
       {
         "kind": "paper",
@@ -296,16 +286,6 @@
         "authors": "Ahlawat V, Pandey V, Luthra A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42987770/",
         "doi": "10.1016/j.jocn.2026.112375"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43065924",
-        "title": "Prospective CYP21A2 genotype analysis and steroidomic profiling in Indian women evaluated for PCOS/PMOS",
-        "source": "J Endocr Soc",
-        "date": "2026-10-28",
-        "authors": "Archana MH, Karlekar M, Lila A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43065924/",
-        "doi": "10.1210/jendso/bvag252"
       },
       {
         "kind": "paper",
@@ -376,9 +356,40 @@
         "authors": "Ielasi A, Moscarella E, Verček G et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42838146/",
         "doi": "10.1016/j.ijcard.2026.134967"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42801893",
+        "title": "CXR-LT 2026 challenge: Multi-center long-tailed and zero shot chest X-ray classification",
+        "source": "Med Image Anal",
+        "date": "2026-09-24",
+        "authors": "Dong H, Lin Y, Zhou P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42801893/",
+        "doi": "10.1016/j.media.2026.104340"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42767407",
+        "title": "Herbal medicine among vulnerable populations in Cameroon: a systematic review and meta-analysis with clinical, mechanistic, and global health perspectives",
+        "source": "J Ethnopharmacol",
+        "date": "2026-09-21",
+        "authors": "Mvogo Ottou PB, Beack Bayengue SS, Nkonlie Guimfack M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42767407/",
+        "doi": "10.1016/j.jep.2026.122399"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07806591",
+        "title": "A Study of Darolutamide Plus Androgen Deprivation Therapy in Patients With Metastatic Hormone-sensitive Prostate Cancer in India",
+        "source": "Bayer",
+        "date": "2026-11-30",
+        "phase": "",
+        "conditions": "Metastatic Hormone-Sensitive Prostate Cancer (mHSPC)",
+        "intervention": "Darolutamide plus androgen deprivation therapy",
+        "url": "https://clinicaltrials.gov/study/NCT07806591"
+      },
       {
         "kind": "trial",
         "id": "NCT07459543",
@@ -403,17 +414,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07899307",
-        "title": "Metformin in Acute Ischemic Stroke",
-        "source": "All India Institute of Medical Sciences",
-        "date": "2026-11-01",
-        "phase": "Phase 3",
-        "conditions": "Acute Ischemic Stroke",
-        "intervention": "Placebo, Metfomin",
-        "url": "https://clinicaltrials.gov/study/NCT07899307"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07838155",
         "title": "A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease",
         "source": "Eli Lilly and Company",
@@ -422,6 +422,17 @@
         "conditions": "Alzheimer Disease",
         "intervention": "Donanemab",
         "url": "https://clinicaltrials.gov/study/NCT07838155"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07899307",
+        "title": "Metformin in Acute Ischemic Stroke",
+        "source": "All India Institute of Medical Sciences",
+        "date": "2026-11-01",
+        "phase": "Phase 3",
+        "conditions": "Acute Ischemic Stroke",
+        "intervention": "Placebo, Metfomin",
+        "url": "https://clinicaltrials.gov/study/NCT07899307"
       },
       {
         "kind": "trial",
@@ -436,17 +447,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07595042",
-        "title": "A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB)",
-        "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
-        "date": "2026-10-30",
-        "phase": "Phase 2",
-        "conditions": "Tuberculosis",
-        "intervention": "Isoniazid, Rifampin",
-        "url": "https://clinicaltrials.gov/study/NCT07595042"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07907120",
         "title": "Cost-Effectiveness of Upfront Supplemental Anaesthesia in Symptomatic Irreversible Pulpitis",
         "source": "Jamia Millia Islamia",
@@ -455,6 +455,17 @@
         "conditions": "Irreversible Pulpitis, Anesthesia, Local",
         "intervention": "Inferior Alveolar Nerve Block With 2% Lidocaine With 1:80,000 Adrenaline, Upfront Buccal Infiltration With 4% Articaine With 1:100,000 Adrenaline",
         "url": "https://clinicaltrials.gov/study/NCT07907120"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07595042",
+        "title": "A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB)",
+        "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "date": "2026-10-30",
+        "phase": "Phase 2",
+        "conditions": "Tuberculosis",
+        "intervention": "Isoniazid, Rifampin",
+        "url": "https://clinicaltrials.gov/study/NCT07595042"
       },
       {
         "kind": "trial",
@@ -499,17 +510,6 @@
         "conditions": "Haemophilia A",
         "intervention": "Denecimig",
         "url": "https://clinicaltrials.gov/study/NCT07830732"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07821944",
-        "title": "A Clinical Study of Enlicitide (MK-0616) in Adults With Hyperlipidemia in India (MK-0616-038)",
-        "source": "Merck Sharp & Dohme LLC",
-        "date": "2026-10-15",
-        "phase": "Phase 3",
-        "conditions": "Hyperlipidemia, Hypercholesterolemia",
-        "intervention": "Enlicitide Decanoate, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07821944"
       }
     ]
   }

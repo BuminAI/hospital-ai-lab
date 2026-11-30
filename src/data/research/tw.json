@@ -1,67 +1,57 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Taiwan",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 698,
-    "drug": 222,
-    "disease": 2498,
-    "trials": 263
+    "surgery": 701,
+    "drug": 221,
+    "disease": 2510,
+    "trials": 258
   },
   "sections": {
     "surgery": [
       {
         "kind": "paper",
-        "id": "PMID 43067839",
-        "title": "Engineered injectable scaffolds as synthetic niches for minimally invasive monitoring of metastatic breast cancer progression",
-        "source": "Bioeng Transl Med",
-        "date": "2026-11-20",
-        "authors": "Kang K, Darlak GK, Toy J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43067839/",
-        "doi": "10.1002/btm2.70201"
+        "id": "PMID 43097053",
+        "title": "The impact of preoperative rhinitis on outcomes of endonasal endoscopic surgery for pituitary tumors",
+        "source": "Endocrine",
+        "date": "2026-11-26",
+        "authors": "Wong CE, Chen PW, Kuo YC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43097053/",
+        "doi": "10.1007/s12020-026-04897-w"
       },
       {
         "kind": "paper",
-        "id": "PMID 43063115",
-        "title": "Compartmentalized cytomegalovirus pneumonitis in a liver transplant recipient: Integrating tissue metagenomic sequencing and 18 F-FDG PET/CT for etiologic diagnosis: A case report",
-        "source": "Medicine (Baltimore)",
-        "date": "2026-11-20",
-        "authors": "Ni CH, Chen IF, Wang CH",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43063115/",
-        "doi": "10.1097/MD.0000000000051643"
+        "id": "PMID 43084038",
+        "title": "The Safety and Efficacy of Sofosbuvir/Velpatasvir/Voxilaprevir in Patients with Chronic Hepatitis C who Failed Prior Directly Acting Antivirals: A Nationwide Multicenter Study in Taiwan",
+        "source": "Infect Dis Ther",
+        "date": "2026-11-25",
+        "authors": "Wei YJ, Tsai PC, Lee PL et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43084038/",
+        "doi": "10.1007/s40121-026-01483-5"
       },
       {
         "kind": "paper",
-        "id": "PMID 43040193",
-        "title": "One-Year Weight Loss, Metabolic Factors, and Psychotropic Medications Identify Patients at Risk for Recurrent Weight Gain After Sleeve Gastrectomy",
-        "source": "Obes Surg",
-        "date": "2026-11-16",
-        "authors": "Su YS, Chen CY, Lee HM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43040193/",
-        "doi": "10.1007/s11695-026-09041-1"
+        "id": "PMID 43076972",
+        "title": "Indocyanine green positive staining using a hyperselective portal vein angiographic approach in laparoscopic anatomical liver resection for hepatocellular carcinoma",
+        "source": "Surg Endosc",
+        "date": "2026-11-24",
+        "authors": "Siow TF, Hsieh CH, Huang CC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43076972/",
+        "doi": "10.1007/s00464-026-13537-3"
       },
       {
         "kind": "paper",
-        "id": "PMID 43037708",
-        "title": "Assessment of quality of life following dynamic facial reanimation surgery in patients with facial paralysis: a systematic review and meta-analysis",
-        "source": "Eur Arch Otorhinolaryngol",
-        "date": "2026-11-16",
-        "authors": "Wu CS, Huang YJ, Ko YC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037708/",
-        "doi": "10.1007/s00405-026-10710-1"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43037188",
-        "title": "Exogenous Calcium Silicate-Primed Mitochondria Reverse Diabetic Wound Chronicity via Dual Proteolytic Regulation and Metabolic Reprogramming",
-        "source": "Small",
-        "date": "2026-11-16",
-        "authors": "Yu MH, Lin YH, Liu EW et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037188/",
-        "doi": "10.1002/smll.76711"
+        "id": "PMID 42880144",
+        "title": "Biomechanical comparison of an ultrasound-guided minimally invasive modified Kessler construct and an open Krackow construct for Achilles tendon repair: a cadaver study",
+        "source": "Clin Biomech (Bristol)",
+        "date": "2026-10-13",
+        "authors": "Chang CM, Lee TY, Tsai MC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42880144/",
+        "doi": "10.1016/j.clinbiomech.2026.107000"
       },
       {
         "kind": "paper",
@@ -132,6 +122,16 @@
         "authors": "Di Benedetto F, Magistri P, Yeow M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42790397/",
         "doi": "10.1016/j.surg.2026.110544"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42634054",
+        "title": "Elevated Pre-Treatment Serum Interleukin-10 Levels Predict Poor Overall Survival in Esophageal Cancer",
+        "source": "Ann Surg Oncol",
+        "date": "2026-08-23",
+        "authors": "Lo CM, Huang DKR, Tsai MY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42634054/",
+        "doi": "10.1245/s10434-026-20431-8"
       }
     ],
     "drug": [
@@ -144,6 +144,16 @@
         "authors": "Lin CC, Chen CH, Holloway KW et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42982352/",
         "doi": "10.1016/j.ctim.2026.103467"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42976416",
+        "title": "A phase I/II study using cabozantinib and lanreotide as treatments for advanced GEP-NETs for which molecular targeted therapy or chemotherapy have failed (SCALET): TCOG T2221 study",
+        "source": "ESMO Open",
+        "date": "2026-11-01",
+        "authors": "Tsai HJ, Chen MH, Hsiao CF et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976416/",
+        "doi": "10.1016/j.esmoop.2026.108618"
       },
       {
         "kind": "paper",
@@ -244,19 +254,19 @@
         "authors": "Sandi YDL, Wu LM, Andarini E et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42748641/",
         "doi": "10.1016/j.pec.2026.109861"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42670965",
-        "title": "Milvexian with Antiplatelet Therapy after Acute Coronary Syndrome Event",
-        "source": "N Engl J Med",
-        "date": "2026-08-29",
-        "authors": "Gibson CM, Steg PG, Bahit MC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42670965/",
-        "doi": "10.1056/NEJMoa2608717"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43037210",
+        "title": "Residual HCV transmission among people with HIV: longitudinal trends in prevalence and incidence of HCV viremia, and reinfection after universal coverage of direct-acting antivirals in Taiwan (2019-2025)",
+        "source": "Emerg Microbes Infect",
+        "date": "2026-11-30",
+        "authors": "Chen GJ, Sun HY, Huang YC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43037210/",
+        "doi": "10.1080/22221751.2026.2765580"
+      },
       {
         "kind": "paper",
         "id": "PMID 43041004",
@@ -279,6 +289,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43050900",
+        "title": "Novel diagnostic proteomic biomarkers for stages II and III colorectal cancer",
+        "source": "Biochem Biophys Res Commun",
+        "date": "2026-11-13",
+        "authors": "Chen PH, Lee CT, Chen CJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43050900/",
+        "doi": "10.1016/j.bbrc.2026.154886"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42994346",
         "title": "Community gun violence and social isolation: A neighborhood analysis in forty U.S. States",
         "source": "Soc Sci Med",
@@ -286,6 +306,16 @@
         "authors": "Lu YF, Semenza DC",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42994346/",
         "doi": "10.1016/j.socscimed.2026.120015"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43056890",
+        "title": "Beyond baseline risk: Node-matched pharmacology for infection-associated vascular events across myocardial infarction and acute mesenteric ischemia",
+        "source": "Curr Opin Pharmacol",
+        "date": "2026-10-27",
+        "authors": "Juanlu C",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43056890/",
+        "doi": "10.1016/j.coph.2026.102684"
       },
       {
         "kind": "paper",
@@ -319,6 +349,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42913056",
+        "title": "HIV resistance in patients with virological failure to single tablet regimen: Roles of second generation integrase strand transfer inhibitors (INSTIs)",
+        "source": "J Infect Public Health",
+        "date": "2026-10-17",
+        "authors": "Tsai HC, Chen IT, Chang HM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42913056/",
+        "doi": "10.1016/j.jiph.2026.103385"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42879899",
         "title": "Age 70 as a threshold for vulnerable road user case fatality: A population-based study of older drivers in Taiwan",
         "source": "Accid Anal Prev",
@@ -336,49 +376,20 @@
         "authors": "Huang B, Chen CC, Tsai ML et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42860551/",
         "doi": "10.1080/07853890.2026.2743934"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42842236",
-        "title": "Bridging the intention‒behavior gap in herpes zoster vaccination: A nationwide survey in a self-payment setting",
-        "source": "Hum Vaccin Immunother",
-        "date": "2026-10-07",
-        "authors": "Liou FY, Chen CY, Chang YF et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42842236/",
-        "doi": "10.1080/21645515.2026.2741764"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42893060",
-        "title": "Global Landscape of Clinical Studies Open to Enrollment in Carbon Ion Radiotherapy: A PTCOG Review",
-        "source": "Int J Part Ther",
-        "date": "2026-10-06",
-        "authors": "Holtzman AL, Giap H, Ishikawa H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42893060/",
-        "doi": "10.1016/j.ijpt.2026.101968"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42805283",
-        "title": "Dyslipidemia and risk of osteonecrosis of the femoral head: A large-scale propensity score-matched cohort study",
-        "source": "Bone",
-        "date": "2026-09-28",
-        "authors": "Nguyen DT, Nguyen NTB, Wu LC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42805283/",
-        "doi": "10.1016/j.bone.2026.118117"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42801818",
-        "title": "Nationwide characterization of microplastics in sewage sludge as a baseline for sludge quality assessment and valorization planning",
-        "source": "Waste Manag",
-        "date": "2026-09-26",
-        "authors": "Abada Robby MD, Jachimowicz P, Solayman HM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42801818/",
-        "doi": "10.1016/j.wasman.2026.115897"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07871214",
+        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
+        "source": "Bristol-Myers Squibb",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
+        "intervention": "Pumitamig, Carboplatin",
+        "url": "https://clinicaltrials.gov/study/NCT07871214"
+      },
       {
         "kind": "trial",
         "id": "NCT07931599",
@@ -414,17 +425,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07903337",
-        "title": "A Phase 1, Open-Label, Two-Stage, Food Effect Study to Assess the Safety, Tolerability, and Pharmacokinetics of EI-1071 Under Fasted or Fed Conditions in Healthy Volunteers",
-        "source": "Elixiron Immunotherapeutics Inc.",
-        "date": "2026-11-01",
-        "phase": "Phase 1",
-        "conditions": "Food Effect in Healthy Volunteers",
-        "intervention": "EI-1071",
-        "url": "https://clinicaltrials.gov/study/NCT07903337"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07513623",
         "title": "Systemic and Topical Antiviral Control of Cytomegalovirus Anterior Uveitis: Treatment Outcomes - Trials I and II",
         "source": "University of California, San Francisco",
@@ -433,6 +433,28 @@
         "conditions": "Cytomegalovirus (CMV), Anterior Uveitis, Infectious Uveitis",
         "intervention": "Valganciclovir, Ganciclovir (GCV)",
         "url": "https://clinicaltrials.gov/study/NCT07513623"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07957391",
+        "title": "Integrated Modulation of Dopamine, Serotonin, and Glutamate Neurocircuits for the Treatment of Schizophrenia",
+        "source": "China Medical University Hospital",
+        "date": "2026-11-01",
+        "phase": "Phase 2",
+        "conditions": "Schizophrenia",
+        "intervention": "NMDAE plus SDM, NMDAE plus Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07957391"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07903337",
+        "title": "A Phase 1, Open-Label, Two-Stage, Food Effect Study to Assess the Safety, Tolerability, and Pharmacokinetics of EI-1071 Under Fasted or Fed Conditions in Healthy Volunteers",
+        "source": "Elixiron Immunotherapeutics Inc.",
+        "date": "2026-11-01",
+        "phase": "Phase 1",
+        "conditions": "Food Effect in Healthy Volunteers",
+        "intervention": "EI-1071",
+        "url": "https://clinicaltrials.gov/study/NCT07903337"
       },
       {
         "kind": "trial",
@@ -488,28 +510,6 @@
         "conditions": "Relapsed or Refractory Multiple Myeloma",
         "intervention": "Etentamig, Pomalidomide",
         "url": "https://clinicaltrials.gov/study/NCT07728188"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07881458",
-        "title": "A Study of EloraTZP in Adult Participants With Obesity or Overweight and Type 2 Diabetes",
-        "source": "Eli Lilly and Company",
-        "date": "2026-10-16",
-        "phase": "Phase 3",
-        "conditions": "Obesity, Overweight, Diabetes Mellitus, Type 2",
-        "intervention": "eloralintide and tirzepatide, Tirzepatide",
-        "url": "https://clinicaltrials.gov/study/NCT07881458"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07890714",
-        "title": "A Study of Dato-DXd in Participants With Solid Tumors [TROPION-PanTumor04 (TP04)]",
-        "source": "Daiichi Sankyo",
-        "date": "2026-10-16",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Urothelial Cancer, Non-small Cell Lung Cancer",
-        "intervention": "Dato-DXd, Enfortumab Vedotin (EV)",
-        "url": "https://clinicaltrials.gov/study/NCT07890714"
       }
     ]
   }

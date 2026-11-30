@@ -1,67 +1,57 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Ireland",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 450,
+    "surgery": 455,
     "drug": 122,
-    "disease": 1552,
+    "disease": 1558,
     "trials": 41
   },
   "sections": {
     "surgery": [
       {
         "kind": "paper",
-        "id": "PMID 43055911",
-        "title": "What does the future of orthopaedics look like in Ireland: A survey of irish orthopaedic trainees on subspecialty preference",
-        "source": "Ir J Med Sci",
-        "date": "2026-11-19",
-        "authors": "Roche E, Melley B, Stanley C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43055911/",
-        "doi": "10.1007/s11845-026-04730-3"
+        "id": "PMID 43106539",
+        "title": "Risk Perception in Knee Arthroplasty: Do Patients Truly Understand the Risks of Surgery- A Qualitative Study",
+        "source": "J Knee Surg",
+        "date": "2026-11-28",
+        "authors": "Aji A, Samy DA, Puthanveed V et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43106539/",
+        "doi": "10.1055/a-3016-7155"
       },
       {
         "kind": "paper",
-        "id": "PMID 43039059",
-        "title": "Debridement, Antibiotics, and Implant Retention for Periprosthetic Joint Infection Following Unicompartmental Knee Arthroplasty: A Systematic Review and Meta-Analysis of Outcomes and Predictors of Failure",
-        "source": "J Arthroplasty",
-        "date": "2026-11-16",
-        "authors": "Dowling J, O'Grady J, Howie E",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43039059/",
-        "doi": "10.1016/j.arth.2026.11.056"
+        "id": "PMID 43103982",
+        "title": "Surgical Technique and Early Clinical Outcomes of a Novel Nucleus Replacement System: A Single-Center Interim Analysis of the PerQdisc Device",
+        "source": "Int J Spine Surg",
+        "date": "2026-11-27",
+        "authors": "Candanedo C, Deer TR, Lange M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43103982/",
+        "doi": "10.14444/8997"
       },
       {
         "kind": "paper",
-        "id": "PMID 43037232",
-        "title": "Surgical Intervention for Massive Lesions (>3cm(2)): Proceedings of the International Congress on Cartilage Repair of the Ankle",
-        "source": "Foot Ankle Spec",
-        "date": "2026-11-16",
-        "authors": "Rubin J, Tham A, Butler JJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037232/",
-        "doi": "10.1177/19386400261501524"
+        "id": "PMID 43098225",
+        "title": "The gut microbiota-immune-brain axis in psychiatric disorders: towards psychobiotics",
+        "source": "Brain Behav Immun",
+        "date": "2026-11-26",
+        "authors": "Lawless JA, Clarke G, Dinan TG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098225/",
+        "doi": "10.1016/j.bbi.2026.107287"
       },
       {
         "kind": "paper",
-        "id": "PMID 43003361",
-        "title": "Total Hip Arthroplasty versus Hemiarthroplasty for Displaced Fragility Femoral Neck Fractures in Older Adults: A Systematic Review and Meta-Analysis of Mortality, Reoperation, and Surgical Complications",
-        "source": "J Arthroplasty",
-        "date": "2026-11-09",
-        "authors": "Pierce TP, Badawi JM, Alhammadi H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43003361/",
-        "doi": "10.1016/j.arth.2026.11.037"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42998952",
-        "title": "Validation of Ontario criteria for patients transplanted with hepatocellular carcinoma",
-        "source": "HPB (Oxford)",
-        "date": "2026-11-07",
-        "authors": "Magyar CTJ, Aceituno L, Zorigtbaatar A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42998952/",
-        "doi": "10.1016/j.hpb.2026.10.003"
+        "id": "PMID 43097154",
+        "title": "Impact of slit versus non-slit mesh on recurrence after inguinal hernia repair: a systematic review and meta-analysis",
+        "source": "Hernia",
+        "date": "2026-11-26",
+        "authors": "Mulhall CB, Danh N, O'Kelly R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43097154/",
+        "doi": "10.1007/s10029-026-03914-1"
       },
       {
         "kind": "paper",
@@ -125,13 +115,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43054745",
-        "title": "Clinical outcomes and safety of intra-articular 2.5% polyacrylamide hydrogel for knee osteoarthritis: A systematic review and meta-analysis",
+        "id": "PMID 43101548",
+        "title": "Sex-based differences in proximal femoral landmark distances relative to femoral head centre: An artificial intelligence-assisted three-dimensional computed tomography study",
         "source": "J Exp Orthop",
         "date": "2026-10-01",
-        "authors": "Bouchard MD, Gilbert J, Ade-Conde M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43054745/",
-        "doi": "10.1002/jeo2.70991"
+        "authors": "Stergiadou SX, McCarthy C, Micicoi G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43101548/",
+        "doi": "10.1002/jeo2.71001"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42803958",
+        "title": "The first decade of data from the Irish National Orthopaedic Register: trends in hip and knee arthroplasty, implant utilisation and patient outcomes",
+        "source": "Int Orthop",
+        "date": "2026-09-28",
+        "authors": "Farrell C, Davey MS, Hickey P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42803958/",
+        "doi": "10.1007/s00264-026-07044-2"
       }
     ],
     "drug": [
@@ -279,6 +279,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42977610",
+        "title": "Hand fracture as a sentinel event for frailty in older adults",
+        "source": "Injury",
+        "date": "2026-10-28",
+        "authors": "Bollard SM, Kneafsey SL, Duggan J et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42977610/",
+        "doi": "10.1016/j.injury.2026.113819"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42990948",
         "title": "Incidence of medically attended Lyme borreliosis across endemic regions of six European countries (BOLD): a prospective multicentre active surveillance study",
         "source": "Lancet Reg Health Eur",
@@ -366,16 +376,6 @@
         "authors": "Fang H, Toivainen T, Greven CU et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42790392/",
         "doi": "10.1016/j.jecp.2026.106670"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42837956",
-        "title": "Prospective assessment of incomplete ovarian suppression in breast cancer using LC-MS/MS and immunoassays for estradiol",
-        "source": "Breast",
-        "date": "2026-09-22",
-        "authors": "Kelly CM, Pusztai L, Bennett K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42837956/",
-        "doi": "10.1016/j.breast.2026.104937"
       }
     ],
     "trials": [
@@ -458,6 +458,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07656415",
+        "title": "A Study to Investigate the Effect of Mitapivat on Transfusion Burden in Subjects With Sickle Cell Disease (SCD)",
+        "source": "Agios Pharmaceuticals, Inc.",
+        "date": "2026-07-21",
+        "phase": "Phase 3",
+        "conditions": "Sickle Cell Disease",
+        "intervention": "Mitapivat Matched Placebo, Mitapivat",
+        "url": "https://clinicaltrials.gov/study/NCT07656415"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07489066",
         "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
         "source": "Pfizer",
@@ -499,17 +510,6 @@
         "conditions": "Venous Thromboembolism, Postpartum Period, Aspirin",
         "intervention": "Aspirin, Low-molecular-weight heparin",
         "url": "https://clinicaltrials.gov/study/NCT06494878"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07024706",
-        "title": "MAVRiC Studies 2L Treatment With AV in Patients With CLL/SLL Who Have Relapsed After a Course of BTKi + BCL2i Combination, With or Without Obinutuzumab",
-        "source": "AstraZeneca",
-        "date": "2026-06-04",
-        "phase": "Phase 2",
-        "conditions": "Chronic Lymphocytic Leukemia (CLL), Small Lymphocytic Lymphoma (SLL)",
-        "intervention": "Acalabrutinib, Venetoclax",
-        "url": "https://clinicaltrials.gov/study/NCT07024706"
       }
     ]
   }

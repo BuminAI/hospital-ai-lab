@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "Indonesia",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 222,
+    "surgery": 223,
     "drug": 33,
-    "disease": 1005,
+    "disease": 1004,
     "trials": 40
   },
   "sections": {
@@ -259,23 +259,13 @@
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43061849",
-        "title": "Beyond methods: partnership-building skills are central to scale-up research",
-        "source": "J Glob Health",
-        "date": "2026-11-20",
-        "authors": "Ramani-Chander A, Thrift AG, van Olmen J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43061849/",
-        "doi": "10.7189/jogh.16.03035"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43056058",
-        "title": "Maternal KIR-Fetal HLA-C Interactions in IVF and Pregnancy: Evidence, Clinical Implications, and Ethics; A Narrative Review",
-        "source": "Reprod Sci",
-        "date": "2026-11-19",
-        "authors": "Margiana R, El-Sehrawy AAMA, Basunduwah TS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43056058/",
-        "doi": "10.1007/s43032-026-02254-w"
+        "id": "PMID 43108401",
+        "title": "Dyadic Self-Management Program for Glycemic Control and Quality of Life in Adults With Type 2 Diabetes: A Randomized Controlled Trial",
+        "source": "West J Nurs Res",
+        "date": "2026-11-29",
+        "authors": "Teli M, Thato R, Rias YA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108401/",
+        "doi": "10.1177/01939459261506036"
       },
       {
         "kind": "paper",
@@ -319,6 +309,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42869415",
+        "title": "Oral fluid inflammatory biomarker profile in long COVID: evaluation of oral active and total MMP-8, MMP-9, and TIMP-1 in relation to BMI and disease status",
+        "source": "Int J Infect Dis",
+        "date": "2026-10-14",
+        "authors": "Aji NRAS, Thomas JT, Tervahartiala T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42869415/",
+        "doi": "10.1016/j.ijid.2026.109183"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42778012",
         "title": "Classroom dust microbiome-metabolome signatures and ocular health in students: Cross-sectional associations with putative pollutant-transformation and microbial functional profiles",
         "source": "Environ Pollut",
@@ -326,6 +326,16 @@
         "authors": "Fu X, He H, Li C et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42778012/",
         "doi": "10.1016/j.envpol.2026.129217"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42765508",
+        "title": "Transportability of Prognostic Markers: Rethinking Common Practices through a Sufficient-Component-Cause Perspective",
+        "source": "Epidemiology",
+        "date": "2026-09-21",
+        "authors": "Sadatsafavi M, Pereira G, Chen W",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42765508/",
+        "doi": "10.1097/EDE.0000000000002044"
       },
       {
         "kind": "paper",
@@ -366,16 +376,6 @@
         "authors": "Sholehhudin M, Nuraidah LF, Fajar A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42840380/",
         "doi": "10.1016/j.ijregi.2026.101010"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42705912",
-        "title": "First-trimester uterine artery doppler in pregnancies with reactive hypoglycaemia or low 2-hour oral glucose tolerance test value: a retrospective study",
-        "source": "J Matern Fetal Neonatal Med",
-        "date": "2026-09-07",
-        "authors": "Mahindra MP, Mapindra MP, Al-Fattah AN et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42705912/",
-        "doi": "10.1080/14767058.2026.2721948"
       }
     ],
     "trials": [
@@ -436,14 +436,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07543458",
-        "title": "Therapeutics for Moderate and Severe Dengue",
-        "source": "Oxford University Clinical Research Unit, Vietnam",
-        "date": "2026-10-01",
-        "phase": "Phase 3",
-        "conditions": "Dengue, Severe Dengue, Mosquito-Borne Diseases",
-        "intervention": "Placebo, Dexamethasone",
-        "url": "https://clinicaltrials.gov/study/NCT07543458"
+        "id": "NCT07762105",
+        "title": "Study of Atorvastatin and Its Effects in Clinical and Radiological Aspects in Patients With Moderate-to-Severe Thyroid Eye Disease",
+        "source": "Banu Aji Dibyasakti",
+        "date": "2026-08-30",
+        "phase": "Phase 1",
+        "conditions": "Thyroid Eye Disease, Graves Ophthalmopathy, Graves Orbitopathy",
+        "intervention": "Atorvastatin, methylprednisolone (IVMP)",
+        "url": "https://clinicaltrials.gov/study/NCT07762105"
       },
       {
         "kind": "trial",
@@ -458,14 +458,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07762105",
-        "title": "Study of Atorvastatin and Its Effects in Clinical and Radiological Aspects in Patients With Moderate-to-Severe Thyroid Eye Disease",
-        "source": "Banu Aji Dibyasakti",
-        "date": "2026-08-30",
-        "phase": "Phase 1",
-        "conditions": "Thyroid Eye Disease, Graves Ophthalmopathy, Graves Orbitopathy",
-        "intervention": "Atorvastatin, methylprednisolone (IVMP)",
-        "url": "https://clinicaltrials.gov/study/NCT07762105"
+        "id": "NCT07963124",
+        "title": "Comparison of Intravenous Paracetamol-Dexketoprofen vs. Paracetamol-Ibuprofen After Cesarean Section",
+        "source": "Arifuddin Side",
+        "date": "2026-08-29",
+        "phase": "N/A",
+        "conditions": "Postoperative Acute Pain, Cesarian Section",
+        "intervention": "Paracetamol (acetaminophen) 1000 mg, Dexketoprofen trometamol 50 mg IV",
+        "url": "https://clinicaltrials.gov/study/NCT07963124"
       },
       {
         "kind": "trial",

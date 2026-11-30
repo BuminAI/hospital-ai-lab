@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-11-23T13:13:14.912Z",
+  "updatedAt": "2026-11-30T13:59:17.863Z",
   "country": "United Arab Emirates",
   "window": {
-    "from": "2025-11-23",
-    "to": "2026-11-23"
+    "from": "2025-11-30",
+    "to": "2026-11-30"
   },
   "totals": {
-    "surgery": 190,
+    "surgery": 189,
     "drug": 17,
-    "disease": 682,
+    "disease": 686,
     "trials": 17
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43079134",
+        "title": "Clinical outcomes of posterior-stabilized versus cruciate-retaining ANTHEM total knee arthroplasty using imageless robotic-assisted personalized alignment: a retrospective comparative cohort study",
+        "source": "J Robot Surg",
+        "date": "2026-11-25",
+        "authors": "Albelooshi A, Babikir E, Khan ZA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43079134/",
+        "doi": "10.1007/s11701-026-04219-2"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43076941",
+        "title": "Sonodynamic therapy for malignant brain tumors: a systematic review​ of preclinical and early clinical evidence",
+        "source": "J Neurooncol",
+        "date": "2026-11-24",
+        "authors": "Shahabinejad E, Pourfridoni M, Shakoeizadeh A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43076941/",
+        "doi": "10.1007/s11060-026-05848-1"
+      },
       {
         "kind": "paper",
         "id": "PMID 43052511",
@@ -22,6 +42,16 @@
         "authors": "Afridi A, Qadri M, Aqibullah F et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43052511/",
         "doi": "10.1007/s11695-026-09055-9"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43091981",
+        "title": "Distribution and Cytotoxic Potential of NK Cell Subsets in Conventional and Immune-Protective Anesthetic Strategies: A Randomized Study in Colorectal Cancer Patients",
+        "source": "Int J Mol Sci",
+        "date": "2026-11-18",
+        "authors": "de Knijff PPC, Vulcano TJ, Jongman RM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43091981/",
+        "doi": "10.3390/ijms272210362"
       },
       {
         "kind": "paper",
@@ -75,16 +105,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42956019",
-        "title": "Game-Based Learning and Gamification in Laparoscopic Skills Education: Meta-Analysis and Systematic Review",
-        "source": "JMIR Serious Games",
-        "date": "2026-10-29",
-        "authors": "Meng X, Wan Z, Li W et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42956019/",
-        "doi": "10.2196/81331"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42903887",
         "title": "Ultrasound-guided percutaneous rotator interval approach for simulated adhesiolysis: A proof-of-concept feasibility and anatomical safety study",
         "source": "J Anesth Transl Med",
@@ -112,26 +132,6 @@
         "authors": "Musallam KM, Sheth S, Locatelli F et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42838069/",
         "doi": "10.1016/S2352-3026(26)00173-0"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42744193",
-        "title": "Potential contribution of the microbiota-gut-brain axis to doxorubicin-associated cognitive impairment: Mechanisms, evidence, and therapeutic opportunities",
-        "source": "Pharmacol Res",
-        "date": "2026-09-15",
-        "authors": "Madkoor M, Ahmed R, Hany R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42744193/",
-        "doi": "10.1016/j.phrs.2026.108455"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42732715",
-        "title": "Microbiome-gut-brain axis modulation for the management of Parkinson's disease: Emerging mechanisms and translational insights",
-        "source": "J Neuroimmunol",
-        "date": "2026-09-12",
-        "authors": "Porwal M, Malviya R, Chandra P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42732715/",
-        "doi": "10.1016/j.jneuroim.2026.579099"
       }
     ],
     "drug": [
@@ -259,6 +259,16 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 42440116",
+        "title": "Newer and novel antidiabetic drug classes across the cardiovascular-kidney-metabolic continuum",
+        "source": "Endocr Rev",
+        "date": "2026-11-25",
+        "authors": "Stefanakis K, Karakasis P, Vasdeki D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42440116/",
+        "doi": "10.1210/endrev/bnag022"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43057642",
         "title": "International Expert Consensus Statement on Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery",
         "source": "Ann Thorac Surg",
@@ -289,53 +299,23 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43109005",
+        "title": "Assessing the influence of biological sex and pregnancy on disability of multiple sclerosis patients",
+        "source": "Mult Scler J Exp Transl Clin",
+        "date": "2026-11-17",
+        "authors": "Jahan F, Ullah I, Jokubaitis V et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43109005/",
+        "doi": "10.1177/20552173261505622"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43044899",
-        "title": "The World Federation of ADHD International Consensus Statement: 2026 Update",
+        "title": "The World Federation of ADHD International Consensus Statement: 2026 update",
         "source": "Neurosci Biobehav Rev",
         "date": "2026-11-17",
         "authors": "Faraone SV, Pritchard AE, Bellgrove MA et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/",
         "doi": "10.1016/j.neubiorev.2026.107083"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43038801",
-        "title": "Atrial Fibrillation Screening-to-Anticoagulation Pathways in Low- and Middle-Income Countries: A Systematic Review and Meta-Analysis",
-        "source": "JACC Adv",
-        "date": "2026-11-16",
-        "authors": "Jamileh E, Muhammad F, Farooq O et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43038801/",
-        "doi": "10.1016/j.jacadv.2026.103479"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43035620",
-        "title": "Post-Bariatric Hypoglycaemia in a Middle Eastern Tertiary Bariatric Population: A Case-Control Analysis of Prevalence, Associated Factors, and Metabolic Trajectories",
-        "source": "Obes Surg",
-        "date": "2026-11-16",
-        "authors": "Abdelgadir E, Rashid F, Bashier A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43035620/",
-        "doi": "10.1007/s11695-026-09037-x"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43020195",
-        "title": "Dynamics of a vector-host epidemic model with generalized nonlinear incidence functions and distinct dispersal kernels",
-        "source": "Math Biosci",
-        "date": "2026-11-12",
-        "authors": "Dey S, Kar TK, Tridane A",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43020195/",
-        "doi": "10.1016/j.mbs.2026.109856"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43015025",
-        "title": "Association between psoriatic disease and dyslipidaemia: a chart-based observational study in the United Arab Emirates",
-        "source": "BMJ Open",
-        "date": "2026-11-11",
-        "authors": "Almarzooqi K, Almarzooqi N, Alghefari A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43015025/",
-        "doi": "10.1136/bmjopen-2026-122453"
       },
       {
         "kind": "paper",
@@ -346,6 +326,16 @@
         "authors": "Mansour OY, Ozdemir AO, Nasr N et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43066086/",
         "doi": "10.1016/j.athplu.2026.100625"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43005928",
+        "title": "The synthetic biology frontier: engineered oncolytic viruses and viral vectors for next-generation cancer therapy and gene delivery",
+        "source": "RSC Adv",
+        "date": "2026-11-09",
+        "authors": "Alsharedeh RH, Aljabali AAA, Obeid MA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43005928/",
+        "doi": "10.1039/d6ra09938f"
       },
       {
         "kind": "paper",
@@ -376,6 +366,16 @@
         "authors": "Elafify M, Khalifa HO, Xiang Q et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42833102/",
         "doi": "10.1016/j.ijfoodmicro.2026.112095"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42861068",
+        "title": "Rubella and congenital rubella syndrome in the GCC countries: A retrospective ecological analysis of elimination progress and scenario-based projections, 2020-2024",
+        "source": "J Virus Erad",
+        "date": "2026-09-23",
+        "authors": "Al Awaidy ST, Mustafa AAM, Al Aamri S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42861068/",
+        "doi": "10.1016/j.jve.2026.100636"
       }
     ],
     "trials": [
