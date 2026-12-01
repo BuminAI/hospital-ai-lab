@@ -1,7 +1,97 @@
 {
-  "updatedAt": "2026-11-30T19:07:50.075Z",
+  "updatedAt": "2026-12-01T10:53:33.791Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Ночной агент, CJM за полтора часа и конструктор интерфейса из живых компонентов — что придумали на AI-хакатоне Авито",
+      "link": "https://habr.com/ru/companies/avito/articles/1109834/?utm_campaign=1109834&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T10:51:46.000Z"
+    },
+    {
+      "title": "Ученые МФТИ научили ИИ-модель предсказывать вязкость масел без раскрытия точного состава",
+      "link": "https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
+      "source": "CNews",
+      "pubDate": "2026-12-01T10:33:00.000Z"
+    },
+    {
+      "title": "Какими нейросетями пользуются разработчики из России",
+      "link": "https://habr.com/ru/companies/amvera/articles/1114512/?utm_campaign=1114512&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T10:27:58.000Z"
+    },
+    {
+      "title": "Зачем Anthropic откладывает обучение новой модели — и почему этого ей мало",
+      "link": "https://habr.com/ru/companies/speshu_ai/articles/1114506/?utm_campaign=1114506&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T10:07:33.000Z"
+    },
+    {
+      "title": "Открытые ИИ-модели догоняют закрытые: Hugging Face подвела итоги осени 2026 года",
+      "link": "https://habr.com/ru/companies/otus/articles/1114488/?utm_campaign=1114488&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T09:47:47.000Z"
+    },
+    {
+      "title": "Что будет, если ведение финансов полностью доверить ИИ-агенту? Спойлер: ничего хорошего",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1106970/?utm_campaign=1106970&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T07:40:01.000Z"
+    },
+    {
+      "title": "Медицинский центр академика Ройтберга внедрил корпоративного ИИ-ассистента BPMSoft",
+      "link": "https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
+      "source": "CNews",
+      "pubDate": "2026-12-01T07:01:00.000Z"
+    },
+    {
+      "title": "ИИ-агент гадает, почему тормозит Vue. Дал ему данные: MCP-сервер для vue-why-render",
+      "link": "https://habr.com/ru/articles/1111824/?utm_campaign=1111824&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T07:00:56.000Z"
+    },
+    {
+      "title": "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
+      "link": "https://habr.com/ru/companies/otus/articles/1110884/?utm_campaign=1110884&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T05:20:48.000Z"
+    },
+    {
+      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ‑агента следовать правилам",
+      "link": "https://habr.com/ru/articles/1113968/?utm_campaign=1113968&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T05:00:47.000Z"
+    },
+    {
+      "title": "Polywell выводит Nvidia Jetson Thor на рынок физического ИИ и робототехники",
+      "link": "https://www.cnews.ru/news/line/2026-12-01_polywell_vyvodit_nvidia_jetson_thor_na",
+      "source": "CNews",
+      "pubDate": "2026-12-01T04:18:00.000Z"
+    },
+    {
+      "title": "Как я использую нейросети, часть 1: рабочее место, агенты, панель проектов и операционка в компании",
+      "link": "https://habr.com/ru/companies/aenix/articles/1114324/?utm_campaign=1114324&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T01:58:51.000Z"
+    },
+    {
+      "title": "Первый ИИ со сквозным шифрованием: модель не раскрывает запросы серверу, но работает в 70 раз медленнее обычных моделей",
+      "link": "https://3dnews.ru/1151988/perviy-ii-so-skvoznim-shifrovaniem-model-ne-raskrivaet-zaprosi-serveru-no-rabotaet-v-70-raz-medlennee-obichnih-modeley",
+      "source": "3DNews",
+      "pubDate": "2026-11-30T20:32:00.000Z"
+    },
+    {
+      "title": "Google собралась превратить поисковик в ИИ-агента — он будет знать планы пользователей",
+      "link": "https://3dnews.ru/1151987/google-sobralas-prevratit-poiskovik-v-iiagenta-on-budet-znat-plani-polzovateley",
+      "source": "3DNews",
+      "pubDate": "2026-11-30T19:40:00.000Z"
+    },
+    {
+      "title": "Архитектура как рельсы для ИИ-агента",
+      "link": "https://habr.com/ru/articles/1114212/?utm_campaign=1114212&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-11-30T19:17:30.000Z"
+    },
     {
       "title": "Глава Anthropic решил замедлить развитие ИИ собственным примером — компания будет делать паузы между поколениями моделей",
       "link": "https://3dnews.ru/1151975/glava-anthropic-reshil-zamedlit-razvitie-ii-sobstvennim-primerom-kompaniya-budet-delat-pauzi-megdu-pokoleniyami-modeley",
@@ -39,12 +129,6 @@
       "pubDate": "2026-11-30T12:38:53.000Z"
     },
     {
-      "title": "«Нанософт» выпускает вторую часть открытого BIM-стандарта: функциональная модель процессов и готовность к работе с ИИ",
-      "link": "https://habr.com/ru/companies/nanosoft/articles/1114062/?utm_campaign=1114062&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T12:35:16.000Z"
-    },
-    {
       "title": "Как разработчики 1С выбирали модели для работы с ИИ-агентами",
       "link": "https://habr.com/ru/companies/infostart/articles/1114058/?utm_campaign=1114058&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
@@ -67,6 +151,12 @@
       "link": "https://www.cnews.ru/news/line/2026-11-30_sber_v_ramkah_cnews_forum_2026_rasskazal",
       "source": "CNews",
       "pubDate": "2026-11-30T12:02:00.000Z"
+    },
+    {
+      "title": "«Нанософт» выпускает вторую часть открытого BIM-стандарта: функциональная модель процессов и готовность к работе с ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-11-30_nanosoft_vypuskaet_vtoruyu",
+      "source": "CNews",
+      "pubDate": "2026-11-30T11:43:00.000Z"
     },
     {
       "title": "[Перевод] Теория разбитых окон: как ИИ‑агенты ускоряют деградацию кодовой базы",
@@ -1711,96 +1801,6 @@
       "link": "https://habr.com/ru/articles/1108346/?utm_campaign=1108346&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-16T10:37:42.000Z"
-    },
-    {
-      "title": "«Т-Банк Инвестиции» добавили «Алису AI» для анализа инвестиционного портфеля",
-      "link": "https://www.cnews.ru/news/line/2026-11-16_t-bank_investitsii_dobavili",
-      "source": "CNews",
-      "pubDate": "2026-11-16T10:28:00.000Z"
-    },
-    {
-      "title": "Агент сделал задачу. А откатить сможет? Разбор 5 докладов о надёжности AI агентов",
-      "link": "https://habr.com/ru/articles/1108290/?utm_campaign=1108290&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T10:23:41.000Z"
-    },
-    {
-      "title": "ELMA показала работу ИИ-агентов в бизнес-процессах клиентов на ELMA DAY'26",
-      "link": "https://www.cnews.ru/news/line/2026-11-16_elma_pokazala_rabotu_ii-agentov",
-      "source": "CNews",
-      "pubDate": "2026-11-16T10:06:00.000Z"
-    },
-    {
-      "title": "Девелоперы используют ИИ в продажах, но системно внедрили его лишь 12% компаний — отчет KTS",
-      "link": "https://www.cnews.ru/news/line/2026-11-16_developery_ispolzuyut_ii",
-      "source": "CNews",
-      "pubDate": "2026-11-16T08:51:00.000Z"
-    },
-    {
-      "title": "Google представила два новых TPU для ИИ-агентов и защищенных вычислений",
-      "link": "https://habr.com/ru/companies/selectel/articles/1108192/?utm_campaign=1108192&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T08:00:30.000Z"
-    },
-    {
-      "title": "AI-агент для разработки интеграций на DATAREON Platform: практика внедрения dtrn-mcp в «УралАгроГрупп»",
-      "link": "https://habr.com/ru/companies/w_code/articles/1108222/?utm_campaign=1108222&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T07:38:07.000Z"
-    },
-    {
-      "title": "В «Контур.Диадоке» с помощью ИИ обработано около миллиона документов",
-      "link": "https://www.cnews.ru/news/line/2026-11-16_v_konturdiadoke_s_pomoshchyu",
-      "source": "CNews",
-      "pubDate": "2026-11-16T07:01:00.000Z"
-    },
-    {
-      "title": "У SOC отобрали время: ИИ-агент оставил защите вдвое меньше времени на реакцию",
-      "link": "https://habr.com/ru/articles/1108186/?utm_campaign=1108186&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T06:28:57.000Z"
-    },
-    {
-      "title": "Браузерный онлайн-шутер «руками» ИИ-агента",
-      "link": "https://habr.com/ru/companies/raft/articles/1108052/?utm_campaign=1108052&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T06:03:19.000Z"
-    },
-    {
-      "title": "Дообучать LLM или дать ей документы: сначала выясните, что сломалось",
-      "link": "https://habr.com/ru/articles/1107846/?utm_campaign=1107846&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-16T05:00:14.000Z"
-    },
-    {
-      "title": "Ускоряем AI модель на процессоре Qwen3.8-Flash‑Next Gyro",
-      "link": "https://habr.com/ru/articles/1108016/?utm_campaign=1108016&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-15T10:57:30.000Z"
-    },
-    {
-      "title": "Cloudflare открыла исходный код Kitesurf — браузерного движка для AI‑агентов",
-      "link": "https://habr.com/ru/articles/1107996/?utm_campaign=1107996&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-15T09:23:52.000Z"
-    },
-    {
-      "title": "Тринадцать LLM на русских отзывах: как я выбирал модель и почему не поверил судье",
-      "link": "https://habr.com/ru/articles/1107856/?utm_campaign=1107856&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-14T12:50:45.000Z"
-    },
-    {
-      "title": "Живое ТЗ и храповик: как заставить ИИ‑агента не ломать то, что работает",
-      "link": "https://habr.com/ru/articles/1107842/?utm_campaign=1107842&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-14T11:45:47.000Z"
-    },
-    {
-      "title": "Как запереть ИИ‑агента и не дать ему уронить кластер — обзор CNCF-новинки OpenShell",
-      "link": "https://habr.com/ru/companies/selectel/articles/1107766/?utm_campaign=1107766&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-14T11:00:31.000Z"
     }
   ]
 }
