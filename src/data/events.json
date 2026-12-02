@@ -1,6 +1,100 @@
 {
-  "updatedAt": "2026-12-01T16:32:45.918Z",
+  "updatedAt": "2026-12-02T21:57:48.868Z",
   "items": [
+    {
+      "title": "AI 심사부터 가치 중심 평가까지…심평원 혁신의 밑그림",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423216",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-02T19:45:33.000Z"
+    },
+    {
+      "title": "복지부·서울대병원, 2026 ELSI 포럼 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423206",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-02T15:48:24.000Z"
+    },
+    {
+      "title": "위스프, 일상 통화 프라이버시 위한 온디바이스 엣지 AI 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261203001003",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-02T15:10:03.000Z"
+    },
+    {
+      "title": "의료 AI 확산에 진료 책임·보상체계 재정립 과제 부상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017919",
+      "source": "의학신문",
+      "pubDate": "2026-12-02T13:45:05.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "[동정] 서울대 김정수 교수, 김용철 학술상 수상",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416036",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-02T11:32:17.000Z"
+    },
+    {
+      "title": "피씨엔, ‘SOFTWAVE 2026’ 행안부 장관상 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261202195422",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-02T10:54:22.000Z"
+    },
+    {
+      "title": "휴이노 “인접 심박 맥락 활용 AI 보정 기술로 부정맥 검출 성능 개선”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243156",
+      "source": "라포르시안",
+      "pubDate": "2026-12-02T10:41:25.000Z"
+    },
+    {
+      "title": "\"건강검진, 질병 발견 넘어 사후관리까지…AI 활용해 진료 연계 강화해야\"",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243153",
+      "source": "라포르시안",
+      "pubDate": "2026-12-02T10:38:00.000Z"
+    },
+    {
+      "title": "휴이노, 전후 심박 맥락 읽는 AI 보정 기술 '부정맥 검출 정밀도' 향상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017886",
+      "source": "의학신문",
+      "pubDate": "2026-12-02T10:28:27.000Z",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "title": "개인정보위, 신임 분쟁조정위원장에 최경진 교수 위촉",
+      "link": "https://www.newsis.com/view/NISX20261202_0003892404",
+      "source": "뉴시스",
+      "pubDate": "2026-12-02T06:00:00.000Z"
+    },
+    {
+      "title": "'의료 AI와 인간 공존 모색'…복지부·서울대병원 ELSI 포럼",
+      "link": "https://www.newsis.com/view/NISX20261202_0003892502",
+      "source": "뉴시스",
+      "pubDate": "2026-12-02T05:47:20.000Z"
+    },
+    {
+      "title": "\"앞뒤 심박까지 살펴\"…휴이노, 부정맥 AI 고도화",
+      "link": "https://www.newsis.com/view/NISX20261202_0003892532",
+      "source": "뉴시스",
+      "pubDate": "2026-12-02T05:11:10.000Z"
+    },
+    {
+      "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-02T04:23:00.000Z"
+    },
+    {
+      "title": "안랩, 정부 'AI 해킹방어대회' 종합우승",
+      "link": "https://www.newsis.com/view/NISX20261202_0003891988",
+      "source": "뉴시스",
+      "pubDate": "2026-12-02T03:30:00.000Z"
+    },
+    {
+      "title": "아마존·오픈AI, 기업 보안 '맞손'…AWS 클라우드에서 'GPT-6 사이버' 쓴다",
+      "link": "https://www.newsis.com/view/NISX20261202_0003892130",
+      "source": "뉴시스",
+      "pubDate": "2026-12-02T01:49:19.000Z"
+    },
     {
       "title": "아주대 의과대학, 대만ㆍ하버드의대와 AI 기반 정밀의료 국제 공동연구 추진 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259640",
@@ -49,7 +143,9 @@
       "title": "뷰웍스, RSNA 2026서 정지영상 디텍터 4개 시리즈 공개",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243104",
       "source": "라포르시안",
-      "pubDate": "2026-12-01T11:42:07.000Z"
+      "pubDate": "2026-12-01T11:42:07.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "아주대의대, AI 기반 정밀의료 국제 공동연구 추진",
