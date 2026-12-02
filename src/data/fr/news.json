@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-01T05:11:45.119Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · franceinfo · 20 Minutes · Libération · Les Échos · Sud Ouest · Hospimedia · Le Parisien · Egora · Ouest-France · Les Numériques · Numerama · France 24",
+  "updatedAt": "2026-12-02T00:26:25.206Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · 20 Minutes · Le Figaro · franceinfo · Hospimedia · Libération · Les Échos · Sud Ouest · Ouest-France · Le Parisien · Egora",
   "items": [
+    {
+      "title": "Un agent IA pour « répondre aux questions sur le médicament »",
+      "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/un-agent-ia-pour-repondre-aux-questions-sur-le-medicament",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-01T15:34:48.000Z"
+    },
+    {
+      "title": "Historique de santé, IA… Doctolib sollicite le consentement de ses utilisateurs avant d’introduire de nouvelles fonctionnalités",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRVhnNlhfY1Q2YnFMeXlnSWlPZ3ZxN3ViMVp0RzhYVklfUThnZGI1NXNodE5HeG95Rk9vcXFXc0VRb04tM0xXQ2dvTjZYRThDU19OYWJMU2c5ZHZsZnV3MFlDcjE2bVFkQ3ZvSUNERXVCTDFzbng5SWo3dVhMbFFEclRESDJkRUtEZGpYaVFzVlBXY0RxTzBNLXBzMWp5OWhOdHBBRWRXQ3dtS2NVLWwxMTFlbmlPZzI3Y0VTaE04MTVjZHF6MVJrc19zOVBMbTZ3dXpETXJwaGJhRElPdHdZQms5OXhDMnJFTjNBcGVBMnpPZHc3NHYySVVaNWM4cW4wMTd6R2M4Ul9zMmhRN21HMVB5U2tvZW9KMk02NG9kUTA?oc=5",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-01T12:44:55.000Z"
+    },
     {
       "title": "Le Canada ciblé par une cyberattaque menée avec l’aide de l’intelligence artificielle",
       "link": "https://www.ouest-france.fr/monde/canada/le-canada-cible-par-une-cyberattaque-menee-avec-laide-de-lintelligence-artificielle-163ba7ce-ed43-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
       "pubDate": "2026-12-01T05:06:03.000Z"
+    },
+    {
+      "title": "PulseLife obtient la certification dispositif médical de classe IIb, une première pour une IA française souveraine d’aide à la décision clinique",
+      "link": "https://dsih.fr/articles/6489/pulselife-obtient-la-certification-dispositif-medical-de-classe-iib-une-premiere-pour-une-ia-francaise-souveraine-daide-a-la-decision-clinique",
+      "source": "DSIH",
+      "pubDate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "title": "IA en contexte de soins : mode d’emploi !",
+      "link": "https://dsih.fr/articles/6488/ia-en-contexte-de-soins-mode-demploi",
+      "source": "DSIH",
+      "pubDate": "2026-12-01T00:00:00.000Z"
     },
     {
       "title": "La Haute Autorité de santé publie ses recommandations sur l'intelligence artificielle",
@@ -451,18 +475,6 @@
       "source": "DSIH",
       "pubDate": "2026-11-03T00:00:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "L’IA ou le paradigme du C-41",
-      "link": "https://dsih.fr/articles/6448/lia-ou-le-paradigme-du-c-41",
-      "source": "DSIH",
-      "pubDate": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "title": "Think Club TITANLINK : les EHPAD construisent avec Axigate Link les usages numériques de demain",
-      "link": "https://dsih.fr/articles/6447/think-club-titanlink-les-ehpad-construisent-avec-axigate-link-les-usages-numeriques-de-demain",
-      "source": "DSIH",
-      "pubDate": "2026-11-02T00:00:00.000Z"
     }
   ]
 }
