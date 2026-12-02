@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-01T10:55:20.835Z",
-  "source": "Irish Independent·RTÉ·Irish Legal News·The Irish Times·Irish Tech News·Business Post·TheJournal.ie·Silicon Republic·Irish Examiner",
+  "updatedAt": "2026-12-02T12:29:06.285Z",
+  "source": "Irish Tech News·Irish Examiner·Irish Independent·RTÉ·Irish Legal News·The Irish Times·Business Post·TheJournal.ie·Silicon Republic",
   "items": [
+    {
+      "title": "Who Can Stop the Machine? Arthur D. Sidney on AI Law and Governance",
+      "link": "https://irishtechnews.ie/who-can-stop-the-machine-arthur-d-sidney/",
+      "source": "Irish Tech News",
+      "pubDate": "2026-12-02T12:00:50.000Z"
+    },
+    {
+      "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
+      "source": "Irish Examiner",
+      "pubDate": "2026-12-01T20:00:00.000Z"
+    },
     {
       "title": "New AI security fears emerge even as current encryption scare ebbs",
       "link": "https://www.independent.ie/world-news/new-ai-security-fears-emerge-even-as-current-encryption-scare-ebbs/a/165353587.html",
@@ -123,15 +135,15 @@
       "pubDate": "2026-11-18T08:00:00.000Z"
     },
     {
-      "title": "Irish art being stolen by AI systems, Oireachtas committee told",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGT0ZiaUc3VXQ3X01HaFpOeDBXVWRuR2ZvQzFwM1M3LTR5V09UTjhvdGNEcU5OWE00dVQxcU9wZ2RBQ1VoeVd1SHdRSWZBWEYyWnRaZ2dTTG85QWRVLVlJVlJTRGJLWUpuMEcxcDduZw?oc=5",
-      "source": "Irish Examiner",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Media regulator to monitor breaches by AI that generates nude images of adults and children",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92R2hBZndRT2JKU2JlT01ZUXlzMVV3cktGbHZtRnFwREJxUHZGRGgzVnBvRXQwZ1QxUlFlb3dVQlN0bzA0Q0ZWQURDejRpX0l6eEJhSjh5SHFKUUYwM08w?oc=5",
       "source": "TheJournal.ie",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Irish art being stolen by AI systems, Oireachtas committee told",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGT0ZiaUc3VXQ3X01HaFpOeDBXVWRuR2ZvQzFwM1M3LTR5V09UTjhvdGNEcU5OWE00dVQxcU9wZ2RBQ1VoeVd1SHdRSWZBWEYyWnRaZ2dTTG85QWRVLVlJVlJTRGJLWUpuMEcxcDduZw?oc=5",
+      "source": "Irish Examiner",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -168,7 +180,7 @@
       "title": "Phil Patterson: AI, the law and the billable elephant",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcFUzYV9SM1ZrbkZjUE5sTDA5cEhqVDRJcFh6X1NxTm9sQzR0SHNGR3JWUlZkT3IxNTNuNWlVRFdnUWpFRlJuY2NnSWtaY3lKOWwzUjdxUzhSb2x2QWlmU1drWHF6X3pFQl9obDNQZU9YWVFFbzJpaWhvSGNtbGVudjQ2NHBvVm55cGpYS0Z4dGI?oc=5",
       "source": "Irish Legal News",
-      "pubDate": "2026-11-12T12:30:14.000Z"
+      "pubDate": "2026-11-12T08:00:00.000Z"
     },
     {
       "title": "‘Good admin isn’t sexy, but saves lives’: Start-up uses AI to cut healthcare administration burden",
