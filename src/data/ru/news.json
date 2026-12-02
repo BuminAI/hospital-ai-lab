@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-01T04:56:43.232Z",
-  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости · Независимая газета · Росздравнадзор",
+  "updatedAt": "2026-12-02T00:13:58.950Z",
+  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости · Независимая газета · Росздравнадзор · РИА Новости · Хабр · Doctor Piter",
   "items": [
+    {
+      "title": "Врачи во Владивостоке спасли мужчину, которому помог ИИ",
+      "link": "https://ria.ru/20261202/vladivostok-2135358464.html",
+      "source": "РИА Новости",
+      "pubDate": "2026-12-02T00:10:55.000Z"
+    },
+    {
+      "title": "[Перевод] Я отдал управление домашней лабораторией ИИ‑агенту — и сам стал его помощником",
+      "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104714",
+      "source": "Хабр",
+      "pubDate": "2026-12-01T18:45:55.000Z"
+    },
+    {
+      "title": "Врач, сканер или нейросеть: кто теперь отвечает за красивую улыбку",
+      "link": "https://doctorpiter.ru/zdorove/vrach-skaner-ili-neiroset-kto-teper-otvechaet-za-krasivuyu-ulybku-id76802726/",
+      "source": "Doctor Piter",
+      "pubDate": "2026-12-01T12:15:07.000Z"
+    },
+    {
+      "title": "Медицинский центр академика Ройтберга внедрил корпоративного ИИ-ассистента BPMSoft",
+      "link": "https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
+      "source": "CNews",
+      "pubDate": "2026-12-01T07:01:00.000Z"
+    },
     {
       "title": "Российская модель ИИ предупредила о болезнях более чем 170 000 пациентов",
       "link": "https://www.vedomosti.ru/technology/articles/2026/12/01/1416784-model-ii-predupredila-o-boleznyah",
       "source": "Ведомости",
       "pubDate": "2026-11-30T21:09:58.000Z"
+    },
+    {
+      "title": "Для заявителей государственной регистрации медицинских изделий и испытательных лабораторий",
+      "link": "http://www.roszdravnadzor.gov.ru/news/50325",
+      "source": "Росздравнадзор",
+      "pubDate": "2026-11-30T21:00:00.000Z"
+    },
+    {
+      "title": "Для субъектов обращения медицинских изделий",
+      "link": "http://www.roszdravnadzor.gov.ru/news/50324",
+      "source": "Росздравнадзор",
+      "pubDate": "2026-11-30T21:00:00.000Z"
     },
     {
       "title": "В Московской области ИИ будет выявлять риски болезни до появления симптомов",
