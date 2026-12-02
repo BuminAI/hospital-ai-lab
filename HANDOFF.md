@@ -1117,3 +1117,10 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 - 고친 것: ko·ja·tw `llms-full.txt` 신설(`src/pages/**/llms-full.txt.ts`), robots.txt에 Applebot·meta-webindexer·meta-externalfetcher·MistralAI-Index·MistralAI-User·DuckAssistBot 명시(각 사 공식 문서 확인), 영어권 판의 중복 제목·설명에 나라 표기, AI 심사실의 긴 설명(ru·id)·RSS 링크, ru 요약 상자가 같은 낱말로 시작하는 본문 소제목에 걸려 빠지던 것(`ru-aeo.ts`).
 - 같은 날 추가: `/fr/ai-judge/` 화면을 프랑스어로 번역(`lang/fr.py`와 ux*.py의 fr 블록, 상단 라벨은 build.py), 요약이 없던 글 5편(ko 1·ru 4)에 요약 추가.
 - Genspark·Higgsfield는 공식 크롤러 안내를 찾지 못해 별도 설정 없음(`*` 허용으로 접근 가능).
+
+## 5-29. 애드센스 '가치가 별로 없는 콘텐츠' 대응 — 외국어 9개 판 색인·광고 제외 (2026-12-02, 오너 선택)
+
+- **상황**: 애드센스 hospital-ai-lab.com 승인 상태 '주의 필요 — 가치가 별로 없는 콘텐츠'(2026-11-30 재검토; ads.txt는 승인됨). 2026-12-02 점검(빌드 산출물 765쪽): 한국어 156쪽·일본어 78·대만어 72는 본문 글자 수 중앙값 1,900~3,300자, 러시아어·인도네시아어·영어(en/in/sg/ae/ie)·필리핀어·프랑스어 9개 판은 쪽당 약 700단어, 영어권 6개 판 사이 60% 이상 겹치는 쪽 쌍 43개, 400자 미만 목록·허브 쪽 약 90장.
+- **조치(오너가 '외국어 9개 판 noindex+광고 제외'를 선택)**: 목록 한 곳 `src/utils/noindex-editions.mjs`의 `NOINDEX_EDITIONS`(ru·id·en·in·sg·ph·ae·ie·fr)를 따라 ① 그 판 모든 HTML에 `noindex, follow`(astro.config.mjs의 `noindex-editions` 통합이 빌드 뒤 HTML을 고친다 — 레이아웃 9개와 따로 만든 정적 페이지(AI 심사실)를 한곳에서 처리), ② 광고 코드 제외(`adsAllowed`가 false → 레이아웃이 `adsbygoogle.js`를 내지 않음), ③ 사이트맵(`sitemapFilter`·`locale-sitemaps.mjs`)과 robots.txt의 사이트맵 목록에서 제외. 페이지·주소·글·hreflang은 그대로다. `audit-site.mjs`는 그 판들의 '핵심 페이지' 대조를 건너뛴다.
+- **되돌리기**: `NOINDEX_EDITIONS`에서 그 판 코드를 지우거나 비운다(한 줄). 사이트맵·광고·noindex가 모두 따라 돌아온다. 색인에서 이미 빠진 쪽은 다시 크롤링될 때까지 시간이 걸린다.
+- **남은 후보(오너가 이번에 고르지 않음)**: 400자 미만 목록·허브 쪽 noindex(모든 판 약 90장), 한국어판 자동 모음 목록(뉴스·지원사업·행사·영상) noindex. 애드센스 재검토를 요청하려면 AdSense › 사이트에서 hospital-ai-lab.com의 '검토 요청'을 누른다(구글은 보통 며칠~2주).

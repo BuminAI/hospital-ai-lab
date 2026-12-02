@@ -20,8 +20,10 @@
 // ⚠️ 새 언어판을 만들면 LOCALES에 추가할 것.
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { NOINDEX_EDITIONS } from './noindex-editions.mjs';
 
-export const SITEMAP_LOCALES = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
+// 색인에서 뺀 언어판(noindex-editions.mjs)은 사이트맵을 내지 않는다(2026-12-02).
+export const SITEMAP_LOCALES = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'].filter((l) => !NOINDEX_EDITIONS.includes(l));
 
 // Astro 라우트가 아닌 정적 페이지(public/<언어>/…). 빌드 목록(pages)에 안 잡혀서 여기서 따로 넣는다.
 const STATIC_PAGES = (locale) => [`/${locale}/ai-judge/`];

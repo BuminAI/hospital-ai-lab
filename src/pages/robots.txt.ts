@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { BASE } from '../utils/site';
+import { NOINDEX_EDITIONS } from '../utils/noindex-editions.mjs';
 
 // robots.txt는 `public/robots.txt` 파일이 아니라 이 라우트가 만든다.
 // (사이트 주소·base 경로를 astro.config의 site 값에서 그대로 가져오려고 이렇게 했다.
@@ -91,7 +92,9 @@ export const GET: APIRoute = ({ site }) => {
   const body =
     `${sections.join('\n\n')}\n\nSitemap: ${sitemapURL.href}\n` +
     // 언어판별 사이트맵(2026-11-14): 검색엔진이 언어판마다 색인 현황을 따로 보게 한다.
+    // 색인에서 뺀 언어판(src/utils/noindex-editions.mjs)의 사이트맵은 적지 않는다(2026-12-02).
     ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr']
+      .filter((l) => !NOINDEX_EDITIONS.includes(l))
       .map((l) => `Sitemap: ${new URL(`/${l}/sitemap-index.xml`, sitemapURL).href}\n`)
       .join('') +
     `\n# 사이트 구성 안내 (llms.txt)\nLLM-Content: ${llmsURL.href}\n`;

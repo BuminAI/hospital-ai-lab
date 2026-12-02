@@ -15,6 +15,7 @@
 //  · 언어 혼입: 언어판 본문에 다른 언어 문자가 섞였는지(복제 문구 사고, 메모리 참고)
 //  · 글: 출처 링크 유무, 과장 표현, 면책 문구
 import { readdir, readFile } from 'node:fs/promises';
+import { NOINDEX_EDITIONS } from '../src/utils/noindex-editions.mjs';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 
@@ -314,8 +315,9 @@ const core = ['/', '/about/', '/blog/', '/news/', '/faq/', '/glossary/', '/check
 const uniformity = {};
 // 한국어판의 영상 페이지는 /youtube/ 이고 다른 언어판은 /videos/ 다 — 이름만 다른 같은 페이지라 빠진 것으로 세지 않는다.
 const equivalent = { ko: { '/videos/': '/youtube/' } };
+// 색인에서 뺀 언어판(src/utils/noindex-editions.mjs)은 사이트맵이 없어 '핵심 페이지' 대조 대상이 아니다(2026-12-02).
 for (const loc of LOCALES)
-  uniformity[loc] = core.filter((c) => !inventory[loc].has(c) && !inventory[loc].has(equivalent[loc]?.[c]));
+  uniformity[loc] = NOINDEX_EDITIONS.includes(loc) ? [] : core.filter((c) => !inventory[loc].has(c) && !inventory[loc].has(equivalent[loc]?.[c]));
 
 // ── 결과 ────────────────────────────────────────────
 const bySev = (s) => issues.filter((i) => i.sev === s);

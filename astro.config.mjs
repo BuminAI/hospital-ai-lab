@@ -3,7 +3,10 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { lastModifiedForPath } from './src/utils/git-lastmod.mjs';
 import { localeSitemaps } from './src/utils/locale-sitemaps.mjs';
+import { NOINDEX_EDITIONS, isNoindexEdition } from './src/utils/noindex-editions.mjs';
 import { copyFile } from 'node:fs/promises';
+import fs from 'node:fs';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -57,7 +60,9 @@ const sitemapFilter = (page) =>
   !page.includes('/ai-apps') &&
   // noindex 쪽은 사이트맵에서도 뺀다(2026-11-26): 회원 전용 강의노트, 자료 수집 전인 비급여 비교.
   !page.endsWith('/notes/') &&
-  !page.endsWith('/portal/npay/');
+  !page.endsWith('/portal/npay/') &&
+  // 색인에서 뺀 언어판은 사이트맵에도 넣지 않는다(2026-12-02, src/utils/noindex-editions.mjs). noindex 페이지를 사이트맵에 두면 구글에 엇갈린 신호가 된다.
+  !isNoindexEdition(page.startsWith('http') ? new URL(page).pathname : page);
 
 
 export default defineConfig({
@@ -141,6 +146,36 @@ export default defineConfig({
       filter: sitemapFilter,
       lastmodFor: lastModifiedForPath,
     }),
+    // 색인에서 뺀 언어판의 모든 HTML에 noindex를 넣고 광고 코드를 걷어 낸다(2026-12-02, 애드센스 '가치가 별로 없는 콘텐츠' 대응; 목록은 src/utils/noindex-editions.mjs).
+    // 레이아웃 9개와 따로 만든 정적 페이지(AI 심사실 등)를 한곳에서 빠짐없이 처리하려고 빌드가 끝난 HTML을 고친다. 멱등이다.
+    {
+      name: 'noindex-editions',
+      hooks: {
+        'astro:build:done': async ({ dir, logger }) => {
+          const root = fileURLToPath(dir);
+          const walk = (d) =>
+            fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []));
+          let n = 0;
+          for (const loc of NOINDEX_EDITIONS) {
+            const d = path.join(root, loc);
+            if (!fs.existsSync(d)) continue;
+            for (const f of walk(d)) {
+              let h = fs.readFileSync(f, 'utf8');
+              const o = h;
+              const robots = /<meta[^>]*name=["']robots["'][^>]*>/i;
+              if (robots.test(h)) h = h.replace(robots, '<meta name="robots" content="noindex, follow">');
+              else h = h.replace(/<head\b([^>]*)>/i, '<head$1><meta name="robots" content="noindex, follow">');
+              h = h.replace(/<script\b[^>]*pagead2\.googlesyndication\.com[^>]*><\/script>/gi, '');
+              if (h !== o) {
+                fs.writeFileSync(f, h);
+                n++;
+              }
+            }
+          }
+          logger.info('noindex 주입: ' + n + '쪽 (' + NOINDEX_EDITIONS.join(', ') + ')');
+        },
+      },
+    },
     // /sitemap.xml 별칭(2026-11-11): 사이트맵 본체는 /sitemap-index.xml이다(robots.txt·서치 콘솔 제출 주소).
     // /sitemap.xml 주소만 확인하는 점검 도구가 '없음'으로 판정하길래, 같은 내용을 한 벌 더 둔다.
     // ⚠️ 위 두 사이트맵 통합보다 **뒤에** 둔다(그래야 복사할 때 sitemap-index.xml이 이미 만들어져 있다).

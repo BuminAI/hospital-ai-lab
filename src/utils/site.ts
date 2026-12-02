@@ -1,3 +1,5 @@
+import { isNoindexEdition } from './noindex-editions.mjs';
+
 /** base 설정(GitHub Pages 하위 경로 등)을 끝 슬래시 없이 정규화한 값. base가 '/'이면 빈 문자열. */
 export const BASE = import.meta.env.BASE_URL.replace(/\/+$/, '');
 
@@ -63,8 +65,9 @@ const NO_AD_PAGES = /\/(news|events|gov-support|subsidies|ai-digest|videos|youtu
 // 회원 전용 안내, 문의·개인정보 쪽 — 에도 광고를 싣지 않는다. 글·가이드·점검표·용어·문답에는 싣는다.
 const NO_AD_HUBS = /\/(blog|series|tips|practice|patients|calendar|updates|notes|contact|privacy)\/?$/;
 const NO_AD_SECTIONS = /^(\/[a-z]{2})?\/(portal|series|blog\/category)(\/|$)/;
+// 색인에서 뺀 언어판(src/utils/noindex-editions.mjs)에도 광고를 싣지 않는다(2026-12-02, 애드센스 '가치가 별로 없는 콘텐츠' 대응).
 export const adsAllowed = (pathname: string) =>
-  !NO_AD_PAGES.test(pathname) && !NO_AD_HUBS.test(pathname) && !NO_AD_SECTIONS.test(pathname);
+  !isNoindexEdition(pathname) && !NO_AD_PAGES.test(pathname) && !NO_AD_HUBS.test(pathname) && !NO_AD_SECTIONS.test(pathname);
 
 export const SITE_TITLE = '병원 AI 연구소';
 export const SITE_TAGLINE = '의료 현장의 문제를 AI로 풉니다.';
