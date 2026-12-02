@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-02T00:26:25.206Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · 20 Minutes · Le Figaro · franceinfo · Hospimedia · Libération · Les Échos · Sud Ouest · Ouest-France · Le Parisien · Egora",
+  "updatedAt": "2026-12-02T22:06:28.943Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · franceinfo · Numerama · ZDNet France · Le Figaro · Hospimedia · Le Parisien · Les Échos · Egora · Ouest-France · Sud Ouest · Libération · 20 Minutes · France 24",
   "items": [
+    {
+      "title": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
+      "link": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-02T16:29:37.000Z"
+    },
+    {
+      "title": "Google annonce une IA qui simule les effets des médicaments sur les cellules humaines",
+      "link": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/google-annonce-une-ia-qui-simule-les-effets-des-medicaments-sur-les-cellules-humaines",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-02T14:48:57.000Z"
+    },
+    {
+      "title": "Au Royaume-Uni, l'intelligence artificielle pourrait permettre d'éviter des milliers d'infarctus",
+      "link": "https://www.franceinfo.fr/sante/au-royaume-uni-l-intelligence-artificielle-pourrait-permettre-d-eviter-des-milliers-d-infarctus_8311062.html#xtor=RSS-3-%5Bsante%5D",
+      "source": "franceinfo",
+      "pubDate": "2026-12-02T13:08:28.000Z"
+    },
+    {
+      "title": "Dépistage des mélanomes par IA : les premiers ratés sont là",
+      "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/depistage-des-melanomes-par-ia-les-premiers-rates-sont-la",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-02T09:29:16.000Z"
+    },
+    {
+      "title": "Google DeepMind dévoile CellGemma, une IA qui prédit la réaction des cellules aux médicaments",
+      "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-02T08:12:16.000Z"
+    },
     {
       "title": "Un agent IA pour « répondre aux questions sur le médicament »",
       "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/un-agent-ia-pour-repondre-aux-questions-sur-le-medicament",
