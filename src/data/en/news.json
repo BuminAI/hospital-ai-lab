@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-01T21:56:26.271Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · MIT Technology Review · The Guardian · BBC News · Federal Register · Healthcare Business Today",
+  "updatedAt": "2026-12-02T17:49:57.252Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · BBC News · The Guardian · Federal Register · Healthcare Business Today",
   "items": [
+    {
+      "title": "3 revenue cycle leaders on the Epic features that most excite them",
+      "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/3-revenue-cycle-leaders-on-the-epic-features-that-most-excite-them/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-02T17:34:30.000Z"
+    },
+    {
+      "title": "AI heart attack predictor approved for NHS use",
+      "link": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "pubDate": "2026-12-02T16:51:03.000Z"
+    },
+    {
+      "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
+      "link": "https://www.statnews.com/2026/12/02/will-penalizing-doctors-fix-healthcare-codemaxxing-problem-ai-prognosis/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-02T15:00:10.000Z"
+    },
+    {
+      "title": "CHAI’s CEO on how state AI sandboxes could fill the evidence gap",
+      "link": "https://www.healthcaredive.com/news/chais-ceo-on-how-state-ai-sandboxes-could-fill-the-evidence-gap/876124/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-02T14:46:49.000Z"
+    },
+    {
+      "title": "3 Healthcare IT Predictions for 2027 That Break the Current AI Script",
+      "link": "https://medcitynews.com/2026/12/3-healthcare-it-predictions-for-2027-that-break-the-current-ai-script/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-02T14:11:00.000Z"
+    },
+    {
+      "title": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-02T09:30:00.000Z"
+    },
+    {
+      "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
+      "link": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "source": "The Guardian",
+      "pubDate": "2026-12-02T06:00:25.000Z"
+    },
+    {
+      "title": "Future-Proofing Healthcare Leadership: The Critical Role of Resilience, Judgment, and Trust in the Age of AI",
+      "link": "https://www.healthcarebusinesstoday.com/healthcare-leadership-ai-resilience-judgment-trust/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-02T00:22:49.000Z"
+    },
+    {
+      "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
+      "link": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-02T00:04:28.000Z"
+    },
+    {
+      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+      "link": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-01T23:08:55.000Z"
+    },
+    {
+      "title": "FDA clears 2 new AI tools for assessing chest CT scans",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-01T22:07:38.000Z"
+    },
     {
       "title": "Why Health IT Investments Stall After Go-Live, and What Leading Systems Do Differently",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/why-health-it-investments-stall-after-go-live-and-what-leading-systems-do-differently/",
@@ -19,6 +85,24 @@
       "link": "https://hitconsultant.net/2026/12/01/rural-hospital-first-ai-project-should-be-simple-niki-panich/",
       "source": "HIT Consultant",
       "pubDate": "2026-12-01T17:58:09.000Z"
+    },
+    {
+      "title": "Elation Health Fall 2026 Primary Care AI Survey: 75% Use AI Daily and See It as Necessary for Practice Sustainability",
+      "link": "https://hitconsultant.net/2026/12/01/elation-health-fall-2026-primary-care-ai-survey-time-kept-clinician-control/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-01T16:10:00.000Z"
+    },
+    {
+      "title": "Carrot Launches ‘Good Answers’ AI Agent for Women’s Health: Evidence-Graded Maternal Guidance Starting with Pregnancy and Postpartum",
+      "link": "https://hitconsultant.net/2026/12/01/carrot-launches-good-answers-ai-agent-pregnancy-postpartum-evidence/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-01T15:30:00.000Z"
+    },
+    {
+      "title": "GE HealthCare and DeepHealth Broaden Relationship with X-Ray AI Expansion and Thyroid Suite Showcase at RSNA 2026",
+      "link": "https://hitconsultant.net/2026/12/01/ge-healthcare-deephealth-expand-collaboration-xray-ai-thyroid-suite-rsna-2026/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-01T14:24:00.000Z"
     },
     {
       "title": "RSNA 2026: Is your radiology information system an intelligent automation apparatus? If not, it should be",
@@ -1153,12 +1237,6 @@
       "link": "https://radiologybusiness.com/sponsored/58176/abbadox/how-imaging-centers-are-using-ai-book-appointments-days-sooner",
       "source": "Radiology Business",
       "pubDate": "2026-11-03T14:00:00.000Z"
-    },
-    {
-      "title": "Hippocratic AI Unveils Polaris 6 Ultra to Deliver Real-Time Bedside Intuition in Autonomous Voice Care",
-      "link": "https://hitconsultant.net/2026/11/02/hippocratic-ai-unveils-polaris-6-ultra-bedside-intuition-healthcare-model/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-02T15:00:00.000Z"
     }
   ]
 }
