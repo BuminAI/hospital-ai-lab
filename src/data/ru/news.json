@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-02T00:13:58.950Z",
-  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости · Независимая газета · Росздравнадзор · РИА Новости · Хабр · Doctor Piter",
+  "updatedAt": "2026-12-02T21:58:14.222Z",
+  "source": "Медвестник · Vademecum · CNews · iXBT · Росздравнадзор · Doctor Piter",
   "items": [
+    {
+      "title": "ИИ Google нашёл препараты, которые помогли уничтожить устойчивые опухолевые клетки. Результат подтвердили в лабораторных экспериментах",
+      "link": "https://www.ixbt.com/news/2026/12/02/ii-google-nasel-preparaty-kotorye-pomogli-unictozit-ustoicivye-opuxolevye-kletki-rezultat-podtverdili-v-laboratornyx-eksperimentax.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-02T18:13:00.000Z"
+    },
+    {
+      "title": "Нейросеть ускорила поиск палладия в реакционных смесях — шаг к более эффективному синтезу лекарств и агрохимикатов",
+      "link": "https://www.cnews.ru/news/line/2026-12-02_nejroset_uskorila_poisk",
+      "source": "CNews",
+      "pubDate": "2026-12-02T10:19:00.000Z"
+    },
+    {
+      "title": "В России создают новую диагностическую систему с ИИ для повышения эффективности ЭКО",
+      "link": "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
+      "source": "CNews",
+      "pubDate": "2026-12-02T09:42:00.000Z"
+    },
     {
       "title": "Врачи во Владивостоке спасли мужчину, которому помог ИИ",
       "link": "https://ria.ru/20261202/vladivostok-2135358464.html",
@@ -531,12 +549,6 @@
       "link": "https://www.vademec.ru/news/2026/11/03/opros-80-rossiyan-uchityvayut-otzyvy-patsientov-pri-vybore-vracha-v-internete/",
       "source": "Vademecum",
       "pubDate": "2026-11-03T09:00:00.000Z"
-    },
-    {
-      "title": "Аналитики: 12,4% студентов-медиков и ординаторов загружали данные реальных пациентов в ИИ-сервисы",
-      "link": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-02T09:00:00.000Z"
     }
   ]
 }
