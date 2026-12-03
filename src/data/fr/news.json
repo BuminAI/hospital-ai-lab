@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-02T22:06:28.943Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · franceinfo · Numerama · ZDNet France · Le Figaro · Hospimedia · Le Parisien · Les Échos · Egora · Ouest-France · Sud Ouest · Libération · 20 Minutes · France 24",
+  "updatedAt": "2026-12-03T21:51:48.436Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · franceinfo · ZDNet France · Le Parisien · Hospimedia · Sud Ouest · Les Échos · Ouest-France · Libération · 20 Minutes · France 24",
   "items": [
+    {
+      "title": "L'IA de Doctolib accusée de vouloir \"supprimer le médecin pour faire du fric\", critique l'Union française pour une médecine libre",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-de-doctolib-accusee-de-vouloir-supprimer-le-medecin-pour-faire-du-fric-critique-l-union-francaise-pour-une-medecine-libre_8313213.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-03T18:13:32.000Z"
+    },
+    {
+      "title": "Julien Goulley, Fivetran : IA agentique : pourquoi les contextes métier priment sur les modèles",
+      "link": "https://www.zdnet.fr/tribune/julien-goulley-fivetran-ia-agentique-pourquoi-les-contextes-metier-priment-sur-les-modeles-508754.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-03T05:12:28.000Z"
+    },
+    {
+      "title": "Assistant IA, \"historique de santé\"… Pourquoi Doctolib demande à nouveau votre consentement sur l'utilisation de vos données de santé",
+      "link": "https://www.franceinfo.fr/sante/assistant-ia-historique-de-sante-pourquoi-doctolib-demande-a-nouveau-votre-consentement-sur-l-utilisation-de-vos-donnees-de-sante_8311086.html#xtor=RSS-3-%5Bsante%5D",
+      "source": "franceinfo",
+      "pubDate": "2026-12-03T04:59:04.000Z"
+    },
     {
       "title": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
       "link": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
@@ -491,19 +509,6 @@
       "link": "https://dsih.fr/articles/6456/la-has-annonce-six-nominations-au-sein-de-ses-directions-services-et-missions-strategiques",
       "source": "DSIH",
       "pubDate": "2026-11-04T00:00:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "Faire du numérique un levier d'amélioration de la qualité des soins à l'hôpital",
-      "link": "https://dsih.fr/articles/6454/faire-du-numerique-un-levier-damelioration-de-la-qualite-des-soins-a-lhopital",
-      "source": "DSIH",
-      "pubDate": "2026-11-03T00:00:00.000Z"
-    },
-    {
-      "title": "Anonymisation imparfaite et entrepôts de données de santé sauvages, l’engrenage",
-      "link": "https://dsih.fr/articles/6455/anonymisation-imparfaite-et-entrepots-de-donnees-de-sante-sauvages-lengrenage",
-      "source": "DSIH",
-      "pubDate": "2026-11-03T00:00:00.000Z",
       "tier": "B"
     }
   ]
