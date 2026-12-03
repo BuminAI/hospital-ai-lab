@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-02T17:49:57.252Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · BBC News · The Guardian · Federal Register · Healthcare Business Today",
+  "updatedAt": "2026-12-03T19:58:02.668Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · BBC News · The Guardian · Healthcare Business Today · Federal Register",
   "items": [
+    {
+      "title": "Supply chain startup raises $7M to deploy AI workforce",
+      "link": "https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-03T19:43:41.000Z"
+    },
+    {
+      "title": "Google deepens clinical AI push with new open model for developers",
+      "link": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-03T18:04:00.000Z"
+    },
+    {
+      "title": "STAT+: Hospital use of generative AI explodes, data show",
+      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-03T16:25:47.000Z"
+    },
+    {
+      "title": "Tampa General Hospital Selects K Health to Launch AI-Enabled Virtual Primary Care Across Florida",
+      "link": "https://hitconsultant.net/2026/12/03/tampa-general-hospital-k-health-ai-enabled-virtual-primary-care-florida/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-03T16:11:00.000Z"
+    },
+    {
+      "title": "Duke Cancer Institute to roll out AI agent to nurse triage line",
+      "link": "https://www.healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-03T15:36:20.000Z"
+    },
+    {
+      "title": "Evidence or Advertisement? How to Tell a Serious Regenerative Medicine Practice From a Marketing Pitch",
+      "link": "https://www.healthcarebusinesstoday.com/regenerative-medicine-evidence-vs-marketing-hype/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-03T12:31:51.000Z"
+    },
+    {
+      "title": "What a Neck Ultrasound Could Add to a AtheroPoint’s Cardiovascular Risk Score?",
+      "link": "https://www.healthcarebusinesstoday.com/what-a-neck-ultrasound-could-add-to-a-atheropoints-cardiovascular-risk-score/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-03T11:52:02.000Z"
+    },
+    {
+      "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t?",
+      "link": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-03T00:31:05.000Z"
+    },
+    {
+      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-02T20:23:44.000Z"
+    },
     {
       "title": "3 revenue cycle leaders on the Epic features that most excite them",
       "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/3-revenue-cycle-leaders-on-the-epic-features-that-most-excite-them/",
@@ -9,10 +63,22 @@
       "pubDate": "2026-12-02T17:34:30.000Z"
     },
     {
+      "title": "ABBYY Study Finds Healthcare Leaders Can’t Agree Who Is Responsible When AI Goes Wrong: Only 23% Completely Trust AI Accuracy",
+      "link": "https://hitconsultant.net/2026/12/02/abbyy-study-healthcare-leaders-responsibility-ai-governance-gap/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-02T17:03:00.000Z"
+    },
+    {
       "title": "AI heart attack predictor approved for NHS use",
       "link": "https://www.bbc.co.uk/news/videos/c9y7rv2r37gyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "pubDate": "2026-12-02T16:51:03.000Z"
+    },
+    {
+      "title": "Ultromics Appoints Shantanu Gaur, M.D., as CEO and Transitions Co-Founder Ross Upton to Chief Scientific Officer to Scale Cardiac AI Across U.S. Health Systems",
+      "link": "https://hitconsultant.net/2026/12/02/ultromics-appoints-shantanu-gaur-ceo-ross-upton-cso/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-02T16:11:00.000Z"
     },
     {
       "title": "STAT+: Health care has an AI codemaxxing problem. Will penalizing doctors fix it?",
@@ -1213,30 +1279,6 @@
       "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600957?af=R&rss=currentIssue",
       "source": "NEJM AI",
       "pubDate": "2026-11-04T06:00:00.000Z"
-    },
-    {
-      "title": "How should the FDA regulate generative AI in medtech? Here are 5 takes",
-      "link": "https://www.healthcaredive.com/news/how-should-the-fda-regulate-generative-ai-in-medtech-here-are-5-takes/873708/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-03T17:09:14.000Z"
-    },
-    {
-      "title": "M&A: LeanTaaS Acquires LookDeep Health to Connect In-Room Vision AI with Hospital Operations",
-      "link": "https://hitconsultant.net/2026/11/03/leantaas-brings-ambient-intelligence-iqueue-acquires-lookdeep-health-virtual-care/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-03T16:59:04.000Z"
-    },
-    {
-      "title": "STAT+: FDA, CMS look to collaborate with states on health AI",
-      "link": "https://www.statnews.com/2026/11/03/fda-cms-collaborate-with-states-on-ai-heath-tech/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-03T14:51:12.000Z"
-    },
-    {
-      "title": "How Imaging Centers Are Using AI to Book Appointments Days Sooner",
-      "link": "https://radiologybusiness.com/sponsored/58176/abbadox/how-imaging-centers-are-using-ai-book-appointments-days-sooner",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-03T14:00:00.000Z"
     }
   ]
 }
