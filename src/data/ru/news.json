@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-02T21:58:14.222Z",
-  "source": "Медвестник · Vademecum · CNews · iXBT · Росздравнадзор · Doctor Piter",
+  "updatedAt": "2026-12-03T21:45:43.360Z",
+  "source": "Медвестник · Vademecum · Хабр · Doctor Piter · Ведомости · Независимая газета · Росздравнадзор",
   "items": [
+    {
+      "title": "ИИ‑стоматолог для Planmeca. Часть 2",
+      "link": "https://habr.com/ru/articles/1115672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115672",
+      "source": "Хабр",
+      "pubDate": "2026-12-03T17:32:46.000Z"
+    },
+    {
+      "title": "В России разработают новые методы диагностики заболеваний нервной системы",
+      "link": "https://vademec.ru/news/2026/12/03/v-rossii-razrabotayut-novye-metody-diagnostiki-zabolevaniy-nervnoy-sistemy/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-03T14:03:00.000Z"
+    },
+    {
+      "title": "Сбер и ЦНИИОИЗ Минздрава России научили руководителей региональных систем здравоохранения создавать ИИ-агентов",
+      "link": "https://www.ng.ru/news/852170.html",
+      "source": "Независимая газета",
+      "pubDate": "2026-12-03T10:45:00.000Z"
+    },
+    {
+      "title": "Сбер представил ИИ-технологию для оценки рисков заболеваний по дыханию",
+      "link": "https://www.ng.ru/news/852169.html",
+      "source": "Независимая газета",
+      "pubDate": "2026-12-03T10:40:00.000Z"
+    },
+    {
+      "title": "Реклама лекарств может влиять на рекомендации ИИ по лечению",
+      "link": "https://medvestnik.ru/content/news/reklama-lekarstv-mojet-vliyat-na-rekomendacii-ii-po-lecheniu.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-03T09:00:00.000Z"
+    },
     {
       "title": "ИИ Google нашёл препараты, которые помогли уничтожить устойчивые опухолевые клетки. Результат подтвердили в лабораторных экспериментах",
       "link": "https://www.ixbt.com/news/2026/12/02/ii-google-nasel-preparaty-kotorye-pomogli-unictozit-ustoicivye-opuxolevye-kletki-rezultat-podtverdili-v-laboratornyx-eksperimentax.html",
@@ -543,12 +573,6 @@
       "link": "https://www.vademec.ru/news/2026/11/05/uchenye-tochnost-i-ekonomiya-vremeni-ne-garantiruyut-bezopasnogo-vnedreniya-generativnogo-ii-v-klini/",
       "source": "Vademecum",
       "pubDate": "2026-11-05T09:00:00.000Z"
-    },
-    {
-      "title": "Опрос: 80% россиян учитывают отзывы пациентов при выборе врача в интернете",
-      "link": "https://www.vademec.ru/news/2026/11/03/opros-80-rossiyan-uchityvayut-otzyvy-patsientov-pri-vybore-vracha-v-internete/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-03T09:00:00.000Z"
     }
   ]
 }
