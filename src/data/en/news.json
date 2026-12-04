@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-03T19:58:02.668Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · BBC News · The Guardian · Healthcare Business Today · Federal Register",
+  "updatedAt": "2026-12-04T10:25:19.057Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · BBC News · Healthcare Business Today · Federal Register",
   "items": [
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "title": "AI-assisted drafting boosts radiologists’ thyroid report completeness by 50%, RadNet claims",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-assisted-drafting-boosts-radiologists-thyroid-report-completeness-50-radnet-claims",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-04T09:14:58.000Z"
+    },
     {
       "title": "Supply chain startup raises $7M to deploy AI workforce",
       "link": "https://www.beckershospitalreview.com/supply-chain/supply-chain-startup-raises-7m-to-deploy-ai-workforce/",
@@ -1267,18 +1279,6 @@
       "link": "https://www.statnews.com/2026/11/04/the-biotech-startups-skipping-ai-for-drug-discovery-ai-prognosis/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-04T13:01:33.000Z"
-    },
-    {
-      "title": "Vibe Coding versus Clinical Reality",
-      "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600342?af=R&rss=currentIssue",
-      "source": "NEJM AI",
-      "pubDate": "2026-11-04T06:00:00.000Z"
-    },
-    {
-      "title": "Physical Limits to AI Substitution across Physician Specialties — Implications for the Physician Workforce",
-      "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600957?af=R&rss=currentIssue",
-      "source": "NEJM AI",
-      "pubDate": "2026-11-04T06:00:00.000Z"
     }
   ]
 }
