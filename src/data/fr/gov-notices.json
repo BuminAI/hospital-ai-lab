@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-11-27T11:15:38.623Z",
+  "updatedAt": "2026-12-04T03:29:40.930Z",
   "items": [
+    {
+      "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+      "link": "https://www.cnil.fr/fr/air2026",
+      "pubDate": "2026-12-03",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
     {
       "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
       "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
