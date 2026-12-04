@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-04T10:25:19.057Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · BBC News · Healthcare Business Today · Federal Register",
+  "updatedAt": "2026-12-04T19:26:13.795Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · BBC News · Healthcare Business Today · Federal Register",
   "items": [
+    {
+      "title": "OpenEvidence rolls out free EHR integration for US hospitals",
+      "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-04T16:26:35.000Z"
+    },
+    {
+      "title": "Humana, Ochsner partner on AI prior authorization pilot",
+      "link": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-04T13:35:57.000Z"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-04T13:10:00.000Z"
+    },
+    {
+      "title": "Unlocking Patient Insights With Predictive AI",
+      "link": "https://medcitynews.com/2026/12/unlocking-patient-insights-with-predictive-ai/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-04T12:50:00.000Z"
+    },
     {
       "title": "Here’s how AI is hijacking the drug industry from the inside",
       "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
@@ -1267,18 +1291,6 @@
       "link": "https://radiologybusiness.com/topics/healthcare-management/legal-news/state-sues-radiologist-claiming-he-ran-ponzi-ai-scheme-bilk-5m-physicians-and-family",
       "source": "Radiology Business",
       "pubDate": "2026-11-05T04:38:22.000Z"
-    },
-    {
-      "title": "Patients want a human in the loop for AI healthcare tools",
-      "link": "https://www.healthcaredive.com/news/patients-want-human-in-loop-ai-healthcare-tools/873704/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-04T14:24:08.000Z"
-    },
-    {
-      "title": "STAT+: The biotech startups skipping AI for drug discovery",
-      "link": "https://www.statnews.com/2026/11/04/the-biotech-startups-skipping-ai-for-drug-discovery-ai-prognosis/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-04T13:01:33.000Z"
     }
   ]
 }
