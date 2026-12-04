@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-02T21:46:07.326Z",
-  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · iThome · 遠見雜誌 · 經濟日報 · 自由時報 · ETtoday · 醫療新聞網",
+  "updatedAt": "2026-12-04T01:16:14.364Z",
+  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · 經濟日報 · iThome · Heho健康 · 中央廣播電臺 · 新頭殼",
   "items": [
+    {
+      "title": "新光醫院攜手日本中部國際醫療中心 深化智慧醫療及人才培訓",
+      "link": "https://money.udn.com/money/story/5612/9919377",
+      "source": "經濟日報",
+      "pubDate": "2026-12-04T00:01:51.000Z"
+    },
+    {
+      "title": "中科六家創新醫材廠商亮相醫療科技展 展現智慧醫療新能量",
+      "link": "https://money.udn.com/money/story/5612/9918912",
+      "source": "經濟日報",
+      "pubDate": "2026-12-03T13:50:15.000Z"
+    },
+    {
+      "title": "[財經] 鴻海布局自主醫療AI 聚焦人機協作等四大領域",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1055381",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-03T09:04:51.000Z"
+    },
+    {
+      "title": "（影）黃仁勳GTC DC驚喜現身 最新談話曝光",
+      "link": "https://newtalk.tw/news/view/2026-12-03/1075280",
+      "source": "新頭殼",
+      "pubDate": "2026-12-03T08:22:09.000Z"
+    },
+    {
+      "title": "第 10 屆台灣醫療科技展 / 花蓮慈濟「精準．全人．中西智慧醫療」一次看",
+      "link": "https://heho.com.tw/archives/389967",
+      "source": "Heho健康",
+      "pubDate": "2026-12-03T08:12:15.000Z"
+    },
+    {
+      "title": "第 10 屆台灣醫療科技展 / 生策會發布《台灣醫療科技走向世界：未來 10 年產業策略白皮書》",
+      "link": "https://heho.com.tw/archives/389950",
+      "source": "Heho健康",
+      "pubDate": "2026-12-03T07:09:30.000Z"
+    },
+    {
+      "title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+      "link": "https://www.ithome.com.tw/news/181002",
+      "source": "iThome",
+      "pubDate": "2026-12-03T06:12:46.000Z"
+    },
+    {
+      "title": "[國際] AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1055312",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-03T04:59:00.000Z"
+    },
+    {
+      "title": "AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒",
+      "link": "https://www.cna.com.tw/news/ait/202612030118.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-03T04:42:25.000Z"
+    },
+    {
+      "title": "台灣醫療科技展登場 醫院齊秀智慧黑科技",
+      "link": "https://www.cna.com.tw/news/ahel/202612030295.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "竹科10廠商前進醫療科技展 威盛攜手馬偕推智慧護理站",
+      "link": "https://www.cna.com.tw/news/afe/202612030190.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "醫療科技展登場 副總統盼跨域結合打造護體神山",
+      "link": "https://www.cna.com.tw/news/afe/202612030064.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "南亞醫療科技展秀4大核心產品 力拓醫材市場",
+      "link": "https://www.cna.com.tw/news/afe/202612030095.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "「國家衛福戰隊」亮相醫療科技展—串聯智慧醫療與藥物韌性防線",
+      "link": "https://www.mohw.gov.tw/cp-16-88677-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-03T04:00:00.000Z"
+    },
     {
       "title": "美國現場／企業不敢放手讓AI Agent上場，AWS執行長點名三道關卡",
       "link": "https://www.gvm.com.tw/article/135062",
@@ -387,6 +471,12 @@
       "pubDate": "2022-12-03T04:00:00.000Z"
     },
     {
+      "title": "英特爾擴大參與醫療科技展 展示生態系智慧方案",
+      "link": "https://www.cna.com.tw/news/afe/202212010149.aspx",
+      "source": "中央社",
+      "pubDate": "2022-12-01T04:00:00.000Z"
+    },
+    {
       "title": "台灣醫療科技展登場 打造全球數位醫療轉型生態圈",
       "link": "https://www.cna.com.tw/news/afe/202212010071.aspx",
       "source": "中央社",
@@ -395,12 +485,6 @@
     {
       "title": "台灣醫療科技展 北醫大一張電腦斷層預測4疾病",
       "link": "https://www.cna.com.tw/news/ahel/202212010158.aspx",
-      "source": "中央社",
-      "pubDate": "2022-12-01T04:00:00.000Z"
-    },
-    {
-      "title": "英特爾擴大參與醫療科技展 展示生態系智慧方案",
-      "link": "https://www.cna.com.tw/news/afe/202212010149.aspx",
       "source": "中央社",
       "pubDate": "2022-12-01T04:00:00.000Z"
     },
