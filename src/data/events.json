@@ -1,6 +1,92 @@
 {
-  "updatedAt": "2026-12-02T21:57:48.868Z",
+  "updatedAt": "2026-12-04T01:24:57.063Z",
   "items": [
+    {
+      "title": "제약 혁신 3개월 논의 '끝'… 연말 정부가 내놓을 해법은?",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81348",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-04T06:09:00.000Z"
+    },
+    {
+      "title": "AXMOS, 이김컨설팅과 싱가포르서 한국 기업 경영진 대상 'AX CEO Summit' 개최",
+      "link": "https://zdnet.co.kr/view/?no=20261204091005",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-04T00:10:05.000Z"
+    },
+    {
+      "title": "가온아이, 공공 전자문서 통합관리 공로로 KISA 원장상 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261203175149",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-03T23:30:01.000Z"
+    },
+    {
+      "title": "\"최신 AI 모델도 10분 만에 뚫렸다\"…로봇·자율주행 '현실 해킹' 경고",
+      "link": "https://www.newsis.com/view/NISX20261203_0003895054",
+      "source": "뉴시스",
+      "pubDate": "2026-12-03T21:00:00.000Z"
+    },
+    {
+      "title": "복지부, 제약산업 혁신 민ㆍ관협의체에서 AI 신약개발ㆍ제조 혁신 방안 논의 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259696",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-03T19:57:17.000Z"
+    },
+    {
+      "title": "AI 신약개발·제조 혁신 속도 낸다…정부, 전주기 지원 검토",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81345",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "title": "광주 GPU 지원받은 고려대, 맥파 분석 AI 개발…비교 평가 18개 중 12개 최고점",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218046",
+      "source": "AI타임스",
+      "pubDate": "2026-12-03T11:58:40.000Z"
+    },
+    {
+      "title": "상온 보관 백신·우주 신약개발·AI 응급이송…한국형 ARPA-H 중간 성과 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243221",
+      "source": "라포르시안",
+      "pubDate": "2026-12-03T11:50:00.000Z",
+      "popular": true,
+      "rank": 3
+    },
+    {
+      "title": "ASCO, 2027년 아시아 종양학 학술대회 초록 모집 시작",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550597",
+      "source": "약사공론",
+      "pubDate": "2026-12-03T11:24:14.000Z"
+    },
+    {
+      "title": "쓰리빌리언, 뉴립스서 신약 표적 탐색 AI 에이전트 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243212",
+      "source": "라포르시안",
+      "pubDate": "2026-12-03T11:20:00.000Z"
+    },
+    {
+      "title": "메디인테크 “AI 로봇 내시경 아시아 시장 접점 확대”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243204",
+      "source": "라포르시안",
+      "pubDate": "2026-12-03T10:20:00.000Z"
+    },
+    {
+      "title": "휴이노, 인접 심박 활용 부정맥 AI 보정 기술 유효성 입증",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416067",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-03T09:30:50.000Z"
+    },
+    {
+      "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492782&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-03T05:05:00.000Z"
+    },
+    {
+      "title": "복지부, 제약산업 민관협의체 개최…AI 신약 개발 논의",
+      "link": "https://www.newsis.com/view/NISX20261203_0003893791",
+      "source": "뉴시스",
+      "pubDate": "2026-12-03T05:00:00.000Z"
+    },
     {
       "title": "AI 심사부터 가치 중심 평가까지…심평원 혁신의 밑그림",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423216",
@@ -18,6 +104,12 @@
       "link": "https://zdnet.co.kr/view/?no=20261203001003",
       "source": "ZDNet Korea",
       "pubDate": "2026-12-02T15:10:03.000Z"
+    },
+    {
+      "title": "「제21회 병원 의료정보화 발전 포럼」 재교육 실시 안내",
+      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47838",
+      "source": "대한병원협회",
+      "pubDate": "2026-12-02T15:00:00.000Z"
     },
     {
       "title": "의료 AI 확산에 진료 책임·보상체계 재정립 과제 부상",
@@ -1796,19 +1888,7 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492455&act=view",
       "source": "보건복지부",
       "pubDate": "2026-11-05T06:05:00.000Z"
-    },
-    {
-      "title": "NMC, 공공보건의료사업 담당자 AI 활용 교육 마쳐",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252178",
-      "source": "병원신문",
-      "pubDate": "2026-11-03T13:34:00.000Z"
-    },
-    {
-      "title": "GE헬스케어, 조영제·영상진단 심포지엄 ‘STANDARD 2026’ 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252164",
-      "source": "병원신문",
-      "pubDate": "2026-11-03T11:04:00.000Z"
     }
   ],
-  "source": "히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 보건복지부 · 청년의사"
+  "source": "히트뉴스 · 라포르시안 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 보건복지부"
 }
