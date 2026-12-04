@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-03T21:51:48.436Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · franceinfo · ZDNet France · Le Parisien · Hospimedia · Sud Ouest · Les Échos · Ouest-France · Libération · 20 Minutes · France 24",
+  "updatedAt": "2026-12-04T11:18:34.491Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · ZDNet France · franceinfo · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · Le Parisien",
   "items": [
+    {
+      "title": "IA en santé : la HAS et la Cnil publient un guide de bonnes pratiques, ce que vous devez savoir",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU09DZDNoMkRaWlhaazVIUjZLbFdEZEZTR0ZjR0pCWnEtYkJDRkxjMWIxMGFrbWFHSHJONnA0UlJDenlIWXFfNU00aGxHVXg5eHhZeE9UTnpUWHl1WjJUdGFtenJPQjczOE8zNDRneWhBdU5BcUxVTnZWTUc3emlFc0d0Vk8xLUJMYmlCX1hqOEhfZzRhUDEwWVFwb0pQNmwwOExwWnV3LTBseUI1dmU3cVY2ajRtcU0t?oc=5",
+      "source": "Egora",
+      "pubDate": "2026-12-04T09:29:47.000Z"
+    },
+    {
+      "title": "Recours à l’IA : déclarer ses usages à qui et comment ?",
+      "link": "http://www.lequotidiendumedecin.fr/opinions/recours-lia-declarer-ses-usages-qui-et-comment",
+      "source": "Le Quotidien du Médecin",
+      "pubDate": "2026-12-04T03:00:00.000Z"
+    },
     {
       "title": "L'IA de Doctolib accusée de vouloir \"supprimer le médecin pour faire du fric\", critique l'Union française pour une médecine libre",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-de-doctolib-accusee-de-vouloir-supprimer-le-medecin-pour-faire-du-fric-critique-l-union-francaise-pour-une-medecine-libre_8313213.html#xtor=RSS-3-[lestitres]",
@@ -502,13 +514,6 @@
       "link": "http://www.lequotidiendupharmacien.fr/gestion-de-lofficine/piratage-de-donnees-bientot-un-tsunami-en-pharmacie",
       "source": "Le Quotidien du Pharmacien",
       "pubDate": "2026-11-04T13:39:33.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "La HAS annonce six nominations au sein de ses directions, services et missions stratégiques",
-      "link": "https://dsih.fr/articles/6456/la-has-annonce-six-nominations-au-sein-de-ses-directions-services-et-missions-strategiques",
-      "source": "DSIH",
-      "pubDate": "2026-11-04T00:00:00.000Z",
       "tier": "B"
     }
   ]
