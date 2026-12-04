@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-03T21:45:43.360Z",
-  "source": "Медвестник · Vademecum · Хабр · Doctor Piter · Ведомости · Независимая газета · Росздравнадзор",
+  "updatedAt": "2026-12-04T11:14:15.190Z",
+  "source": "Медвестник · Vademecum · РИА Новости · ТАСС · Doctor Piter · Ведомости · Независимая газета · Московский комсомолец · Росздравнадзор",
   "items": [
+    {
+      "title": "В Минздраве Крыма рассказали, как искусственный интеллект меняет работу медиков",
+      "link": "https://crimea.mk.ru/social/2026/12/04/v-minzdrave-kryma-rasskazali-kak-iskusstvennyy-intellekt-menyaet-rabotu-medikov.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-04T10:41:44.000Z"
+    },
+    {
+      "title": "Мурашко ожидает появления прорывных решений в медицине благодаря ИИ",
+      "link": "https://tass.ru/obschestvo/28384199",
+      "source": "ТАСС",
+      "pubDate": "2026-12-04T10:21:20.000Z"
+    },
+    {
+      "title": "Мурашко заявил о повышении качества медицинской диагностики благодаря ИИ",
+      "link": "https://ria.ru/20261204/murashko-2136109859.html",
+      "source": "РИА Новости",
+      "pubDate": "2026-12-04T10:18:58.000Z"
+    },
+    {
+      "title": "Мурашко: ИИ позволяет повысить качество медицинской диагностики на 20% и более",
+      "link": "https://tass.ru/obschestvo/28384251",
+      "source": "ТАСС",
+      "pubDate": "2026-12-04T10:14:03.000Z"
+    },
+    {
+      "title": "«Слепые зоны» в нагрузке на врачей научились определять с помощью тепловых карт и ИИ",
+      "link": "https://medvestnik.ru/content/news/slepye-zony-v-nagruzke-na-vrachei-nauchilis-opredelyat-s-pomoshu-teplovyh-kart-i-ii.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-04T09:00:00.000Z"
+    },
     {
       "title": "ИИ‑стоматолог для Planmeca. Часть 2",
       "link": "https://habr.com/ru/articles/1115672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115672",
