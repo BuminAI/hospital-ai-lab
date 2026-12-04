@@ -1,11 +1,91 @@
 {
-  "updatedAt": "2026-12-04T01:24:57.063Z",
+  "updatedAt": "2026-12-04T13:57:06.159Z",
   "items": [
+    {
+      "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550755",
+      "source": "약사공론",
+      "pubDate": "2026-12-04T20:40:42.000Z"
+    },
+    {
+      "title": "보건의료 빅데이터, AI 혁신 넘어 국민 체감 성과로",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99359",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-04T17:02:33.000Z"
+    },
+    {
+      "title": "고려대의료원, 'AI·데이터 기반 차세대 의료' 특별 세미나 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423407",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-04T16:37:15.000Z"
+    },
+    {
+      "title": "심평원, 의료 빅데이터 'AX 전환' 모색…의료AI·산업화 활용 확대",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541253",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-04T16:00:44.000Z"
+    },
+    {
+      "title": "간호사·행정직원이 AI로 업무용 앱 21개 개발…한양대병원 '현장 혁신'",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541246",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-04T13:01:50.000Z"
+    },
+    {
+      "title": "AI로 신약개발 비용 줄이면 약값도 내려갈까…제약산업에 던진 질문",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423386",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-04T12:17:01.000Z"
+    },
+    {
+      "title": "고대의료원, ‘AI·데이터 기반 차세대 의료’ 특별 세미나 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018108",
+      "source": "의학신문",
+      "pubDate": "2026-12-04T11:37:17.000Z"
+    },
+    {
+      "title": "한양대병원, 간호사·행정직원 등 바이브 코딩으로 업무용 앱 21개 개발...업무에 적용",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243274",
+      "source": "라포르시안",
+      "pubDate": "2026-12-04T11:06:00.000Z"
+    },
+    {
+      "title": "라이트재단-게이츠재단, 국내 바이오 8개사와 협력 논의",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423368",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-04T10:53:17.000Z"
+    },
+    {
+      "title": "한양대병원, 'AI 전문가 부트캠프 성과 발표회' 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416129",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-04T10:48:16.000Z"
+    },
     {
       "title": "제약 혁신 3개월 논의 '끝'… 연말 정부가 내놓을 해법은?",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81348",
       "source": "히트뉴스",
-      "pubDate": "2026-12-04T06:09:00.000Z"
+      "pubDate": "2026-12-04T06:09:00.000Z",
+      "popular": true,
+      "rank": 7
+    },
+    {
+      "title": "정부, AI 비서 '피클 논란' 계기 AI 에이전트 실태 점검",
+      "link": "https://www.newsis.com/view/NISX20261204_0003895619",
+      "source": "뉴시스",
+      "pubDate": "2026-12-04T05:00:00.000Z"
+    },
+    {
+      "title": "한중일 보건장관회의…AI 시대 보건의료 협력 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261204070000530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-04T01:56:54.000Z"
+    },
+    {
+      "title": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492789&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-04T01:32:00.000Z"
     },
     {
       "title": "AXMOS, 이김컨설팅과 싱가포르서 한국 기업 경영진 대상 'AX CEO Summit' 개최",
@@ -1834,61 +1914,7 @@
       "pubDate": "2026-11-12T20:50:00.000Z",
       "popular": true,
       "rank": 1
-    },
-    {
-      "title": "의료 정보보호 강화 위한 민관 협력기반 마련, 의료기관 보안 현황 점검 및 개선방안 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492526&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-12T07:07:00.000Z"
-    },
-    {
-      "title": "[한양대병원] AI 활용 자살예방 심포지엄 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252608",
-      "source": "병원신문",
-      "pubDate": "2026-11-11T15:06:00.000Z"
-    },
-    {
-      "title": "정부·정보통신서비스 제공자·전문가 등 모여 온라인 유통 자살유발정보 차단 방안 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492512&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-11T05:05:00.000Z"
-    },
-    {
-      "title": "‘공공의료 AI 고속도로’ 첫 개통",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252560",
-      "source": "병원신문",
-      "pubDate": "2026-11-11T05:00:00.000Z"
-    },
-    {
-      "title": "영월의료원, 의료 AI로 필수의료 공백 해소",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252549",
-      "source": "병원신문",
-      "pubDate": "2026-11-11T02:13:54.000Z"
-    },
-    {
-      "title": "영월의료원, 의료 AI로 진료 부담 덜고 '분만·소아' 등 필수의료 공백 해소",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492509&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-11T01:26:00.000Z"
-    },
-    {
-      "title": "알고케어, ‘CES 2027 혁신상’ 2개 부문 수상",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252546",
-      "source": "병원신문",
-      "pubDate": "2026-11-11T00:23:16.000Z"
-    },
-    {
-      "title": "[한국보건복지인재원] 「2026년 의료AI 강사워크숍(3차)」 참가자 모집 안내 (선착순)",
-      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47741",
-      "source": "대한병원협회",
-      "pubDate": "2026-11-10T15:00:00.000Z"
-    },
-    {
-      "title": "국제 공동연구 추진 및 연구자 교류 확대 등 한·중 전통의학 글로벌 협력 강화",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492455&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-05T06:05:00.000Z"
     }
   ],
-  "source": "히트뉴스 · 라포르시안 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 보건복지부"
+  "source": "히트뉴스 · 라포르시안 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 보건복지부 · 의학신문 · e-의료정보 · 메디팜스투데이 · 메디파나뉴스 · 연합뉴스"
 }
