@@ -1,9 +1,63 @@
 {
-  "updatedAt": "2026-12-04T11:02:53.612Z",
+  "updatedAt": "2026-12-04T21:59:42.354Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
     {
-      "title": "Тетрадь для агента: как я перестал объяснять ИИ одну задачу дважды",
+      "title": "Как ИИ‑агенты хоронят приватность",
+      "link": "https://habr.com/ru/companies/bothub/articles/1116060/?utm_campaign=1116060&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-04T16:35:20.000Z"
+    },
+    {
+      "title": "Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ",
+      "link": "https://habr.com/ru/companies/speshu_ai/articles/1116074/?utm_campaign=1116074&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-04T15:44:06.000Z"
+    },
+    {
+      "title": "Китай наступает на пятки США в гонке ИИ — открытые модели отстают от лучших проприетарных всего на полгода",
+      "link": "https://3dnews.ru/1152207/kitay-nastupaet-na-pyatki-ssha-v-gonke-ii-otkritie-modeli-otstayut-ot-luchshih-proprietarnihvsego-na-polgoda",
+      "source": "3DNews",
+      "pubDate": "2026-12-04T15:36:00.000Z"
+    },
+    {
+      "title": "Китайские ИИ-модели выявили десятки дыр в экспериментальных системах шифрования",
+      "link": "https://3dnews.ru/1152202/kitayskie-iimodeli-viyavili-desyatki-dir-v-eksperimentalnih-sistemah-shifrovaniya",
+      "source": "3DNews",
+      "pubDate": "2026-12-04T14:23:00.000Z"
+    },
+    {
+      "title": "На платформе «Содружество» в 2027 г. появятся новые функции на базе нейросетей",
+      "link": "https://www.cnews.ru/news/line/2026-12-04_na_platforme_sodruzhestvo",
+      "source": "CNews",
+      "pubDate": "2026-12-04T14:03:00.000Z"
+    },
+    {
+      "title": "DoorDash сообщила об утечке данных в результате кибератаки с применением ИИ",
+      "link": "https://habr.com/ru/articles/1115950/?utm_campaign=1115950&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-04T12:47:17.000Z"
+    },
+    {
+      "title": "[Перевод] Недоверенный код с настоящими ключами: как OpenShell изолирует ИИ-агентов в Kubernetes",
+      "link": "https://habr.com/ru/companies/vktech/articles/1115874/?utm_campaign=1115874&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-04T11:59:09.000Z"
+    },
+    {
+      "title": "ИИ-агенты позволили «Яндексу» вдвое ускорить проверку сервисов на безопасность",
+      "link": "https://www.cnews.ru/news/line/2026-12-04_ii-agenty_pozvolili_yandeksu",
+      "source": "CNews",
+      "pubDate": "2026-12-04T11:56:00.000Z"
+    },
+    {
+      "title": "Что сейчас происходит в сфере регулирования ИИ в России",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1115894/?utm_campaign=1115894&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-04T11:32:45.000Z"
+    },
+    {
+      "title": "Картотека для агента: как я перестал объяснять ИИ одну задачу дважды",
       "link": "https://habr.com/ru/articles/1115888/?utm_campaign=1115888&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-04T11:01:25.000Z"
@@ -1747,60 +1801,6 @@
       "link": "https://habr.com/ru/companies/selectel/articles/1110360/?utm_campaign=1110360&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-20T13:00:24.000Z"
-    },
-    {
-      "title": "Нижегородский бизнес сможет быстрее фиксировать договоренности с помощью ИИ-диктофона в «МТС Optimus»",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_nizhegorodskij_biznes_smozhet",
-      "source": "CNews",
-      "pubDate": "2026-11-20T12:09:00.000Z"
-    },
-    {
-      "title": "Просьба на пять минут, а у разработки очередь. Как поддержка доработала систему под себя с помощью ИИ-агентов",
-      "link": "https://habr.com/ru/companies/simpleone/articles/1110350/?utm_campaign=1110350&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-20T11:48:38.000Z"
-    },
-    {
-      "title": "Google занялась созданием фейкового интернета для ИИ‑агентов",
-      "link": "https://habr.com/ru/articles/1110344/?utm_campaign=1110344&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-20T11:47:18.000Z"
-    },
-    {
-      "title": "Apple опубликовала вакансию старшего руководителя инженерной команды для создания ИИ‑агента",
-      "link": "https://habr.com/ru/articles/1110310/?utm_campaign=1110310&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-20T11:07:15.000Z"
-    },
-    {
-      "title": "РТУ МИРЭА запускает курс по облачным технологиям для медицинских ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_rtu_mirea_zapuskaet_kurs",
-      "source": "CNews",
-      "pubDate": "2026-11-20T10:51:00.000Z"
-    },
-    {
-      "title": "«Плато Девелопмент» на 30% сократила цикл согласования проектной документации с помощью ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_plato_development_na_30",
-      "source": "CNews",
-      "pubDate": "2026-11-20T10:33:00.000Z"
-    },
-    {
-      "title": "Банк «Русский Стандарт»: 2026 год показывает резкий всплеск интереса россиян к сервисам ИИ и их участию в финансовом планировании",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_bank_russkij_standart",
-      "source": "CNews",
-      "pubDate": "2026-11-20T10:28:00.000Z"
-    },
-    {
-      "title": "SL Soft fabricaONE.AI представила новую версию платформы Robovoice",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_sl_soft_fabricaoneai_predstavila",
-      "source": "CNews",
-      "pubDate": "2026-11-20T09:49:00.000Z"
-    },
-    {
-      "title": "Дашборд команды из Jira за час вместо месяца: как ИИ-агент собирает пульс спринта",
-      "link": "https://habr.com/ru/articles/1110260/?utm_campaign=1110260&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-20T09:35:15.000Z"
     }
   ]
 }
