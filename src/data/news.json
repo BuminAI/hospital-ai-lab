@@ -1,12 +1,32 @@
 {
-  "updatedAt": "2026-12-04T08:36:13.244Z",
+  "updatedAt": "2026-12-04T17:57:01.431Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "가천대 길병원, 서해 최북단 백령도서 ‘AI 만성질환 원격협진’ 실증 본격화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018162",
+      "source": "의학신문",
+      "pubDate": "2026-12-04T22:08:03.000Z"
+    },
+    {
+      "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550755",
+      "source": "약사공론",
+      "pubDate": "2026-12-04T20:40:42.000Z"
+    },
+    {
+      "title": "분당서울대병원 공성혜 교수팀, 흉부 X선 기반 골다공증 골절 위험 예측 AI 개발 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259717",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-04T17:52:08.000Z"
+    },
     {
       "title": "[12월 4일 병원·의료소식] 서울아산병원·순천향대서울병원·서울시립 서남병원·고려대의료원·가천대 길병원·한림대의료원",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99361",
       "source": "e-의료정보",
-      "pubDate": "2026-12-04T17:26:55.000Z"
+      "pubDate": "2026-12-04T17:26:55.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "가천대 길병원, 도서지역 AI 만성질환 협진 모델 구축",
@@ -45,10 +65,22 @@
       "pubDate": "2026-12-04T16:30:27.000Z"
     },
     {
+      "title": "GC녹십자의료재단 전유라 부원장, 보건복지부 장관 표창",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018150",
+      "source": "의학신문",
+      "pubDate": "2026-12-04T16:06:34.000Z"
+    },
+    {
       "title": "심평원, 의료 빅데이터 'AX 전환' 모색…의료AI·산업화 활용 확대",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541253",
       "source": "메디팜스투데이",
       "pubDate": "2026-12-04T16:00:44.000Z"
+    },
+    {
+      "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아",
+      "link": "https://zdnet.co.kr/view/?no=20261204231003",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-04T14:10:03.000Z"
     },
     {
       "title": "보령, 美 케이론 AI 플랫폼 도입···탁소텔 우선 적용",
@@ -168,13 +200,17 @@
       "title": "보령, AI 기반 업무체계 전환 본격화",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99348",
       "source": "e-의료정보",
-      "pubDate": "2026-12-04T09:54:16.000Z"
+      "pubDate": "2026-12-04T09:54:16.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "다나아데이터, AI 건강관리 서비스 확대",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99346",
       "source": "e-의료정보",
-      "pubDate": "2026-12-04T09:51:40.000Z"
+      "pubDate": "2026-12-04T09:51:40.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "보령, 美 AI 기업 ‘케이론’ 플랫폼 전사 도입",
@@ -6383,36 +6419,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242482",
       "source": "라포르시안",
       "pubDate": "2026-11-16T13:29:20.000Z"
-    },
-    {
-      "title": "부산부민병원, 의료현장 개선활동 성과 공유...QI 경진대회",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016506",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T13:04:30.000Z"
-    },
-    {
-      "title": "루닛, 적자 절반 줄였다…항암 AI 글로벌 협력 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421896",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-16T11:33:38.000Z"
-    },
-    {
-      "title": "건양대병원, ‘미개방 의료데이터 활용 경진대회’ 성료",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016501",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T11:20:54.000Z"
-    },
-    {
-      "title": "충남약사회, 미이수 회원 연수교육 성료…560여 명 참석",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549035",
-      "source": "약사공론",
-      "pubDate": "2026-11-16T11:16:28.000Z"
-    },
-    {
-      "title": "씨어스, UAE VPS와 ‘스마트 병동·심장 진단센터’ 구축 추진",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242466",
-      "source": "라포르시안",
-      "pubDate": "2026-11-16T10:51:56.000Z"
     }
   ]
 }
