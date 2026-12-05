@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-04T21:59:42.354Z",
+  "updatedAt": "2026-12-05T15:35:06.542Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Ассистент, а не агент: как спроектировать предсказуемую LLM-систему",
+      "link": "https://habr.com/ru/articles/1116310/?utm_campaign=1116310&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T13:15:56.000Z"
+    },
+    {
+      "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
+      "link": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T13:02:57.000Z"
+    },
+    {
+      "title": "Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты",
+      "link": "https://3dnews.ru/1152234/kitayskie-hakeri-mogut-pohitit-noveyshie-iimodeli-anthropic-i-openai-uvereni-eksperti",
+      "source": "3DNews",
+      "pubDate": "2026-12-05T10:59:00.000Z"
+    },
+    {
+      "title": "Знаменитый закон Мёрфи применительно к ИИ",
+      "link": "https://habr.com/ru/articles/1116248/?utm_campaign=1116248&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T10:20:27.000Z"
+    },
+    {
+      "title": "AI ускорил разработку в 4 раза. Куда переехало узкое место",
+      "link": "https://habr.com/ru/articles/1116246/?utm_campaign=1116246&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T10:10:56.000Z"
+    },
+    {
+      "title": "Как мой AI-агент вывалил три шкафа логов и получил локальную память за 38 мс и «интуицию» за 0 токенов",
+      "link": "https://habr.com/ru/articles/1116180/?utm_campaign=1116180&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T07:36:30.000Z"
+    },
+    {
+      "title": "Что, если LLM-агент уже поддался Prompt Injection? Проверяем шесть конфигураций защиты",
+      "link": "https://habr.com/ru/articles/1116210/?utm_campaign=1116210&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T07:13:36.000Z"
+    },
+    {
+      "title": "Почему агенту важнее хороший проверяющий, чем сильная модель: математика разработки с ИИ",
+      "link": "https://habr.com/ru/articles/1116198/?utm_campaign=1116198&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-05T05:44:29.000Z"
+    },
     {
       "title": "Как ИИ‑агенты хоронят приватность",
       "link": "https://habr.com/ru/companies/bothub/articles/1116060/?utm_campaign=1116060&utm_source=habrahabr&utm_medium=rss",
@@ -1753,54 +1801,6 @@
       "link": "https://habr.com/ru/companies/magnit/articles/1110850/?utm_campaign=1110850&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-22T13:31:57.000Z"
-    },
-    {
-      "title": "Представлен ClawDOS — ИИ‑агент для написания кода в среде DOS",
-      "link": "https://habr.com/ru/articles/1110726/?utm_campaign=1110726&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-21T15:41:21.000Z"
-    },
-    {
-      "title": "Как я перестал быть диспетчером у своих ИИ-агентов",
-      "link": "https://habr.com/ru/articles/1110668/?utm_campaign=1110668&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-21T13:04:14.000Z"
-    },
-    {
-      "title": "Стартап Миры Мурати выпустил Inkling 2 Mini — локальный ИИ для кода и агентов, который работает на MacBook",
-      "link": "https://3dnews.ru/1151639/startap-miri-murati-vipustil-inkling-2-mini-lokalniy-ii-dlya-koda-i-agentov-kotoriy-rabotaet-na-macbook",
-      "source": "3DNews",
-      "pubDate": "2026-11-21T11:49:00.000Z"
-    },
-    {
-      "title": "Персонажи с памятью и миры под управлением ИИ — Ubisoft создала Motherbrain для внедрения ИИ в игры",
-      "link": "https://3dnews.ru/1151640/personagi-s-pamyatyu-i-miri-pod-upravleniem-ii-ubisoft-sozdala-motherbrain-dlya-vnedreniya-ii-v-igri",
-      "source": "3DNews",
-      "pubDate": "2026-11-21T11:38:00.000Z"
-    },
-    {
-      "title": "От TF-IDF до LLM: сравниваю модели на 480 реальных отзывах",
-      "link": "https://habr.com/ru/articles/1110590/?utm_campaign=1110590&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-21T08:34:58.000Z"
-    },
-    {
-      "title": "Спрос на гаджеты с ИИ в России увеличился в 7 раз с начала года — данные «Яндекс Маркета»",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_spros_na_gadzhety_s_ii_v_rossii",
-      "source": "CNews",
-      "pubDate": "2026-11-20T14:34:00.000Z"
-    },
-    {
-      "title": "Google создала параллельный интернет для обучения ИИ-агентов — в нём есть даже поддельные банки и соцсети",
-      "link": "https://3dnews.ru/1151600/google-sozdala-parallelniy-internet-dlya-obucheniya-iiagentov-v-nyom-est-dage-poddelnie-banki-i-sotsseti",
-      "source": "3DNews",
-      "pubDate": "2026-11-20T13:22:00.000Z"
-    },
-    {
-      "title": "Что Apple готовит для ИИ-агентов на Mac",
-      "link": "https://habr.com/ru/companies/selectel/articles/1110360/?utm_campaign=1110360&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-20T13:00:24.000Z"
     }
   ]
 }
