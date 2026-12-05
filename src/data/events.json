@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-04T13:57:06.159Z",
+  "updatedAt": "2026-12-05T08:19:27.101Z",
   "items": [
+    {
+      "title": "안과 신약 경쟁의 새 판…반복 주사 줄이고 시각 기능 회복까지",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423445",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-05T09:58:53.000Z"
+    },
+    {
+      "title": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+      "link": "https://zdnet.co.kr/view/?no=20261205161808",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-05T07:18:08.000Z"
+    },
+    {
+      "title": "\"AI 경고 없어도 처방 검토는 약사 몫…약무 실무 지침 필요\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423429",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-05T06:00:00.000Z"
+    },
     {
       "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550755",
@@ -11,7 +29,9 @@
       "title": "보건의료 빅데이터, AI 혁신 넘어 국민 체감 성과로",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99359",
       "source": "e-의료정보",
-      "pubDate": "2026-12-04T17:02:33.000Z"
+      "pubDate": "2026-12-04T17:02:33.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "고려대의료원, 'AI·데이터 기반 차세대 의료' 특별 세미나 개최",
@@ -1894,26 +1914,6 @@
       "pubDate": "2026-11-13T01:30:00.000Z",
       "popular": true,
       "rank": 5
-    },
-    {
-      "title": "감염병 치료제 연구 가속화…다부처 성과교류 심포지엄",
-      "link": "https://www.newsis.com/view/NISX20261113_0003866691",
-      "source": "뉴시스",
-      "pubDate": "2026-11-13T00:55:33.000Z"
-    },
-    {
-      "title": "중국이 노리는 바이오굴기, 中 VC가 분석한 '차이나 스피드'의 정체",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80741",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-12T21:08:00.000Z"
-    },
-    {
-      "title": "K-헬스케어, CES 2027 혁신상 휩쓸며 글로벌 무대 ‘주도권’ 입증",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016333",
-      "source": "의학신문",
-      "pubDate": "2026-11-12T20:50:00.000Z",
-      "popular": true,
-      "rank": 1
     }
   ],
   "source": "히트뉴스 · 라포르시안 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 보건복지부 · 의학신문 · e-의료정보 · 메디팜스투데이 · 메디파나뉴스 · 연합뉴스"
