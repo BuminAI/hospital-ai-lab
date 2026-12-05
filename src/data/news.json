@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-04T17:57:01.431Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-05T00:56:45.105Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부 · 디지털투데이",
   "items": [
+    {
+      "title": "구글, 의료 AI 에이전트용 모델 '메드젬마 2' 공개…스마트폰에도 설치 가능",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720852",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-05T08:03:40.000Z"
+    },
+    {
+      "title": "건보 정식 등재 앞둔 의료 AI, 적정 수가 해법은?",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81397",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-05T06:03:00.000Z"
+    },
+    {
+      "title": "\"AI 경고 없어도 처방 검토는 약사 몫…약무 실무 지침 필요\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423429",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-05T06:00:00.000Z"
+    },
+    {
+      "title": "[약국에서 바로 쓰는 AI] 관광객이 찾는 'K-뷰티 약국 제품' AI로 예습하기",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550650",
+      "source": "약사공론",
+      "pubDate": "2026-12-05T05:50:00.000Z"
+    },
     {
       "title": "가천대 길병원, 서해 최북단 백령도서 ‘AI 만성질환 원격협진’ 실증 본격화",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018162",
       "source": "의학신문",
       "pubDate": "2026-12-04T22:08:03.000Z"
+    },
+    {
+      "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
+      "link": "https://www.yna.co.kr/view/AKR20261204124000530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-04T21:01:01.000Z"
+    },
+    {
+      "title": "\"대기 줄었다\"…AI, 10분만에 의뢰 회신서 뚝딱[빠정예진]",
+      "link": "https://www.newsis.com/view/NISX20261204_0003895680",
+      "source": "뉴시스",
+      "pubDate": "2026-12-04T21:01:00.000Z"
     },
     {
       "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
@@ -26,7 +62,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-04T17:26:55.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "가천대 길병원, 도서지역 AI 만성질환 협진 모델 구축",
@@ -44,7 +80,9 @@
       "title": "보건의료 빅데이터, AI 혁신 넘어 국민 체감 성과로",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99359",
       "source": "e-의료정보",
-      "pubDate": "2026-12-04T17:02:33.000Z"
+      "pubDate": "2026-12-04T17:02:33.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
@@ -116,7 +154,9 @@
       "title": "AI 보조 판독, 바터팽대부 종양 진단 격차 줄인다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018124",
       "source": "의학신문",
-      "pubDate": "2026-12-04T11:43:27.000Z"
+      "pubDate": "2026-12-04T11:43:27.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "보산진 생성형 AI '바이온 지피티', 디지털AI경영혁신 우수상",
@@ -222,7 +262,9 @@
       "title": "보령, '케이론 AI' 전사 도입…지분 투자도 병행",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81385",
       "source": "히트뉴스",
-      "pubDate": "2026-12-04T09:01:46.000Z"
+      "pubDate": "2026-12-04T09:01:46.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "구글, 실시간 음성·의료 AI 고도화…신규 모델 3종 공개",
@@ -255,6 +297,14 @@
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81308",
       "source": "히트뉴스",
       "pubDate": "2026-12-04T06:04:00.000Z"
+    },
+    {
+      "title": "美 ‘초지능’ 대응…국내 기업, 제품별 허가 요건 점검해야",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018063",
+      "source": "의학신문",
+      "pubDate": "2026-12-04T05:55:00.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "'바이오 한파' 무섭다…이노보도, IPO 철회키로",
@@ -6377,48 +6427,6 @@
       "pubDate": "2026-11-16T16:25:14.000Z",
       "popular": true,
       "rank": 5
-    },
-    {
-      "title": "[실적] 뷰노, 3분기 매출액 178억… '딥카스' 87% 비중 차지",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80816",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-16T16:24:39.000Z"
-    },
-    {
-      "title": "대한신경외과병원협의회, 척추신경주사치료 연수강좌 성료...첫 핸즈온 실습 도입",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242507",
-      "source": "라포르시안",
-      "pubDate": "2026-11-16T16:10:00.000Z"
-    },
-    {
-      "title": "로소타, '서지로거'로 외과 명의의 암묵지 캔다…수술 데이터 혁신 가속",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016540",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T15:47:45.000Z"
-    },
-    {
-      "title": "삼성서울병원, 글로벌 AI '하이디'와 맞손",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016541",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T15:47:31.000Z"
-    },
-    {
-      "title": "현장 중심 실전 신경주사치료 기법과 최신 술기 공유",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016532",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T14:56:06.000Z"
-    },
-    {
-      "title": "KDDW 2026, 국내외 소화기질환 최신 지견 한자리에",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016524",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T14:07:20.000Z"
-    },
-    {
-      "title": "로소타, 수술기구 조작 데이터로 AI 수술 로봇 학습 가능성 제시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242482",
-      "source": "라포르시안",
-      "pubDate": "2026-11-16T13:29:20.000Z"
     }
   ]
 }
