@@ -1,11 +1,15 @@
 {
-  "checkedAt": "2026-12-03T20:12:47.452Z",
+  "checkedAt": "2026-12-05T01:53:44.908Z",
   "total": 20,
   "ok": 8,
   "unknown": 12,
   "unknownList": [
     {
       "url": "https://www.doh.gov.ae/-/media/E9C1470A575146B18015DEBE57E47F8D.ashx",
+      "status": 0
+    },
+    {
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/070426Analytics-and-Reporting-Standard.ashx",
       "status": 0
     },
     {
@@ -17,15 +21,11 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/070426Analytics-and-Reporting-Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/18826-Medical-Device-Reporting-Standard-MDR.ashx",
       "status": 0
     },
     {
       "url": "https://www.doh.gov.ae/-/media/A78104416DF2440E89AC90FB75F11055.ashx",
-      "status": 0
-    },
-    {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/18826-Medical-Device-Reporting-Standard-MDR.ashx",
       "status": 0
     },
     {
@@ -37,11 +37,11 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
+      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
       "status": 0
     },
     {
