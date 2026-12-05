@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-04T19:26:13.795Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · BBC News · Healthcare Business Today · Federal Register",
+  "updatedAt": "2026-12-05T02:03:56.256Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · BBC News · Federal Register",
   "items": [
+    {
+      "title": "From pilot to production: Real-world lessons on scaling AI in revenue cycle",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/from-pilot-to-production-real-world-lessons-on-scaling-ai-in-revenue-cycle/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-04T22:13:46.000Z"
+    },
+    {
+      "title": "M&A: Fabric Acquires Virtual Primary Care Practice PlushCare",
+      "link": "https://hitconsultant.net/2026/12/04/fabric-acquires-plushcare-longitudinal-virtual-primary-care-ai/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-04T21:18:43.000Z"
+    },
     {
       "title": "OpenEvidence rolls out free EHR integration for US hospitals",
       "link": "https://www.healthcaredive.com/news/openevidence-free-hospital-ehr-integrations/876440/",
@@ -37,6 +49,12 @@
       "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-assisted-drafting-boosts-radiologists-thyroid-report-completeness-50-radnet-claims",
       "source": "Radiology Business",
       "pubDate": "2026-12-04T09:14:58.000Z"
+    },
+    {
+      "title": "Legion Health Raises $17M to Expand AI-Native Psychiatric Care and Northstar Platform",
+      "link": "https://hitconsultant.net/2026/12/04/legion-health-raises-17m-series-a-nava-ventures-northstar-psychiatric-care/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-04T06:13:00.000Z"
     },
     {
       "title": "Supply chain startup raises $7M to deploy AI workforce",
