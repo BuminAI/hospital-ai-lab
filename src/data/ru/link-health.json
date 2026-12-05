@@ -1,67 +1,19 @@
 {
-  "checkedAt": "2026-12-03T20:02:02.535Z",
+  "checkedAt": "2026-12-05T01:26:05.921Z",
   "total": 125,
-  "ok": 110,
-  "unknown": 15,
+  "ok": 122,
+  "unknown": 3,
   "unknownList": [
-    {
-      "url": "https://www.zakonrf.info/koap/13.11/",
-      "status": 0
-    },
-    {
-      "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=507503",
-      "status": 0
-    },
-    {
-      "url": "https://normativ.kontur.ru/document?moduleId=1&documentId=500478",
-      "status": 0
-    },
-    {
-      "url": "https://www.comnews.ru/content/246802/2026-08-10/2026-w33/1007/moschnosti-dlya-medicinskogo-ii-aukcion-525-mln-rub",
-      "status": 0
-    },
-    {
-      "url": "https://minzdrav.gov.ru/documents/9646-metodicheskie-rekomendatsii-po-kategorirovaniyu-ob-ektov-kriticheskoy-informatsionnoy-infrastruktury-sfery-zdravoohraneniya",
-      "status": 0
-    },
-    {
-      "url": "https://legalacts.ru/doc/prikaz-minzdrava-rossii-ot-25032026-n-209n-ob-utverzhdenii/",
-      "status": 0
-    },
-    {
-      "url": "https://ppt.ru/obzory/vstupaet-v-silu/prikaz-minzdrava-rossii-25-03-2026-209n",
-      "status": 0
-    },
-    {
-      "url": "https://www.zakonrf.info/gk/123.21/",
-      "status": 0
-    },
     {
       "url": "https://habr.com/ru/articles/1099004/",
       "status": 403
-    },
-    {
-      "url": "https://cr.minzdrav.gov.ru/",
-      "status": 0
-    },
-    {
-      "url": "https://minzdrav.gov.ru/news/2026/10/20/33149-mihail-murashko-i-german-gref-predstavili-novoe-otechestvennoe-prilozhenie-hudeem-na-zdorovie",
-      "status": 0
     },
     {
       "url": "https://www.pomph.ru/jour/article/view/244",
       "status": 0
     },
     {
-      "url": "https://www.comnews.ru/content/247569/2026-09-28/2026-w40/1007/razrabotchik-medizdeliy-iskusstvennym-intellektom-poprosil-ne-prichislyat-ikh-avtomaticheski-k-tretemu-klassu-riska",
-      "status": 0
-    },
-    {
       "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
-      "status": 0
-    },
-    {
-      "url": "https://protect.gost.ru/",
       "status": 0
     }
   ],
