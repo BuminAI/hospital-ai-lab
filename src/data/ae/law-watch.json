@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T20:01:58.407Z",
+  "checkedAt": "2026-12-05T01:28:35.749Z",
   "readOk": 1,
   "total": 10,
   "laws": [
@@ -13,7 +13,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:52.220Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "dha-ai",
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-03T20:00:30.933Z",
+      "lastRead": "2026-12-05T01:26:58.810Z",
       "error": null
     },
     {
