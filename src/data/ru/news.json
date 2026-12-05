@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-04T19:52:19.299Z",
-  "source": "Медвестник · Vademecum · РИА Новости · ТАСС · Doctor Piter · Ведомости · Независимая газета · Московский комсомолец · Росздравнадзор",
+  "updatedAt": "2026-12-05T11:07:30.785Z",
+  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · Росздравнадзор",
   "items": [
+    {
+      "title": "ИИ в здравоохранении. Дайджест Vademecum за 30 ноября – 5 декабря 2026 года",
+      "link": "https://vademec.ru/news/2026/12/05/ii-v-zdravookhranenii-daydzhest-vademecum-za-30-noyabrya-5-dekabrya-2026-goda/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-05T05:00:00.000Z"
+    },
     {
       "title": "Мурашко: качество медицинской диагностики с ИИ выросло более чем на 20%",
       "link": "https://www.vedomosti.ru/technology/news/2026/12/04/1418095-kachestvo-diagnostiki",
@@ -603,12 +609,6 @@
       "link": "https://www.vademec.ru/news/2026/11/06/v-rossii-sozdadut-opticheskuyu-ii-sistemu-dlya-diagnostiki-raka/",
       "source": "Vademecum",
       "pubDate": "2026-11-06T09:00:00.000Z"
-    },
-    {
-      "title": "Ученые: точность и экономия времени не гарантируют безопасного внедрения генеративного ИИ в клиниках",
-      "link": "https://www.vademec.ru/news/2026/11/05/uchenye-tochnost-i-ekonomiya-vremeni-ne-garantiruyut-bezopasnogo-vnedreniya-generativnogo-ii-v-klini/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-05T09:00:00.000Z"
     }
   ]
 }
