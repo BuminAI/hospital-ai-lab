@@ -48,12 +48,12 @@ npm run preview    # 빌드 결과 미리보기 → http://localhost:4321
 
 - `astro.config.mjs`의 `CUSTOM_DOMAIN`에 도메인이 설정되어 있어 base가 `/`로 동작합니다.
 - 저장소 **Settings → Pages → Custom domain**에도 같은 도메인이 등록되어 있습니다.
-- 도메인 연결을 해제하고 임시 주소(`buminai.github.io/hospital-ai-lab`)로 돌아가려면:
+- 도메인 연결을 해제하고 임시 주소(`cyhodr02.github.io/hospital-ai-lab`)로 돌아가려면:
   `CUSTOM_DOMAIN = ''`로 비우고 push한 뒤, Settings → Pages에서 Custom domain을 지우면 됩니다.
 
 DNS(가비아) 레코드: 루트(@)에 GitHub Pages A 레코드 4개
 (185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153),
-`www`는 CNAME으로 `buminai.github.io.`를 가리킵니다.
+`www`는 CNAME으로 `cyhodr02.github.io.`를 가리킵니다.
 
 ## 관리자 대시보드
 

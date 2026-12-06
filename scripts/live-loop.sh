@@ -44,7 +44,7 @@ progress_check() {
   done_flag=$(node -e "const j=JSON.parse(process.argv[1]);console.log(j.done?'1':'0')" "$j")
   if [ "$done_flag" = "1" ]; then
     if [ "$(gh issue list --repo "$REPO" --state all --search "\"$DONE_TITLE\" in:title" --json number -q length 2>/dev/null || echo 0)" = "0" ]; then
-      gh issue create --repo "$REPO" --title "$DONE_TITLE" --body "@BuminAI 공공 포털의 규모·인력 비교와 비급여 진료비 자료 수집이 모두 끝났습니다. 응급실·병상가동현황은 계속 실시간으로 갱신되고, 선별급여는 고시 스냅샷입니다. 진행 내용: \`$j\`" >/dev/null 2>&1 && echo "완료 이슈 생성" || echo "완료 이슈 생성 실패"
+      gh issue create --repo "$REPO" --title "$DONE_TITLE" --body "@cyhodr02 공공 포털의 규모·인력 비교와 비급여 진료비 자료 수집이 모두 끝났습니다. 응급실·병상가동현황은 계속 실시간으로 갱신되고, 선별급여는 고시 스냅샷입니다. 진행 내용: \`$j\`" >/dev/null 2>&1 && echo "완료 이슈 생성" || echo "완료 이슈 생성 실패"
     fi
     return
   fi

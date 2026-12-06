@@ -56,12 +56,16 @@
 - 목적: 병원 행정·간호 등 병원 종사자를 위한 의료 AI 콘텐츠(임상의 전용 관점 아님)
 - 오너: 비개발자, 종합병원 근무 실무자(근무·기획 연수는 2026-11-09 오너 지시로 비공개). 바이브코딩으로 운영
 - 스택: **Astro 5**(정적 사이트) + **GitHub Pages**(호스팅) + **GitHub Actions**(자동 배포·수집) + **Supabase**(회원/인증/DB/Storage) + **GoatCounter**(방문자 통계)
-- 저장소: https://github.com/BuminAI/hospital-ai-lab (public)
+- 저장소: https://github.com/cyhodr02/hospital-ai-lab (public)
+  - **2026-12-06 GitHub 계정 이전**: `BuminAI` → `cyhodr02`. 비밀값·Pages 도메인·브랜치는 그대로 따라왔고, 도메인은 새 계정에서 인증했다
+    (가비아 TXT `_github-pages-challenge-cyhodr02`, `www` CNAME `cyhodr02.github.io.`). 코드의 저장소 주소(관리자 페이지·공공 포털)를 새 주소로 바꿨다.
+    아래 §1~§8의 옛 계정 이름(`BuminAI`)과 `gh auth login` 안내는 당시 기록이다. **`BuminAI`에 같은 이름의 저장소를 새로 만들지 말 것**(옛 주소 자동 연결이 영구히 끊긴다).
+    관리자 페이지의 GitHub 토큰은 새 계정에서 다시 발급해 넣어야 한다(Contents: Read and write, Actions: Read-only).
 
 ## 2. 다른 컴퓨터에서 이어가는 법
 
 ```bash
-git clone https://github.com/BuminAI/hospital-ai-lab.git
+git clone https://github.com/cyhodr02/hospital-ai-lab.git
 cd hospital-ai-lab
 npm install
 npm run dev      # 개발 서버(http://localhost:4321)
@@ -205,7 +209,7 @@ npm run build    # 배포본 생성(dist/)
 
 | 서비스 | 용도 | 크리덴셜 / 설정 위치 |
 | --- | --- | --- |
-| GitHub | 저장소·호스팅·자동화 | 계정: BuminAI. 관리자 페이지의 GitHub 토큰은 이제 Supabase `admin_secrets`에 저장(§3) |
+| GitHub | 저장소·호스팅·자동화 | 계정: cyhodr02 (2026-12-06 BuminAI에서 이전). 관리자 페이지의 GitHub 토큰은 이제 Supabase `admin_secrets`에 저장(§3) |
 | 도메인(가비아) | hospital-ai-lab.com | A레코드 4개(185.199.108~111.153) + www CNAME. `astro.config.mjs`의 `CUSTOM_DOMAIN` |
 | Supabase | 회원·인증·DB·Storage·GitHub 토큰 보관 | `src/utils/site.ts`의 `SUPABASE_URL`·`SUPABASE_ANON_KEY`(anon 키는 공개용, RLS로 보호). **service_role 키는 절대 코드에 넣지 말 것** |
 | GoatCounter | 방문자 통계 | `src/utils/site.ts`의 `GOATCOUNTER_CODE = 'hospital-ai-lab'` |
@@ -1076,7 +1080,7 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 5-24(병상가동현황)와 같은 메뉴 구조(`site-nav.ts`의 `children`)에 `/portal/er/`를 더했다. 한국어판 전용.
 
 - **자료**: 중앙응급의료센터 mediboard('내 손안의 응급실') `…/api/v1/search/handy?searchCondition=regional&bjdcd1=<시도코드>` — **인증키 불필요**. 시도 코드 16개(11 서울·12 전남광주통합특별시·26·27·28·30·31·36·41·43·44·47·48·50·51·52)를 순서대로 호출(요청 사이 0.4초)해 전국 416곳을 모은다. 합계가 350 미만이면 코드가 바뀐 것으로 보고 10~60을 전부 훑는다. 참조용 대시보드의 `functions/api/er.js`와 같은 호출이며, 그쪽의 구글 앱스스크립트 예비 경로는 쓰지 않는다.
-- **갱신 방식이 병상가동현황과 다르다**: 몇 분 단위로 바뀌는 실시간 값이라 사이트를 다시 빌드·배포하지 않는다. `update-er.yml`(15분마다)이 `scripts/fetch-er.mjs`로 만든 `er.json`을 **`portal-data` 브랜치에 매번 커밋 하나로 덮어써(--force)** 올리고, 페이지가 브라우저에서 `raw.githubusercontent.com/BuminAI/hospital-ai-lab/portal-data/er.json`을 읽어 표를 그린다(저장소가 공개라서 가능, CORS 허용). 5분마다 다시 받고, 자료 시각이 90분 넘게 낡으면 경고를 띄운다.
+- **갱신 방식이 병상가동현황과 다르다**: 몇 분 단위로 바뀌는 실시간 값이라 사이트를 다시 빌드·배포하지 않는다. `update-er.yml`(15분마다)이 `scripts/fetch-er.mjs`로 만든 `er.json`을 **`portal-data` 브랜치에 매번 커밋 하나로 덮어써(--force)** 올리고, 페이지가 브라우저에서 `raw.githubusercontent.com/cyhodr02/hospital-ai-lab/portal-data/er.json`을 읽어 표를 그린다(저장소가 공개라서 가능, CORS 허용). 5분마다 다시 받고, 자료 시각이 90분 넘게 낡으면 경고를 띄운다.
 - **함정**: 예약 실행은 GitHub 사정으로 늦거나 건너뛴다(그래서 '자료 시각'을 그대로 보여 준다). GitHub 러너에서 mediboard가 막히면(대시보드는 Cloudflare 엣지에서 호출하며 '직접 받기가 막히면' 예비 경로를 둔 흔적이 있다) 수집이 실패 — 이 경우 로그에 `HTTP` 오류가 남고 `portal-data`는 마지막 성공본을 유지한다. 첫 실행 전에는 페이지가 '불러오지 못했습니다'로 보인다.
 - 병원 우선·고정 표시와 반경·권역 탭은 없다. 표는 시도→시군구→기관명 순, 열 머리를 눌러 가용 병상으로 정렬. 안내 열: 이송 우회·진료 불가 진료과·사유(줄여서)·전화.
 

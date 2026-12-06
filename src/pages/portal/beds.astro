@@ -23,7 +23,7 @@ interface Row {
   stamp: string;
 }
 const rows = (beds.items as Row[]) ?? [];
-const DATA_URL = 'https://raw.githubusercontent.com/BuminAI/hospital-ai-lab/portal-beds/beds.json';
+const DATA_URL = 'https://raw.githubusercontent.com/cyhodr02/hospital-ai-lab/portal-beds/beds.json';
 const ready = rows.length > 0;
 
 const sidos = [...new Set(rows.map((r) => r.sido))];
