@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-04T11:16:39.715Z",
-  "source": "The Straits Times · CNA · NUS News · Healthcare Asia",
+  "updatedAt": "2026-12-06T09:28:16.029Z",
+  "source": "The Straits Times · CNA · Business Times · NUS News",
   "items": [
+    {
+      "title": "Healthcare, robotics: Where China’s top fund managers see opportunities in 2027 after the AI sell-off",
+      "link": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/healthcare-robotics-where-chinas-top-fund-managers-see-opportunities-2027-after-ai-sell",
+      "source": "Business Times",
+      "pubDate": "2026-12-06T05:41:00.000Z"
+    },
     {
       "title": "AI chatbots and virtual care to drive AI telehealth market to $33.8b",
       "link": "https://healthcareasiamagazine.com/in-focus/ai-chatbots-and-virtual-care-drive-ai-telehealth-market-338b",
@@ -224,24 +230,6 @@
       "link": "https://healthcareasiamagazine.com/healthcare/news/apollo-hospitals-launches-ai-powered-stroke-command-centre",
       "source": "Healthcare Asia",
       "pubDate": "2026-11-09T01:41:44.000Z"
-    },
-    {
-      "title": "Home-based patient care among AI applications being tested at next-gen 5G, 6G research centre",
-      "link": "https://www.straitstimes.com/tech/home-based-patient-care-among-ai-applications-being-tested-at-next-gen-5g-6g-research-centre",
-      "source": "The Straits Times",
-      "pubDate": "2026-11-06T06:32:08.000Z"
-    },
-    {
-      "title": "Cleveland Clinic Abu Dhabi trials AI-assisted robotic colonoscopy",
-      "link": "https://healthcareasiamagazine.com/healthcare/news/cleveland-clinic-abu-dhabi-trials-ai-assisted-robotic-colonoscopy",
-      "source": "Healthcare Asia",
-      "pubDate": "2026-11-06T02:46:21.000Z"
-    },
-    {
-      "title": "Healthcare Asia Report on the Asian Business Channel",
-      "link": "https://healthcareasiamagazine.com/videos/healthcare-asia-report-asian-business-channel",
-      "source": "Healthcare Asia",
-      "pubDate": "2026-11-06T01:54:21.000Z"
     }
   ]
 }
