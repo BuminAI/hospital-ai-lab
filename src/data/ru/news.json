@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-06T01:09:10.460Z",
-  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · Росздравнадзор · ТАСС · Московский комсомолец · РИА Новости",
+  "updatedAt": "2026-12-06T09:24:27.252Z",
+  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · iXBT",
   "items": [
+    {
+      "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
+      "link": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-06T01:53:00.000Z"
+    },
     {
       "title": "Голикова призвала оценить влияние ИИ на здоровье детей",
       "link": "https://ria.ru/20261205/golikova-2136439124.html",
@@ -615,24 +621,6 @@
       "source": "Zdrav.ru",
       "pubDate": "2026-11-08T04:00:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "Аналитики: на запрос пользователей о препаратах нейросети в 60,4% случаев опираются на официальные страницы сервисов заказа",
-      "link": "https://www.vademec.ru/news/2026/11/06/analitiki-na-zapros-polzovateley-o-preparatakh-neyroseti-v-60-4-sluchaev-opirayutsya-na-ofitsialnye-/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-06T09:00:00.000Z"
-    },
-    {
-      "title": "Правительство планирует проработать внедрение ИИ в проведение медико-социальной экспертизы",
-      "link": "https://www.vademec.ru/news/2026/11/06/pravitelstvo-planiruet-prorabotat-vnedrenie-ii-v-provedenie-mediko-sotsialnoy-ekspertizy/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-06T09:00:00.000Z"
-    },
-    {
-      "title": "В России создадут оптическую ИИ-систему для диагностики рака",
-      "link": "https://www.vademec.ru/news/2026/11/06/v-rossii-sozdadut-opticheskuyu-ii-sistemu-dlya-diagnostiki-raka/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-06T09:00:00.000Z"
     }
   ]
 }
