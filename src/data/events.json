@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-05T08:19:27.101Z",
+  "updatedAt": "2026-12-06T08:03:24.263Z",
   "items": [
+    {
+      "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218148",
+      "source": "AI타임스",
+      "pubDate": "2026-12-06T16:07:35.000Z"
+    },
+    {
+      "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "link": "https://zdnet.co.kr/view/?no=20261206123836",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-06T03:39:22.000Z"
+    },
+    {
+      "title": "심평원, 제10회 보건의료 빅데이터 미래포럼 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253717",
+      "source": "병원신문",
+      "pubDate": "2026-12-05T21:48:00.000Z",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "title": "[한양대병원] AI 전문가 부트캠프 성과 발표회 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253714",
+      "source": "병원신문",
+      "pubDate": "2026-12-05T21:27:00.000Z",
+      "popular": true,
+      "rank": 6
+    },
     {
       "title": "안과 신약 경쟁의 새 판…반복 주사 줄이고 시각 기능 회복까지",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423445",
@@ -1888,33 +1916,7 @@
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80754",
       "source": "히트뉴스",
       "pubDate": "2026-11-13T03:02:32.000Z"
-    },
-    {
-      "title": "분당차병원, AI·데이터 활용 경진대회 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252674",
-      "source": "병원신문",
-      "pubDate": "2026-11-13T02:54:00.000Z"
-    },
-    {
-      "title": "성빈센트병원, 제3회 스마트의료 심포지엄 성료",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415421",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-13T02:53:40.000Z"
-    },
-    {
-      "title": "디지털헬스학회 추계학술대회 개최 \"AI, 병원 밖으로\"",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171816",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-13T01:50:52.000Z"
-    },
-    {
-      "title": "뉴지엄랩, 지역사회영양학회서 임상 영양 AI 검증 기준 제시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242412",
-      "source": "라포르시안",
-      "pubDate": "2026-11-13T01:30:00.000Z",
-      "popular": true,
-      "rank": 5
     }
   ],
-  "source": "히트뉴스 · 라포르시안 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 보건복지부 · 의학신문 · e-의료정보 · 메디팜스투데이 · 메디파나뉴스 · 연합뉴스"
+  "source": "히트뉴스 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부"
 }
