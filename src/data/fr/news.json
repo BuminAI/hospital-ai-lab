@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T01:17:23.093Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · ZDNet France · franceinfo · Le Parisien · Les Échos · Egora · Ouest-France · Hospimedia · Sud Ouest · Libération · 20 Minutes · France 24",
+  "updatedAt": "2026-12-06T09:30:46.049Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · franceinfo · ZDNet France · Hospimedia · Egora · Le Parisien · Sud Ouest · Les Échos · Ouest-France · Libération · France 24 · 20 Minutes · Europe 1",
   "items": [
     {
       "title": "IA en santé : la HAS et la Cnil publient un guide de bonnes pratiques, ce que vous devez savoir",
@@ -235,6 +235,12 @@
       "link": "https://sante.ouest-france.fr/medicament/lagence-de-securite-du-medicament-appelle-a-la-prudence-face-aux-conseils-delivres-par-lia-761c143e-e916-11f1-86c1-70195b4d2e52?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
       "pubDate": "2026-11-25T22:09:50.000Z"
+    },
+    {
+      "title": "Médicaments : appel à la prudence face aux conseils délivrés par l'intelligence artificielle",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQzc1dTMyeVFCTzhMbWdYdlhObHRUQTRTT2VKQXRNdW5XS3NhYjJGcmtLWTNqbkVyeVhtbHQ3LWhud3ByZzlUeUdaSFJ4bDcyeThYQzIxYlVvd0YtMnFJY3NIckw5dTd0VGE2LWRMSlRPV0lYV0s3TlZpTm9mQW1zTnc1MVdvOHZFT1NMOEpGUk96cGRxWl9zX0VQU1pFUXI4OXRTR19uZW5TemxfX1NiVk1WSlRkaHBJM0p0Ny1VTHluLXFE?oc=5",
+      "source": "Europe 1",
+      "pubDate": "2026-11-25T21:31:00.000Z"
     },
     {
       "title": "L'Agence du médicament met en garde contre les conseils de l'IA qui \"peuvent être dangereux\" pour la santé des patients",
@@ -484,12 +490,6 @@
       "source": "Le Quotidien du Pharmacien",
       "pubDate": "2026-11-06T19:40:35.000Z",
       "tier": "B"
-    },
-    {
-      "title": "L'intelligence artificielle pousse des patients à contester leur diagnostic : 38% des soignants l'ont constaté, selon un baromètre",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUDFrcWpIZU16cW8tRUhzT0lCWkpxVEJRbVhBd19Dc0JGeUpta3RqaGYtTEtmQWlZcjE1cURlYmoyQklxNGxFZVBaS003U2JOMlBLclJrLU50RWZ1MHZUVGJKWjhtVy1QVVctSkY5ckEwNXR1dDQ1ZzNIUWNRNUN0ZjBYTXhlN3poQ2EtQ3BOd0xNZWpyMjZvcTNtVDd1LU85SmJhYmsyUDdTZWdOZnJ6WkZ2cjN2N0F3WjNWY0hxb3daWUlqRDYzSFpBTXhKaEhFRmlELVp0dlBHeXVYNVRkTGdSM2dBMEhlU1NtRDIzS3k1TGh6alg3NEdiZGhxMGl3?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-06T08:00:00.000Z"
     }
   ]
 }
