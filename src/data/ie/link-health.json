@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-05T01:55:23.681Z",
+  "checkedAt": "2026-12-06T01:04:20.753Z",
   "total": 18,
-  "ok": 18,
-  "unknown": 0,
-  "unknownList": [],
+  "ok": 17,
+  "unknown": 1,
+  "unknownList": [
+    {
+      "url": "https://www.hiqa.ie/ga/node/74973",
+      "status": 0
+    }
+  ],
   "dead": []
 }
