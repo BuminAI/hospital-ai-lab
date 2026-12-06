@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T01:13:10.381Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian · BBC News · Federal Register",
+  "updatedAt": "2026-12-06T09:27:08.703Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · MIT Technology Review · The Guardian · BBC News · Radiology Business",
   "items": [
     {
       "title": "From pilot to production: Real-world lessons on scaling AI in revenue cycle",
@@ -1225,30 +1225,6 @@
       "link": "https://www.statnews.com/2026/11/06/women-medical-records-artificial-intelligence-diagnosis-mental-health-pain/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-06T09:30:00.000Z"
-    },
-    {
-      "title": "Why Healthcare Can’t Skip Steps on the Way to Conversational AI",
-      "link": "https://hitconsultant.net/2026/11/06/healthcare-cant-skip-steps-to-conversational-ai-dan-engel-corti/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-06T07:38:00.000Z"
-    },
-    {
-      "title": "FDA clears AI-powered intravascular ultrasound imaging platform",
-      "link": "https://radiologybusiness.com/topics/medical-imaging/interventional-radiology/fda-clears-ai-powered-intravascular-ultrasound-imaging-platform",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-06T07:14:14.000Z"
-    },
-    {
-      "title": "Randomized Evaluation of an Autoimmune Disease Prediction Model — AURA (AUtoimmune Risk Assessment)",
-      "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600112?af=R&rss=currentIssue",
-      "source": "NEJM AI",
-      "pubDate": "2026-11-06T06:00:00.000Z"
-    },
-    {
-      "title": "Design is Everything",
-      "link": "https://ai.nejm.org/doi/full/10.1056/AIe2601363?af=R&rss=currentIssue",
-      "source": "NEJM AI",
-      "pubDate": "2026-11-06T06:00:00.000Z"
     }
   ]
 }
