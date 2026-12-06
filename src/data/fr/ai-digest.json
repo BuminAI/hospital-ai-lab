@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-05T15:37:31.981Z",
-  "source": "Numerama·Silicon.fr·franceinfo·Le Monde·Sud Ouest·France 24·La Tribune·ZDNet France·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Les Échos·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·Challenges·CNIL·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-06T03:16:28.549Z",
+  "source": "Challenges·Numerama·Silicon.fr·franceinfo·Le Monde·Sud Ouest·France 24·La Tribune·ZDNet France·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Les Échos·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« Nous allons assister à un nombre de cyberattaques jamais vu dans l’histoire » : Bill Gates s’inquiète de l’absence de réglementation de l’IA",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTmNiQVpLT1VLbHJhVnNxU3pnTkJFdGd5VWY2cVlTUDl3NF9vbDV6THNjYUhTVmdaNU5sSFhUYWswWkRQOVVQMHZmaS0zR3R0U25ucVctOXg1eDJ6dWRlMVpvc1hzeWxiS01LdTNTRWVsZkpUWWIwTnVUZ0FyMUNhRUdNMkVHSi1JMXNhMG1OM1VTVU1LREFvc09VaHNsME5fNjJYLUtGYnZHNmR4WWduWjlOZDR1SW5seVZlYlF6WTZXOU1wU1dWQmp2LThpcGRMYXVURFg0NVRIVUVoV2hXZGl0cUtZZmVhTmtBRDRDdW5WR3M0dFRRYzNYWFBfRVFwN01QTVE1T3pSelpXQ1p6SF8tMkFqOFE0N1RF?oc=5",
+      "source": "Challenges",
+      "pubDate": "2026-12-05T16:48:00.000Z"
+    },
     {
       "title": "Avec l IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
       "link": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
@@ -339,15 +345,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {
@@ -621,12 +627,6 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "IA: dans les métiers les plus exposés, une importante baisse des offres d'emploi",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHF2VWYtOUZ6bTdQQTNaUVlJRV9RY0lKMnJXbFVXWXlub0xldXJkR0U2RXVLbXVVRU9TcHlmTkJjREF0N0FtLXpxU3NFN3YyQjI3Vks2eDBCeWVTT3pnVHc0V1ptTEprU1JzaWdZb05lVEowdlpxMFBoSkRjVnNEM0c4Q0ZtRG1wb0pBaTZRNjhxdDNLaHViX0dpTWhSS09kZGVNOHR4akJKQmVyVnFGTERBTk5OeklrUWRfdHZMQWI5em14QzlOMQ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
@@ -660,6 +660,12 @@
       "title": "Orange Ventures lève 250 millions € pour l’IA et la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVZWaXJxbHQwLWdsbWVqM0ZGTEJtVmMxMU9YeXhibENfZTFCeXZGa2pSMUw1WGNrMExLdVZLYXVlcWlLNW1pMEhKQjJDSFRVdU1XMWhuTG5JUVh2enFKVjdKWGFkRFgwR3J0VE55Tm5KckI2aEpRUXBaVWhDbXBwYm9Ba2czMXBGampOMW1OTnl1OEdiSlc0SktTLUNuVlJ0WTF2WkRmWm9HZXJj0gGyAUFVX3lxTE95NXZQZ1dCZWFNMWkySTc0QTNZU25aUVlrQ0tGUmhiOG04WkVVWG9PSEQ4Ym9JY0p0N3N1YzRQQldUMV96a1kwcTZnVVA3TjNya05sb01BTWxCeHltYzAwcl9CQl95Ymo1WFI1bjdkemFuT1Y3aTFZQk5tNTJ2RlQ4bGpRYXdLeFA3TlJGdE9nYk1IQ25ZWXhaNFVOSzhTWGhxQWtqQjBySVRCMjk3eVd1WVE?oc=5",
       "source": "Silicon.fr",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "IA: dans les métiers les plus exposés, une importante baisse des offres d'emploi",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUHF2VWYtOUZ6bTdQQTNaUVlJRV9RY0lKMnJXbFVXWXlub0xldXJkR0U2RXVLbXVVRU9TcHlmTkJjREF0N0FtLXpxU3NFN3YyQjI3Vks2eDBCeWVTT3pnVHc0V1ptTEprU1JzaWdZb05lVEowdlpxMFBoSkRjVnNEM0c4Q0ZtRG1wb0pBaTZRNjhxdDNLaHViX0dpTWhSS09kZGVNOHR4akJKQmVyVnFGTERBTk5OeklrUWRfdHZMQWI5em14QzlOMQ?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
